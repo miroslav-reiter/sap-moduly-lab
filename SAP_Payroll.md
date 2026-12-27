@@ -177,6 +177,26 @@ Pripravte test roly HR, ktorý smie viesť personálne priradenia, ale nesmie č
 - [ ] Nepoužívam reálne osobné, bankové alebo mzdové údaje pri výučbe.
 - [ ] Nepoužívam produktívne mzdové behy, účtovné zápisy ani platby na precvičovanie.
 
+## 🖼️ Autentické ukážky používateľského rozhrania
+
+### 🧮 Simulácia spracovania miezd
+
+![Autentická obrazovka simulácie výpočtu miezd v SAP GUI PC00_M99_CALC_SIMU](https://learning.sap.com/service/media/topic/af171222-5078-43e9-8f9b-ada5c9a33562/S4HR05_2605_en-US_media/S4HR05_2605_en-US_images/U6_Prl_Drv_Sltn_Scr_Sl_Pry_Scr.png)
+
+Ukážka z kurzu SAP HCM pre S/4HANA zobrazuje selekčný formulár simulácie miezd s mzdovou oblasťou, mzdovým obdobím, schémou a voľbou testovacieho spracovania. Pri nácviku najskôr overte vybranú populáciu a obdobie. Kód `PC00_M99_CALC_SIMU` predstavuje medzinárodnú vzdelávaciu ukážku; slovenská lokalizácia používa vlastné príslušné transakcie a schémy.
+
+Zdroj: [SAP Learning - Simulating Payroll](https://learning.sap.com/courses/business-processes-in-sap-hcm-on-s-4hana/simulating-payroll_c5dd4313-1e56-4bc8-88f1-1fdfa6a88b49).
+
+### 📑 Protokol výpočtu a diagnostika
+
+![Autentický protokol spracovania SAP Payroll s hierarchiou výsledkov a štatistikami](https://learning.sap.com/service/media/topic/af171222-5078-43e9-8f9b-ada5c9a33562/S4HR05_2605_en-US_media/S4HR05_2605_en-US_images/U6_Prl_Lg_Scr.png)
+
+Originálna komentovaná snímka SAP ukazuje strom protokolu s všeobecnými údajmi, úspešne spracovanými a zamietnutými záznamami a súhrnnými štatistikami. Konzultant pomocou týchto častí rozlišuje, či problém nastal pri spracovaní konkrétneho zamestnanca alebo súvisí so spoločným nastavením. Pri zamietnutí sa najskôr skúma konkrétna správa a jej príčina, až potom sa vykoná nový testovací výpočet.
+
+Zdroj: [SAP Learning - Simulating Payroll](https://learning.sap.com/courses/business-processes-in-sap-hcm-on-s-4hana/simulating-payroll_c5dd4313-1e56-4bc8-88f1-1fdfa6a88b49).
+
+> © 2026 SAP SE or an SAP affiliate company. All rights reserved. Snímky sú nezmenené, priamo z verejných vzdelávacích materiálov SAP Learning, a slúžia výlučne na vysvetlenie rozhrania. SAP a príslušné názvy produktov sú ochranné známky SAP SE alebo jeho pridružených spoločností. Nejde o materiál schválený ani sponzorovaný SAP. [Autorské práva SAP](https://www.sap.com/about/legal/copyright.html). Rok predstavuje aktuálny webový copyright; samostatný rok vyhotovenia obrazoviek nie je uvedený.
+
 ## 📚 Oficiálne zdroje a ďalšie štúdium
 
 1. [SAP Learning - Introducing SAP Payroll](https://learning.sap.com/courses/business-processes-in-hcm-payroll-for-s-4-hana/introducing-sap-payroll)
