@@ -638,6 +638,26 @@ Controllor hlási, že náklady testovacej zákazky sú vyššie približne o 25
 - [ ] Nikdy neobchádzam schvaľovanie alokácií, kalkulácií, oprávnení alebo uzávierkových behov.
 - [ ] Dokumentujem výsledky a kontrolné dôkazy bez súkromných údajov.
 
+## 🖥️ Autentické ukážky používateľského rozhrania SAP CO
+
+### 🏢 Kmeňové dáta nákladového strediska
+
+![SAP CO - kmeňové dáta nákladového strediska a kontrolné indikátory](https://learning.sap.com/service/media/topic/d9f9cd2b-641b-4cef-aebe-08726b521d1c/F26A1_2510_en-US_media/F26A1_2510_en-US_images/U1L2_CCCategories.png)
+
+Rozhranie údržby nákladového strediska ukazuje všeobecné údaje a kontrolné indikátory. Pri návrhu alebo diagnostike skontrolujte platnosť strediska a to, či nastavenia dovoľujú požadovaný druh účtovania. Samotné vytvorenie strediska ešte nezaručuje použiteľnosť vo všetkých procesoch.
+
+Zdroj: [SAP Learning - Maintaining the Cost Center Master Data](https://learning.sap.com/courses/configuring-cost-center-accounting/maintaining-the-cost-center-master-data_c492afe0-2e33-4d48-976c-0b7a6a0f91c7). © 2025 SAP SE or an SAP affiliate company. All rights reserved.
+
+### 📊 Porovnanie plánu a skutočných nákladov
+
+![SAP S/4HANA CO - multidimenzionálny report nákladov v Query Browser](https://learning.sap.com/service/media/topic/cf4e3426-5e8a-469d-ab82-48ad46aeaa57/S4F22_26_en-US_media/S4F22_26_en-US_images/S4F22_Unit_Reporting_13_End-User_Multidimensional%20Reporting_Overview.png)
+
+Ukážka reportovania v SAP S/4HANA je vhodná na porovnanie skutočných a plánovaných hodnôt. Pre kontrolu odchýlok si najprv zosúlaďte výber organizačného rozsahu, obdobia, meny a hierarchie stredísk; až následne vyvodzujte závery o hospodárnosti.
+
+Zdroj: [SAP Learning - Entering Primary Postings, Cost Center and Internal Order Accounting in SAP S/4HANA](https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana/entering-primary-postings). © 2026 SAP SE or an SAP affiliate company. All rights reserved.
+
+Snímky sú neupravené ukážky označených funkcií z verejných vzdelávacích zdrojov SAP, nie záznamy zákazníckeho systému. Názvy, rozloženie a dostupnosť polí sa môžu líšiť podľa edície, verzie, roly a konfigurácie. Slúžia výlučne na vzdelávacie vysvetlenie; tento nezávislý materiál neznamená partnerstvo ani schválenie zo strany SAP. SAP a SAP S/4HANA sú ochranné známky alebo registrované ochranné známky SAP SE alebo jeho pridružených spoločností. [Pravidlá použitia snímok SAP](https://www.sap.com/about/legal/copyright.html).
+
 ## 📚 Oficiálne zdroje a ďalšie štúdium
 
 1. [SAP Learning - Outlining Management Accounting in SAP S/4HANA](https://learning.sap.com/courses/outlining-cost-management-and-profitability-analysis/outlining-management-accounting-in-sap-s-4hana_b8c91e0e-e286-4c8d-a0c5-c3febb1abc6d)
