@@ -337,6 +337,36 @@ Pri existujúcej testovacej objednávke vidíte potvrdené množstvo 30 KS, dod�
 - [ ] Dokumentované akceptačné testy pre štandardný aj negatívny scenár
 - [ ] Jasné roly a zodpovednosti za udalosti, blokovania a nápravu
 
+## 🖥️ Ukážky systémov SAP ECC a SAP HANA
+
+Snímky pochádzajú z verejných vzdelávacích lekcií SAP Learning pre SAP S/4HANA Cloud Public Edition. Zobrazujú SAP Fiori, nie rozhranie klasického SAP ECC; dostupnosť aplikácií a zobrazenie závisia od konkrétnej edície, verzie, roly a konfigurácie.
+
+### 🛒 Manage Sales Orders
+
+![Manage Sales Orders - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/e3c7b600-44de-47d4-8256-683553abdd72/S4C62_2608_en-US_media/S4C62_2608_en-US_images/Manage_Sales_Orders_App_001.png)
+
+Zoznam predajných zákaziek zobrazuje odberateľa, referenciu, požadovaný termín, stav a netto hodnotu. Konzultant sleduje otvorené dokumenty a príčiny blokácií.
+
+*Zdroj: [oficiálna lekcia SAP Learning](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-sales-advanced-business-processes/sales-order-processing-with-invoice-list-and-collective-billing-bkz-_f2edf72d-9d99-476f-ab9b-e49d12d5b918) | [Originál snímky](https://learning.sap.com/service/media/topic/e3c7b600-44de-47d4-8256-683553abdd72/S4C62_2608_en-US_media/S4C62_2608_en-US_images/Manage_Sales_Orders_App_001.png).*
+
+### 🚚 Create Outbound Deliveries
+
+![Create Outbound Deliveries - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/fec22a46-8a7a-47f9-a208-6ab60274957b/S4C62_2608_en-US_media/S4C62_2608_en-US_images/Create_Outbound_Deliveries_001.png)
+
+Zoznam dokladov pripravených na vyskladnenie ukazuje plánovacie termíny, expedíciu, dátum výdaja a hmotnosť. Pred vytvorením dodávky skontrolujte dostupnosť a expedičné údaje.
+
+*Zdroj: [oficiálna lekcia SAP Learning](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-sales-advanced-business-processes/sales-order-processing-with-invoice-list-and-collective-billing-bkz-_f2edf72d-9d99-476f-ab9b-e49d12d5b918) | [Originál snímky](https://learning.sap.com/service/media/topic/fec22a46-8a7a-47f9-a208-6ab60274957b/S4C62_2608_en-US_media/S4C62_2608_en-US_images/Create_Outbound_Deliveries_001.png).*
+
+### 🧾 Create Billing Documents
+
+![Create Billing Documents - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/a517e280-1dc2-4da0-a4b2-106c234b5365/S4C62_2608_en-US_media/S4C62_2608_en-US_images/Create_Billing_Documents_001.png)
+
+Zoznam dokumentov pripravených na fakturáciu ukazuje typ dokladu, odberateľa, fakturačný dátum a hodnotu. Sledujte väzbu na predajnú zákazku a dodávku pred vystavením faktúry.
+
+*Zdroj: [oficiálna lekcia SAP Learning](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-sales-advanced-business-processes/sales-order-processing-with-invoice-list-and-collective-billing-bkz-_f2edf72d-9d99-476f-ab9b-e49d12d5b918) | [Originál snímky](https://learning.sap.com/service/media/topic/a517e280-1dc2-4da0-a4b2-106c234b5365/S4C62_2608_en-US_media/S4C62_2608_en-US_images/Create_Billing_Documents_001.png).*
+
+© 2026 SAP SE or an SAP affiliate company. All rights reserved. SAP, SAP S/4HANA, SAP Fiori a Joule sú označenia SAP SE. Tento nezávislý vzdelávací materiál nie je sponzorovaný ani schválený SAP. [Pravidlá používania materiálov SAP](https://www.sap.com/about/legal/copyright.html).
+
 ## 📚 Oficiálne zdroje
 
 1. [SAP Learning - Exploring SAP S/4HANA Sales Essentials](https://learning.sap.com/courses/exploring-sap-s-4hana-sales-essentials)
