@@ -18,14 +18,14 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 
 ## 🗂️ Moduly SAP
 
-| Modul | Oblasť | Materiály |
-|---|---|---|
-| 🏭 **SAP PP** (Production Planning) | Plánovanie a riadenie výroby | [SAP PP - praktický sprievodca a cvičenia](SAP_PP.md) |
-| 📦 **SAP MM** (Materials Management) | Nákup a materiálové hospodárstvo | [SAP MM - praktický sprievodca a cvičenia](SAP_MM.md) |
-| 🛒 **SAP SD** (Sales and Distribution) | Predaj a distribúcia | [SAP SD - praktický sprievodca a cvičenia](SAP_SD.md) |
-| 💰 **SAP FI** (Financial Accounting) | Finančné účtovníctvo | [SAP FI - praktický sprievodca a cvičenia](SAP_FI.md) |
-| 📊 **SAP CO** (Controlling) | Náklady a controlling | [SAP CO - praktický sprievodca a cvičenia](SAP_CO.md) |
-| ✅ **SAP QM** (Quality Management) | Riadenie kvality | [SAP QM - praktický sprievodca a cvičenia](SAP_QM.md) |
+| Modul | Oblasť | Kľúčové SAP transakcie (ECC) | Materiály |
+|---|---|---|---|
+| 🏭 **SAP PP** (Production Planning) | Plánovanie a riadenie výroby | `MD01` - celkový beh MRP<br>`MD04` - aktuálne zásoby a potreby<br>`CO01` - vytvorenie výrobnej zákazky | [SAP PP - Prehľad a cvičenia](SAP_PP.md) |
+| 📦 **SAP MM** (Materials Management) | Nákup a materiálové hospodárstvo | `ME21N` - vytvorenie nákupnej objednávky<br>`MIGO` - zaúčtovanie pohybu materiálu<br>`MIRO` - zadanie dodávateľskej faktúry | [SAP MM - Prehľad a cvičenia](SAP_MM.md) |
+| 🛒 **SAP SD** (Sales and Distribution) | Predaj a distribúcia | `VA01` - vytvorenie predajnej objednávky<br>`VL01N` - vytvorenie odchádzajúcej dodávky<br>`VF01` - vytvorenie fakturačného dokladu | [SAP SD - Prehľad a cvičenia](SAP_SD.md) |
+| 💰 **SAP FI** (Financial Accounting) | Finančné účtovníctvo | `FB50` - zadanie účtovného dokladu hlavnej knihy<br>`FB03` - zobrazenie účtovného dokladu<br>`FBL3N` - prehľad položiek hlavnej knihy | [SAP FI - Prehľad a cvičenia](SAP_FI.md) |
+| 📊 **SAP CO** (Controlling) | Náklady a controlling | `KS03` - zobrazenie nákladového strediska<br>`KSB1` - prehľad skutočných položiek nákladového strediska<br>`CK11N` - vytvorenie kalkulácie materiálu | [SAP CO - Prehľad a cvičenia](SAP_CO.md) |
+| ✅ **SAP QM** (Quality Management) | Riadenie kvality | `QA32` - pracovný zoznam kontrolných dávok<br>`QE51N` - záznam výsledkov kontroly<br>`QA11` - záznam rozhodnutia o použití | [SAP QM - Prehľad a cvičenia](SAP_QM.md) |
 
 ## 🔗 Prepojenie modulov v podniku
 
@@ -64,6 +64,40 @@ Diagram je zjednodušený príklad výrobného podniku. Prepojenia, účtovné z
 Klasické transakcie SAP GUI a moderné aplikácie SAP Fiori nenahrádzajú jedna druhú automaticky. Ich dostupnosť závisí od nasadenia (SAP ERP, SAP S/4HANA On-Premise, Private Edition alebo Public Edition), konkrétnej verzie a používateľskej roly.
 
 Samostatný [SAP Lab](https://github.com/miroslav-reiter/sap-lab) sa venuje inštalácii SAP NetWeaver AS ABAP Developer Edition (MiniSAP). Ide o vývojové laboratórium, nie o plnohodnotné ERP prostredie s výrobnými modulmi.
+
+## ⌨️ Najdôležitejšie klávesové skratky SAP GUI (ECC)
+
+Tieto skratky sú určené pre klasické **SAP GUI for Windows**, ktoré sa používa aj pri práci so SAP ECC. Funkcia niektorých klávesov závisí od aktívnej obrazovky, transakcie, rozloženia klávesnice a nastavenia GUI. Nejde o univerzálne skratky webových aplikácií SAP Fiori.
+
+| Klávesová skratka | Funkcia | Praktické použitie |
+|---|---|---|
+| `Enter` | Potvrdenie vstupu | Potvrďte zadaný transakčný kód alebo vstupné údaje. |
+| `F1` | Pomoc k poľu | Zistite význam aktuálne označeného poľa. |
+| `F4` | Pomoc pri zadávaní | Zobrazte ponuku alebo vyhľadávanie prípustných hodnôt, ak je k dispozícii. |
+| `F3` | Späť | Vráťte sa o krok späť v transakcii. |
+| `Shift + F3` | Ukončiť transakciu | Ukončite aktuálnu činnosť; skontrolujte neuložené zmeny. |
+| `Esc` alebo `F12` | Zrušiť | Zrušte aktuálnu akciu alebo dialóg, pokiaľ je funkcia dostupná. |
+| `Ctrl + S` alebo `F11` | Uložiť | Uložte upravené dáta; iba v oprávnenom prostredí a po kontrole údajov. |
+| `F8` | Spustiť (Execute) | Spustite vybraný report alebo program, ak je kláves na danej obrazovke priradený tejto funkcii. |
+| `Ctrl + F` | Nájsť | Vyhľadajte výraz alebo položku v podporovanom zobrazení. |
+| `Ctrl + G` | Nájsť ďalšie | Prejdite na ďalší výskyt hľadaného výrazu. |
+| `Ctrl + P` | Tlačiť | Otvorte tlačový postup, ak ho obrazovka podporuje. |
+| `Ctrl + /` | Príkazové pole | Presuňte kurzor priamo do poľa na zadanie transakčného kódu; kombinácia závisí od klávesnice. |
+| `F10` | Panel menu | Presuňte kurzor do hlavného menu. |
+| `Ctrl + Page Up` / `Ctrl + Page Down` | Prvá / posledná strana | Prejdite na začiatok alebo koniec podporovaného stránkovaného výstupu. |
+
+### Príkazy v príkazovom poli SAP GUI
+
+Príkazy nie sú klávesové skratky. Napíšte ich do príkazového poľa a potvrďte klávesom Enter.
+
+| Príkaz | Funkcia |
+|---|---|
+| `MD04` | Spustenie transakcie zo SAP Easy Access. |
+| `/nMD04` | Ukončenie aktuálnej transakcie a otvorenie MD04 v rovnakom okne. Najprv skontrolujte neuložený rozpracovaný obsah. |
+| `/oMD04` | Otvorenie MD04 v ďalšej SAP GUI relácii, ak to povoľuje systém a používateľské oprávnenia. |
+| `/o` | Zobrazenie existujúcich SAP GUI relácií. |
+
+**Oficiálne zdroje SAP:** [Štandardné funkčné klávesy SAP GUI](https://help.sap.com/saphelp_snc70/helpdata/en/46/23589d34f95a67e10000000a1553f7/content.htm), [Pomoc k poliam a pri zadávaní](https://help.sap.com/saphelp_gbt10/helpdata/EN/4a/44a89876f0044ee10000000a421937/content.htm), [Navigácia a príkazové pole SAP GUI](https://help.sap.com/saphelp_em92/helpdata/en/48/159c9888474c23e10000000a42189b/content.htm), [Otváranie transakcií a relácií](https://help.sap.com/docs/r/b1c834a22d05483b8a75710743b5ff26/7.40.20/en-US/f735dd776e724195b5562592a5e88b45.html), [Správa relácií](https://help.sap.com/docs/SUPPORT_CONTENT/abap/3353524280.html), [Príklad spustenia reportu klávesom F8](https://help.sap.com/doc/fd9cb7cb9d4143dfa918e0f5ed002800/3.0/en-US/DEPBusinessEssentialFunctionsServiceConfigurationGuide30.pdf#page=81). Pri webových aplikáciách Fiori sa riaďte ich samostatnými pokynmi a dostupnými skratkami.
 
 ## 💻 Kde získať a ako začať používať SAP
 
