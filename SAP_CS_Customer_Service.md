@@ -292,6 +292,30 @@ Firma používa servisné hlásenia, klasické zákazky, potvrdenia práce, diel
 - [ ] Overujem funkčnosť integrácie pred uzatvorením servisného prípadu.
 - [ ] Pracujem len so schváleným testovacím prostredím a testovacími údajmi.
 
+## 🖼️ Autentické obrazovky SAP Fiori - súčasný SAP S/4HANA Service
+
+Tieto snímky sú overené autentické obrazovky z oficiálnych verejných lekcií SAP Learning pre **SAP S/4HANA Cloud Public Edition, Service**. Nevydávame ich za obrazovky klasického SAP ECC CS alebo za náhradu konkrétnej ECC transakcie. Umožňujú porovnať súčasné servisné rozhranie s klasickým procesom popísaným v tomto dokumente. Snímky sú vložené z oficiálneho zdroja bez akejkoľvek úpravy na výlučne vzdelávacie účely.
+
+### Manage Service Orders - Transaction History
+
+![Manage Service Orders - Transaction History - autentická snímka zo SAP Learning](https://learning.sap.com/service/media/topic/e27c2382-1d05-4488-bc4a-a3d462d02925/S4C25_2608_en-US_media/S4C25_2608_en-US_images/S4C25_U3_L3_SCR_02.png)
+
+Výuková snímka ukazuje históriu servisnej zákazky s nadväzujúcou požiadavkou na nákup, nákupnou objednávkou a materiálovým pohybom.
+
+[Oficiálny zdroj SAP Learning - Using SAP Fiori Apps to Procure Materials for Service Orders](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-service-management/using-sap-fiori-apps-to-procure-material-for-service-orders_a975b4bb-ede4-4929-b802-b4b983165921), časť venovaná servisnej zákazke a nákupnému procesu.
+
+### Service Confirmations - Price Details
+
+![Service Confirmations - Price Details - autentická snímka zo SAP Learning](https://learning.sap.com/service/media/topic/e27c2382-1d05-4488-bc4a-a3d462d02925/S4C25_2608_en-US_media/S4C25_2608_en-US_images/S4C25_U3_L3_SCR_08.png)
+
+Na obrazovke potvrdenia servisu je viditeľný detail cenovej podmienky a jej spracovanie v rámci servisnej položky.
+
+[Oficiálny zdroj SAP Learning - Using SAP Fiori Apps to Procure Materials for Service Orders](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-service-management/using-sap-fiori-apps-to-procure-material-for-service-orders_a975b4bb-ede4-4929-b802-b4b983165921), časť **Integration with Service Order Confirmations**.
+
+© 2026 SAP SE or an SAP affiliate company. All rights reserved. Snímky sú z oficiálnych vzdelávacích materiálov SAP Learning, komentár je nezávislý a nevyjadruje partnerstvo ani schválenie zo strany SAP. SAP, SAP ERP, SAP S/4HANA, SAP HANA, SAP Business Suite, SAP Fiori a SAP GUI sú označenia SAP SE alebo jeho pridružených spoločností.
+
+[Podmienky použitia snímok a autorských materiálov SAP](https://www.sap.com/about/legal/copyright.html)
+
 ## 📚 Oficiálne zdroje
 
 1. [SAP Help - Service Notification (klasické PM/CS)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/f340785101c548c9beeda9284efd18a0/1286c1536ca9b54ce10000000a174cb4.html)
