@@ -318,6 +318,26 @@ Zákazník nahlásil tri poškodené diely z dodávky 50 kusov. Testovacia rekla
 - [ ] Vyhodnotenie a retest sú preukázateľné
 - [ ] Všetky zmeny prebiehajú iba v povolenom testovacom prostredí
 
+## 🖥️ Autentické ukážky používateľského rozhrania SAP QM
+
+### 🔬 Record Inspection Results - zadávanie výsledkov kontroly
+
+![SAP S/4HANA Cloud Public Edition QM - Record Inspection Results](https://learning.sap.com/service/media/topic/e164fa64-29e9-41da-81d1-f137d17746c4/SCLO40_2612_en-US_media/SCLO40_2612_en-US_images/SCLO40%20-%20QMScreen2.png)
+
+V ukážke aplikácie Record Inspection Results uvidíte prácu s charakteristikami kontroly. V testovacom scenári porovnajte nameranú hodnotu, toleranciu a hodnotenie výsledku; neuzatvárajte kontrolu s neúplnými alebo neoverenými údajmi.
+
+Zdroj: [SAP Learning - Contextualizing and Configuring QM in the Warehouse, SAP S/4HANA Cloud Public Edition](https://learning.sap.com/courses/applying-sap-s-4hana-cloud-public-edition-warehouse-management/contextualizing-and-configuring-qm-in-the-warehouse_da916b8f-b743-4693-a9f3-bfa1a0db5e6e). © 2026 SAP SE or an SAP affiliate company. All rights reserved.
+
+### ✅ Manage Usage Decisions - kontrolné dávky a rozhodnutia
+
+![SAP S/4HANA QM - Fiori Manage Usage Decisions](https://learning.sap.com/service/media/topic/eff13b67-1deb-4dbe-b095-cd0d2dc84241/S44100_2510_en-US_media/S44100_2510_en-US_images/Usage_Decision_II_SCR.png)
+
+Aplikácia Manage Usage Decisions pomáha vyhľadať a spravovať rozhodnutia o použití. Na rozdiel od samotného zaznamenávania výsledkov kontroly ide o následný procesný krok: oprávnená osoba posudzuje výsledky a stav dávky pred rozhodnutím o ďalšom nakladaní s materiálom.
+
+Zdroj: [SAP Learning - Performing Usage Decisions, Implementing SAP S/4HANA Quality Management](https://learning.sap.com/courses/implementing-sap-s-4hana-quality-management/perfoming-usage-decisions_e926fbdd-a525-472d-8dfe-f34ebdc0849f). © 2025 SAP SE or an SAP affiliate company. All rights reserved.
+
+Snímky sú neupravené ukážky označených funkcií z verejných vzdelávacích zdrojov SAP, nie záznamy zákazníckeho systému. Názvy, rozloženie a dostupnosť polí sa môžu líšiť podľa edície, verzie, roly a konfigurácie. Slúžia výlučne na vzdelávacie vysvetlenie; tento nezávislý materiál neznamená partnerstvo ani schválenie zo strany SAP. SAP a SAP S/4HANA sú ochranné známky alebo registrované ochranné známky SAP SE alebo jeho pridružených spoločností. [Pravidlá použitia snímok SAP](https://www.sap.com/about/legal/copyright.html).
+
 ## 📚 Oficiálne zdroje a ukážky systémov
 
 1. [SAP Learning - Implementing SAP S/4HANA Quality Management](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-quality-management)
