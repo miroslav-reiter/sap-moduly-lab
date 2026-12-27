@@ -223,6 +223,32 @@ Niektoré aplikácie majú podobný účel, ale odlišné funkcie a rozhranie. A
 
 📚 Overenie kódov a aplikácií: [SAP Help - Transaction Codes and Tables](https://help.sap.com/docs/support_content/sapo/3354621462.html), [SAP Help - CBP Transaction Codes](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af9ef57f504840d2b81be8667206d485/757db6535fe6b74ce10000000a174cb4.html), [SAP Help - BOM Apps](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/18ee18df146f46e9a7738186eebceaa7/5e641f76c48f43aea26fa0a1f698d689.html) a [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/).
 
+### 🔎 Praktický rozdiel medzi ECC a SAP S/4HANA
+
+| Oblasť | SAP ERP / ECC | SAP S/4HANA |
+|---|---|---|
+| 🖥️ Prístup | Klasický SAP GUI a autorizované transakcie | SAP Fiori a podľa edície aj klasické SAP GUI transakcie |
+| 🧮 MRP | Klasický MRP beh (napr. `MD01`) | MRP Live (`MD01N`) alebo príslušná aplikácia na plánovanie behov; možnosti závisia od edície |
+| 🧱 Kmeňové dáta | Kusovník, routing, pracovisko, výrobné verzie podľa nastavenia | Výrobné verzie a ich konzistencia sú kľúčové pri výbere výrobných dát |
+| 📊 Vyhodnotenie | Transakcie a klasické reporty | Aplikácie podľa business role, analytické pohľady a reporty; napr. Monitor Material Coverage |
+
+**Pracovný scenár:** Disponent zistí, že výrobu FG-100 ohrozuje nedostatok jedného komponentu. V ECC zobrazí situáciu cez `MD04`, preverí potrebu, sklad a dátum očakávaného príjmu. V S/4HANA môže podľa svojej roly použiť napríklad Monitor Material Coverage, identifikovať materiál s nedostatočným pokrytím a analyzovať dostupné možnosti nápravy. V oboch prípadoch musí pred zmenou overiť dopad na termín výroby a potvrdiť riešenie s nákupom alebo plánovačom.
+
+Overenie aplikácií a rolí: [SAP Help - Manage Material Coverage](https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/31c16f543e0de830e10000000a44538d.html), [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/).
+
+### 📋 Referenčný pracovný postup konzultanta
+
+| Poradie | Aktivita | Kontrolný výstup |
+|---:|---|---|
+| 1 | Zobrazte materiál (`MM03`) a kusovník (`CS03`). | Správny závod, obstarávanie, platné komponenty a jednotky. |
+| 2 | Zobrazte výrobné postupy (`CA03`) a pracoviská (`CR03`). | Platné časy, kapacita a technologická postupnosť. |
+| 3 | Preštudujte potreby a zásoby (`MD04`). | Identifikované nepokryté potreby a termíny, ktoré ich ohrozujú. |
+| 4 | V oprávnenom školskom prostredí overte výsledný plán MRP a plánovanú zákazku (`MD13`). | Očakávané množstvo a termín obstarania. |
+| 5 | Zobrazte výrobnú zákazku (`CO03`) a prehľad zásob (`MMBE`). | Stav zákazky, rezervácie, operácie, zaznamenané pohyby. |
+| 6 | Porovnajte skutočné a plánované množstvá, náklady, termíny a nepodarky. | Dokumentovaný výsledok testu a otvorené problémy. |
+
+Ak sa vykonávajú zápisy pomocou `MD01N`, `CO01`, `CO02`, `CO11N` alebo `MIGO`, patria výhradne do povoleného cvičného prostredia. Samotný názov transakcie nezaručuje identické možnosti v každej edícii.
+
 ### 🔍 Autentické ukážky používateľského rozhrania
 
 Na precvičovanie orientácie v rozhraní použite verejne dostupné oficiálne lekcie a dokumentáciu SAP. Vizuály sa môžu líšiť podľa jazyka, verzie a témy rozhrania.
@@ -387,6 +413,19 @@ Test: posúdenie alternatívneho termínu alebo schváleného zásobovania
 Výsledok: zaznamenať po overení v testovacom prostredí
 ```
 
+### 🧪 Cvičenie 7 - Dve výrobné dávky a termín dodania
+
+Modelový závod musí dodať 80 kusov do piatku. K dispozícii je 20 hotových kusov, takže treba vyrobiť ďalších 60. Pracovisko zvládne najviac 40 kusov denne. Kritický komponent sa dodáva v dvoch etapách: 40 kusov v stredu a 20 kusov vo štvrtok. Na jeden výrobok je potrebný jeden tento komponent; ostatné materiály sú k dispozícii.
+
+**Zadanie**
+
+1. Navrhnite plán výroby, ktorý rešpektuje termíny materiálu a dennú kapacitu.
+2. Vysvetlite, ako by ste si v `MD04` alebo aplikácii Monitor Material Coverage overili potrebu a očakávané príjmy.
+3. Určte, čo by sa zmenilo, keby sa druhá dodávka posunula na pondelok.
+4. Zdokumentujte plán, predpoklady a rozhodnutie o eskalácii.
+
+**Kontrola výsledku:** Za uvedených predpokladov je možné vyrobiť 40 kusov v stredu a 20 vo štvrtok. Pri posune druhej dodávky na pondelok by plán do piatku nebol pokrytý; konzultant nesmie označiť plán za splniteľný iba na základe kapacity linky. Treba dohodnúť náhradu komponentu, skorší príjem alebo zmenu termínu v súlade s podnikovým procesom.
+
 ## ✅ Kontrolný zoznam pred realizáciou
 
 - [ ] Mám povolené výukové prostredie s dostupnou funkčnosťou PP.
@@ -409,5 +448,14 @@ Výsledok: zaznamenať po overení v testovacom prostredí
 7. [SAP Help - Work Center Display](https://help.sap.com/docs/SAP_ERP_SPV/666b7ae6edfe4c05a90ac0150637f964/6025bf53d25ab64ce10000000a174cb4.html)
 8. [SAP Help - Routing Display](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/69c3a05bb8d44f02bdd2abe5e822da8e/dd24bf53d25ab64ce10000000a174cb4.html)
 9. [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/)
+
+## 📖 Odporúčaná literatúra SAP PP
+
+1. [Production Planning with SAP S/4HANA](https://www.sap-press.com/production-planning-with-sap-s4hana_6031/)
+2. [Material Requirements Planning with SAP S/4HANA](https://www.sap-press.com/material-requirements-planning-with-sap-s4hana_5861/)
+3. [PP/DS with SAP S/4HANA](https://www.sap-press.com/ppds-with-sap-s4hana_5651/)
+4. [Production Planning and Control with SAP ERP](https://www.sap-press.com/production-planning-and-control-with-sap-erp_4191/)
+
+[🎓 Online kurzy SAP na VITA.sk](https://www.vita.sk/online-kurzy-sap/)
 
 [⬅️ Späť na SAP Moduly Lab](README.md)
