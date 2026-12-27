@@ -204,6 +204,26 @@ Zdroj hlási 4 riadky a 700 EUR, BW po korektnom načítaní 4 riadky a 700 EUR,
 - [ ] Overil som query filtre, kontrolné súčty a analytické oprávnenia.
 - [ ] Dôkazy neobsahujú dôverné podnikové údaje.
 
+## 🖼️ Autentické ukážky používateľského rozhrania
+
+### 🔌 Údržba zdrojových systémov v BW Modeling Tools
+
+![Autentická obrazovka SAP BW/4HANA Modeling Tools s údržbou zdrojových systémov](https://learning.sap.com/service/media/topic/f8332688-1bd7-4b4f-9aa3-d4e7bbe9b664/DBW462_22_en-US_media/DBW462_22_en-US_images/BWMT%20SourceSystems_LJ.png)
+
+Oficiálna ukážka SAP BW/4HANA zachytáva správu zdrojových systémov v modelovacích nástrojoch. Pri modelovaní dátového skladu konzultant potrebuje najskôr správne určiť typ a identitu zdrojového systému, pretože od nich závisí dostupnosť dát a následný návrh extrakcie. Rozhranie sa líši podľa verzie BW; nejde o univerzálnu obrazovku klasického SAP BW 7.5.
+
+Zdroj: [SAP Learning - Working with the New Tools of SAP BW/4HANA](https://learning.sap.com/courses/upgrading-your-sap-bw-skills-to-sap-bw-4hana/working-with-the-new-tools-of-sap-bw-4hana_e67dcf1a-a673-47a4-85fd-c8a8d47668c4).
+
+### 📊 SAP BW/4HANA Cockpit - správa dátových objektov
+
+![Autentická obrazovka SAP BW/4HANA Cockpit s kartami správy dátových objektov](https://learning.sap.com/service/media/topic/bce2eb99-69b0-46cd-8212-a0595f2eb587/DBW462_22_en-US_media/DBW462_22_en-US_images/BW4Cockpit2b_LJ.png)
+
+Originálna webová obrazovka BW/4HANA Cockpit zobrazuje prehľad správy DataStore Objects, InfoObjects, Open Hub Destinations a ďalších oblastí. V praktickej práci si všimnite, že Cockpit poskytuje centrálne vstupy pre správu a monitorovanie, zatiaľ čo modelovanie dátových objektov prebieha v príslušných modelovacích nástrojoch. Použiteľné funkcie závisia od roly a vydania systému.
+
+Zdroj: [SAP Learning - Working with the New Tools of SAP BW/4HANA](https://learning.sap.com/courses/upgrading-your-sap-bw-skills-to-sap-bw-4hana/working-with-the-new-tools-of-sap-bw-4hana_e67dcf1a-a673-47a4-85fd-c8a8d47668c4).
+
+> © 2026 SAP SE or an SAP affiliate company. All rights reserved. Snímky sú nezmenené, priamo z verejných vzdelávacích materiálov SAP Learning, a slúžia výlučne na vysvetlenie rozhrania. SAP a príslušné názvy produktov sú ochranné známky SAP SE alebo jeho pridružených spoločností. Nejde o materiál schválený ani sponzorovaný SAP. [Autorské práva SAP](https://www.sap.com/about/legal/copyright.html). Rok predstavuje aktuálny webový copyright; samostatný rok vyhotovenia obrazoviek nie je uvedený.
+
 ## 📚 Oficiálne zdroje a ďalšie štúdium
 
 1. [SAP Learning - Describing SAP BW/4HANA](https://learning.sap.com/courses/analytics-with-sap-solutions/describing-sap-bw-4hana_b4f2b54b-b4f4-40c7-9c6a-3e3c0f02afab)
