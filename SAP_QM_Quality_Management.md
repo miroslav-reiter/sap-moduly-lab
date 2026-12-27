@@ -191,11 +191,11 @@ SAP Fiori aplikácie nemusia mať totožné polia alebo funkčný rozsah ako SAP
 
 | Modul | Príklad spolupráce |
 |---|---|
-| 📦 [SAP MM](SAP_MM.md) | Nákupné objednávky, dodávatelia, príjem materiálu a stavy zásob |
-| 🏭 [SAP PP](SAP_PP.md) | Kontrola výrobných operácií a príjmu hotovej produkcie |
-| 🛒 [SAP SD](SAP_SD.md) | Kontrola pred dodaním, certifikáty a reklamácie zákazníka |
-| 💰 [SAP FI](SAP_FI.md) | Finančné dôsledky relevantných pohybov zásob a účtovných dokladov |
-| 📊 [SAP CO](SAP_CO.md) | Sledovanie a vyhodnocovanie nákladov na nezhody podľa priradeného objektu |
+| 📦 [SAP MM](SAP_MM_Materials_Management.md) | Nákupné objednávky, dodávatelia, príjem materiálu a stavy zásob |
+| 🏭 [SAP PP](SAP_PP_Production_Planning.md) | Kontrola výrobných operácií a príjmu hotovej produkcie |
+| 🛒 [SAP SD](SAP_SD_Sales_and_Distribution.md) | Kontrola pred dodaním, certifikáty a reklamácie zákazníka |
+| 💰 [SAP FI](SAP_FI_Financial_Accounting.md) | Finančné dôsledky relevantných pohybov zásob a účtovných dokladov |
+| 📊 [SAP CO](SAP_CO_Controlling.md) | Sledovanie a vyhodnocovanie nákladov na nezhody podľa priradeného objektu |
 | 🔧 SAP PM / EAM | Kontrola a správa meracích zariadení podľa nastavenia |
 | 🚚 SAP EWM | Skladové procesy, kontrolované zásoby, presun po rozhodnutí o použití |
 

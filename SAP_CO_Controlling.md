@@ -390,11 +390,11 @@ Tabuľka porovnáva účely. Nie každá moderná aplikácia je priamou náhrado
 
 | Modul | Typická udalosť | Čo preveruje CO konzultant |
 |---|---|---|
-| 💰 [SAP FI](SAP_FI.md) | Náklad dodávateľskej faktúry alebo odpis | Účet, nákladový druh, platný CO objekt, mena a profit centrum |
-| 📦 [SAP MM](SAP_MM.md) | Nákup, spotreba komponentov, ocenený materiálový pohyb | Relevantné primárne náklady, množstvo, ocenenie a objekt |
-| 🏭 [SAP PP](SAP_PP.md) | Výdaj materiálu, potvrdenie operácie, prijatá výroba | Kalkulácia, výkony, skutočné náklady, WIP a odchýlky |
-| 🛒 [SAP SD](SAP_SD.md) | Fakturácia, náklady predaného tovaru a predajné charakteristiky | Výnosy, náklad predaja a ziskovostné dimenzie |
-| ✅ [SAP QM](SAP_QM.md) | Relevantná strata z kvality alebo oceňovaná materiálová udalosť | Správny objekt, dôvod, zdrojové nákladové doklady; samotná kontrola nemusí vytvoriť náklad |
+| 💰 [SAP FI](SAP_FI_Financial_Accounting.md) | Náklad dodávateľskej faktúry alebo odpis | Účet, nákladový druh, platný CO objekt, mena a profit centrum |
+| 📦 [SAP MM](SAP_MM_Materials_Management.md) | Nákup, spotreba komponentov, ocenený materiálový pohyb | Relevantné primárne náklady, množstvo, ocenenie a objekt |
+| 🏭 [SAP PP](SAP_PP_Production_Planning.md) | Výdaj materiálu, potvrdenie operácie, prijatá výroba | Kalkulácia, výkony, skutočné náklady, WIP a odchýlky |
+| 🛒 [SAP SD](SAP_SD_Sales_and_Distribution.md) | Fakturácia, náklady predaného tovaru a predajné charakteristiky | Výnosy, náklad predaja a ziskovostné dimenzie |
+| ✅ [SAP QM](SAP_QM_Quality_Management.md) | Relevantná strata z kvality alebo oceňovaná materiálová udalosť | Správny objekt, dôvod, zdrojové nákladové doklady; samotná kontrola nemusí vytvoriť náklad |
 | 🏗️ Project System (PS) | Sledovanie nákladov a výnosov projektu | WBS, priradenia, schválené zúčtovacie pravidlá |
 
 ```mermaid
@@ -452,7 +452,7 @@ SAP CO konzultant navrhuje a udržiava manažérske modely nákladov, výkonov a
 | 🔒 Stredisko je neplatné alebo blokované | Platnosť ku dňu účtovania, stav, okruh, schválený zámer | Odsúhlasiť správne priradenie alebo kontrolovanú úpravu kmeňových dát. |
 | 🔄 Alokácia nevytvorila očakávanú hodnotu | Odosielateľ, prijímatelia, segment cyklu, základ, obdobie a log | Opraviť vstup v testovacom prostredí a až po kontrole pokračovať. |
 | 💸 Zákazka nezúčtovala všetky hodnoty | Stav, pravidlo, povolený prijímateľ, zúčtovací profil a výnimky | Porovnať doklady a log; nespúšťať ďalší beh bez zistenia stavu. |
-| 🏭 Kalkulácia obsahuje nesprávne materiály | Dátumy kalkulácie, platný kusovník, alternatíva, výrobná verzia | Zobraziť a porovnať množstvovú štruktúru s [SAP PP](SAP_PP.md). |
+| 🏭 Kalkulácia obsahuje nesprávne materiály | Dátumy kalkulácie, platný kusovník, alternatíva, výrobná verzia | Zobraziť a porovnať množstvovú štruktúru s [SAP PP](SAP_PP_Production_Planning.md). |
 | 📈 Odchýlka je nezvyčajne veľká | Rozsah, plán vs. target, skutočné množstvo, ceny, časy, jednotky | Rozložiť rozdiel na vysvetliteľné príčiny, neprepisovať výsledok reportu. |
 | 🎯 Chýba dimenzia marže | Relevantnosť položky, pravidlá odvodenia, zdrojové údaje | Overiť zdrojovú transakciu a zdokumentovať odchýlku. |
 | 🧾 FI a CO report sa nezhodujú | Ledger, mena, obdobie, plán/skutočnosť, real/statistical, zahrnuté účty | Zosúladiť rozsah a vyhľadať zodpovedajúce položky; nepredpokladať automaticky chybu zápisu. |

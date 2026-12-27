@@ -4,7 +4,7 @@
 
 SD prepája obchodnú ponuku a záväzok voči zákazníkovi so schopnosťou podniku dodať tovar alebo službu za správnu cenu a v dohodnutom termíne. Obchodník eviduje objednávku, logistika spracúva dodávku a výdaj a účtovníctvo zaznamenáva pohľadávku a následnú úhradu.
 
-[⬅️ Prehľad SAP Moduly Lab](README.md) | [📦 SAP MM - nákup a zásoby](SAP_MM.md) | [🏭 SAP PP - výroba](SAP_PP.md)
+[⬅️ Prehľad SAP Moduly Lab](README.md) | [📦 SAP MM - nákup a zásoby](SAP_MM_Materials_Management.md) | [🏭 SAP PP - výroba](SAP_PP_Production_Planning.md)
 
 📚 [SAP Learning - Exploring SAP S/4HANA Sales Essentials](https://learning.sap.com/courses/exploring-sap-s-4hana-sales-essentials)
 

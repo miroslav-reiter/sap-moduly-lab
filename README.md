@@ -11,6 +11,9 @@ SAP SE je spoločnosť vyvíjajúca podnikové informačné systémy. SAP ERP (E
 - 🛒 Predaj spracúva objednávky zákazníkov a dodávky (SD).
 - 💰 Účtovníctvo a controlling sledujú účtovné doklady, náklady a hospodársky výsledok (FI, CO).
 - 💻 Vývojári rozširujú riešenia pomocou ABAP a moderných vývojových nástrojov.
+- 👥 HCM/HR a Payroll podporujú personálnu administratívu a mzdy.
+- 🏬 WM a MM-IM riadia skladové operácie a evidenciu zásob; PM spravuje údržbu a PS podnikové projekty.
+- 📈 SAP BW podporuje dátové sklady a analytiku; SAP Basis zabezpečuje technickú správu systému.
 
 SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP S/4HANA je novšia generácia ERP postavená na databáze SAP HANA. SAP GUI je klientské rozhranie a SAP Fiori je moderný používateľský zážitok založený na aplikáciách a rolách. Samotné nainštalovanie SAP GUI alebo ABAP Development Tools nezabezpečí prístup k ERP serveru.
 
@@ -18,14 +21,25 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 
 ## 🗂️ Moduly SAP
 
-| Modul | Oblasť | Kľúčové SAP transakcie (ECC) | Materiály |
-|---|---|---|---|
-| 🏭 **SAP PP** (Production Planning) | Plánovanie a riadenie výroby | `MD01` - celkový beh MRP<br>`MD04` - aktuálne zásoby a potreby<br>`CO01` - vytvorenie výrobnej zákazky | [SAP PP - Prehľad a cvičenia](SAP_PP.md) |
-| 📦 **SAP MM** (Materials Management) | Nákup a materiálové hospodárstvo | `ME21N` - vytvorenie nákupnej objednávky<br>`MIGO` - zaúčtovanie pohybu materiálu<br>`MIRO` - zadanie dodávateľskej faktúry | [SAP MM - Prehľad a cvičenia](SAP_MM.md) |
-| 🛒 **SAP SD** (Sales and Distribution) | Predaj a distribúcia | `VA01` - vytvorenie predajnej objednávky<br>`VL01N` - vytvorenie odchádzajúcej dodávky<br>`VF01` - vytvorenie fakturačného dokladu | [SAP SD - Prehľad a cvičenia](SAP_SD.md) |
-| 💰 **SAP FI** (Financial Accounting) | Finančné účtovníctvo | `FB50` - zadanie účtovného dokladu hlavnej knihy<br>`FB03` - zobrazenie účtovného dokladu<br>`FBL3N` - prehľad položiek hlavnej knihy | [SAP FI - Prehľad a cvičenia](SAP_FI.md) |
-| 📊 **SAP CO** (Controlling) | Náklady a controlling | `KS03` - zobrazenie nákladového strediska<br>`KSB1` - prehľad skutočných položiek nákladového strediska<br>`CK11N` - vytvorenie kalkulácie materiálu | [SAP CO - Prehľad a cvičenia](SAP_CO.md) |
-| ✅ **SAP QM** (Quality Management) | Riadenie kvality | `QA32` - pracovný zoznam kontrolných dávok<br>`QE51N` - záznam výsledkov kontroly<br>`QA11` - záznam rozhodnutia o použití | [SAP QM - Prehľad a cvičenia](SAP_QM.md) |
+| N | Modul | Oblasť | Kľúčové SAP transakcie (ECC / klasické systémy) | Materiály |
+|---:|---|---|---|---|
+| 1 | 🏭 **SAP PP** (Production Planning) | Plánovanie a riadenie výroby | `MD01` - celkový beh MRP<br>`MD04` - aktuálne zásoby a potreby<br>`CO01` - vytvorenie výrobnej zákazky | [SAP PP](SAP_PP_Production_Planning.md) |
+| 2 | 📦 **SAP MM** (Materials Management) | Nákup a materiálové hospodárstvo | `ME21N` - vytvorenie nákupnej objednávky<br>`MIGO` - zaúčtovanie pohybu materiálu<br>`MIRO` - zadanie dodávateľskej faktúry | [SAP MM](SAP_MM_Materials_Management.md) |
+| 3 | 🛒 **SAP SD** (Sales and Distribution) | Predaj a distribúcia | `VA01` - vytvorenie predajnej objednávky<br>`VL01N` - vytvorenie odchádzajúcej dodávky<br>`VF01` - vytvorenie fakturačného dokladu | [SAP SD](SAP_SD_Sales_and_Distribution.md) |
+| 4 | 💰 **SAP FI** (Financial Accounting) | Finančné účtovníctvo | `FB50` - zadanie účtovného dokladu hlavnej knihy<br>`FB03` - zobrazenie účtovného dokladu<br>`FBL3N` - prehľad položiek hlavnej knihy | [SAP FI](SAP_FI_Financial_Accounting.md) |
+| 5 | 📊 **SAP CO** (Controlling) | Náklady a controlling | `KS03` - zobrazenie nákladového strediska<br>`KSB1` - prehľad skutočných položiek nákladového strediska<br>`CK11N` - vytvorenie kalkulácie materiálu | [SAP CO](SAP_CO_Controlling.md) |
+| 6 | ✅ **SAP QM** (Quality Management) | Riadenie kvality | `QA32` - pracovný zoznam kontrolných dávok<br>`QE51N` - záznam výsledkov kontroly<br>`QA11` - záznam rozhodnutia o použití | [SAP QM](SAP_QM_Quality_Management.md) |
+| 7 | 👥 **SAP HCM / HR** (Human Capital Management) | Personálny manažment | `PA20` - zobrazenie personálnych údajov<br>`PA30` - správa personálnych údajov<br>`PA40` - personálne udalosti | [SAP HCM](SAP_HCM_Human_Capital_Management.md) |
+| 8 | 🏬 **SAP WM** (Warehouse Management) | Fyzické riadenie skladu | `LT01` - vytvorenie príkazu na skladový presun<br>`LT12` - potvrdenie príkazu na presun<br>`LS24` - prehľad skladových quantov podľa materiálu | [SAP WM](SAP_WM_Warehouse_Management.md) |
+| 9 | 🔧 **SAP PM** (Plant Maintenance) | Údržba technického majetku | `IW21` - vytvorenie hlásenia údržby<br>`IW31` - vytvorenie zákazky údržby<br>`IW41` - potvrdenie vykonanej práce | [SAP PM](SAP_PM_Plant_Maintenance.md) |
+| 10 | 🗂️ **SAP PS** (Project System) | Plánovanie a riadenie projektov | `CJ20N` - Project Builder<br>`CJ30` - zmena pôvodného rozpočtu<br>`CJI3` - prehľad skutočných položiek nákladov a výnosov | [SAP PS](SAP_PS_Project_System.md) |
+| 11 | 🧾 **SAP Payroll** | Mzdové spracovanie (HCM/PY) | `PA03` - riadiaci záznam miezd<br>`PC00_M31_CALC_SIMU` - simulácia miezd pre Slovensko<br>`PC_PAYRESULT` - zobrazenie výsledku miezd | [SAP Payroll](SAP_Payroll.md) |
+| 12 | ⚙️ **SAP System / Basis** (System Administration) | Technická prevádzka a správa SAP | `SM50` - prehľad pracovných procesov<br>`SM37` - kontrola dávkových úloh<br>`ST22` - analýza runtime chýb ABAP | [SAP System](SAP_System_Basis_Administration.md) |
+| 13 | 📈 **SAP BW** (Business Warehouse) | Dátový sklad a analytika (klasické BW 7.x) | `RSA1` - administrácia BW<br>`RSPC` - procesné reťazce<br>`RSRT` - monitor a test BW dopytov | [SAP BW](SAP_BW_Business_Warehouse.md) |
+| 14 | 📋 **SAP MM-IM** (Inventory Management) | Evidencia zásob, pohybov a fyzická inventúra | `MIGO` - pohyby materiálu<br>`MMBE` - prehľad zásob<br>`MB51` - zoznam materiálových dokladov | [SAP MM-IM](SAP_MM_IM_Inventory_Management.md) |
+
+> SAP Payroll a MM-IM sú špecializované oblasti HCM a MM; SAP System/Basis je technická administrácia, SAP BW samostatný analytický produkt. Kódy predstavujú typické transakcie klasických systémov, nie štatistické poradie používania. Ich dostupnosť závisí od verzie, lokalizácie, nasadenia a oprávnení.
+
 
 ## 🔗 Prepojenie modulov v podniku
 
@@ -48,9 +62,11 @@ flowchart TD
 
 Diagram je zjednodušený príklad výrobného podniku. Prepojenia, účtovné zápisy a kontrola kvality závisia od konkrétnej konfigurácie.
 
+Ďalšie väzby: MM-IM eviduje zásoby a pohyby, WM koordinuje fyzický sklad; PM a PS využívajú materiál a sledujú náklady. HCM a Payroll podporujú personálne a mzdové procesy s integráciou do FI/CO podľa nastavenia. BW konsoliduje údaje pre analytiku; SAP Basis zabezpečuje technickú prevádzku všetkých oblastí.
+
 ## 🚀 Rýchly štart
 
-1. Otvorte [SAP PP](SAP_PP.md) a prejdite výrobné scenáre.
+1. Otvorte [SAP PP](SAP_PP_Production_Planning.md) a prejdite výrobné scenáre.
 2. Vyberte si cvičenie a oboznámte sa s modelovými vstupmi.
 3. Najprv pracujte so zobrazením dát a výpočtami mimo systému.
 4. Ak máte oprávnené výukové SAP prostredie s modulom PP, overte transakcie alebo Fiori aplikácie pre svoju verziu a rolu.
@@ -123,7 +139,7 @@ Príkazy nie sú klávesové skratky. Napíšte ich do príkazového poľa a pot
 2. Na vyskúšanie prejdite na [oficiálnu ponuku SAP Trials](https://www.sap.com/products/free-trials.html). Pre oprávnených zákazníkov a partnerov je k dispozícii aj [SAP S/4HANA Advanced Trial](https://www.sap.com/products/s4hana-erp/on-prem-trial.html).
 3. Ak máte potrebný účet a oprávnenia, [SAP CAL](https://cal.sap.com/) umožňuje nasadiť vhodný predpripravený systém. Pred nasadením si overte cenu infraštruktúry, trvanie trialu, licenčné podmienky a dostupnosť PP.
 4. Na riadené PP cvičenia využite [SAP Learning Hub Practice Systems](https://learning.sap.com/helpcenter/learninghub-subscription/practice-systems) alebo oprávnené školské či firemné prostredie.
-5. Ak nemáte prístup k systému, začnite modelovými úlohami v [SAP_PP.md](SAP_PP.md). Ich výpočtovú časť možno precvičiť aj bez ERP.
+5. Ak nemáte prístup k systému, začnite modelovými úlohami v [SAP_PP_Production_Planning.md](SAP_PP_Production_Planning.md). Ich výpočtovú časť možno precvičiť aj bez ERP.
 
 ### ABAP - inštalácia a prvý vývojový projekt
 

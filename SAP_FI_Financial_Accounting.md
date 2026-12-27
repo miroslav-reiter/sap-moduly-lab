@@ -26,7 +26,7 @@ Finančné účtovníctvo odpovedá predovšetkým na otázky, aký majetok a z�
 | 🏦 FI-BL | Ktoré peňažné pohyby sú evidované a odsúhlasené? | Bankový doklad, stav párovania výpisu |
 | 📊 CO | Kde vznikajú náklady, výnosy a marže a prečo? | Plán/skutočnosť, nákladové objekty, kalkulácie |
 
-FI a CO sú úzko integrované, ale ich účel sa líši. FI zdôrazňuje finančné účtovníctvo a reportovanie, CO manažérske účtovníctvo a rozhodovanie. Nie každý finančný zápis má zároveň reálny nákladový objekt CO (napríklad niektoré súvahové pohyby). Podrobnosti o CO nájdete v [SAP CO](SAP_CO.md).
+FI a CO sú úzko integrované, ale ich účel sa líši. FI zdôrazňuje finančné účtovníctvo a reportovanie, CO manažérske účtovníctvo a rozhodovanie. Nie každý finančný zápis má zároveň reálny nákladový objekt CO (napríklad niektoré súvahové pohyby). Podrobnosti o CO nájdete v [SAP CO](SAP_CO_Controlling.md).
 
 ## 🏢 Organizačná štruktúra SAP FI
 
@@ -305,11 +305,11 @@ Universal Journal neznamená, že zmizli všetky ostatné tabuľky alebo všetky
 
 | Modul | Udalosť | Čo preveruje FI konzultant |
 |---|---|---|
-| 📦 [SAP MM](SAP_MM.md) | Príjem materiálu a dodávateľská faktúra | Odsúhlasenie GR/IR, správne účty zásob a záväzkov, väzba na objednávku |
-| 🛒 [SAP SD](SAP_SD.md) | Výdaj a fakturácia zákazníkovi | Účet výnosu, pohľadávka, náklady predaného tovaru, účtovný stav faktúry |
-| 🏭 [SAP PP](SAP_PP.md) | Výdaj komponentov, príjem výroby, zúčtovanie výrobnej zákazky | Ocenenie a účtovné zápisy, väzba na CO, relevantné rozdiely |
-| 📊 [SAP CO](SAP_CO.md) | Nákladové priradenia, alokácie a zúčtovanie | Priradené objekty, relevantné účty, ledger a obdobie, nezdvojené hodnoty |
-| ✅ [SAP QM](SAP_QM.md) | Kontrola kvality a prípadné úpravy zásob | Ak nastal oceňovaný pohyb, jeho účet, zdrojový doklad a dôvod; samotná kontrola nemusí byť FI zápisom |
+| 📦 [SAP MM](SAP_MM_Materials_Management.md) | Príjem materiálu a dodávateľská faktúra | Odsúhlasenie GR/IR, správne účty zásob a záväzkov, väzba na objednávku |
+| 🛒 [SAP SD](SAP_SD_Sales_and_Distribution.md) | Výdaj a fakturácia zákazníkovi | Účet výnosu, pohľadávka, náklady predaného tovaru, účtovný stav faktúry |
+| 🏭 [SAP PP](SAP_PP_Production_Planning.md) | Výdaj komponentov, príjem výroby, zúčtovanie výrobnej zákazky | Ocenenie a účtovné zápisy, väzba na CO, relevantné rozdiely |
+| 📊 [SAP CO](SAP_CO_Controlling.md) | Nákladové priradenia, alokácie a zúčtovanie | Priradené objekty, relevantné účty, ledger a obdobie, nezdvojené hodnoty |
+| ✅ [SAP QM](SAP_QM_Quality_Management.md) | Kontrola kvality a prípadné úpravy zásob | Ak nastal oceňovaný pohyb, jeho účet, zdrojový doklad a dôvod; samotná kontrola nemusí byť FI zápisom |
 | 🏗️ Project System (PS) | Projektové náklady a zúčtovanie investície | Zbieranie a schválený tok nákladov, prípadné obstaranie majetku |
 
 ## 👩‍💻 Kto je a čo robí SAP FI konzultant

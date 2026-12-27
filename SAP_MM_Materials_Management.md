@@ -4,7 +4,7 @@
 
 Nákupca rozhoduje o zdroji, podmienkach a termíne nákupu. Skladník zaznamenáva skutočné materiálové pohyby. Účtovník kontroluje záväzky a platby. SAP tieto činnosti prepája v spoločnom toku dokladov, aby firma vedela, čo objednala, čo prijala, čo ešte očakáva a za čo má dodávateľovi zaplatiť.
 
-[⬅️ Prehľad SAP Moduly Lab](README.md) | [🏭 SAP PP - výroba](SAP_PP.md) | [🛒 SAP SD - predaj](SAP_SD.md)
+[⬅️ Prehľad SAP Moduly Lab](README.md) | [🏭 SAP PP - výroba](SAP_PP_Production_Planning.md) | [🛒 SAP SD - predaj](SAP_SD_Sales_and_Distribution.md)
 
 📚 [SAP Learning - Business Processes in SAP S/4HANA Sourcing and Procurement](https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement)
 
