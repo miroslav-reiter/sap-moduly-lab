@@ -25,7 +25,7 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 | 🛒 **SAP SD** (Sales and Distribution) | Predaj a distribúcia | Pripravuje sa |
 | 💰 **SAP FI** (Financial Accounting) | Finančné účtovníctvo | Pripravuje sa |
 | 📊 **SAP CO** (Controlling) | Náklady a controlling | Pripravuje sa |
-| ✅ **SAP QM** (Quality Management) | Riadenie kvality | Pripravuje sa |
+| ✅ **SAP QM** (Quality Management) | Riadenie kvality | [SAP QM - praktický sprievodca a cvičenia](SAP_QM.md) |
 
 ## 🔗 Prepojenie modulov v podniku
 
@@ -99,7 +99,7 @@ Samostatný [SAP Lab](https://github.com/miroslav-reiter/sap-lab) sa venuje inš
 4. Prejdite [prvú ABAP konzolovú aplikáciu](https://developers.sap.com/tutorials/abap-environment-console-application). Pred prácou s firemnými dátami si overte oprávnenia a používajte výhradne schválené testovacie prostredie.
 5. Historické lokálne MiniSAP prostredie je zdokumentované v [SAP Lab](https://github.com/miroslav-reiter/sap-lab); ak aktuálne platná licencia alebo archív už nie sú dostupné, zvoľte podporované cloudové vývojové prostredie. Nepoužívajte licenčné obchádzky.
 
-### 🖼️ Autentické ukážky SAP ECC a SAP HANA
+### 🖼️ Ukážky systémov SAP ECC a SAP HANA
 
 Klasické rozhranie SAP GUI je typické pre pracovné postupy SAP ECC. SAP HANA Database Explorer je samostatný databázový nástroj, nie rozhranie modulu PP. Ukážky sú z oficiálnych verejných vzdelávacích zdrojov SAP, nie zo zákazníckeho systému.
 
@@ -148,6 +148,6 @@ Zdroj oboch neupravených obrázkov: [SAP Developers - SAP HANA Database Explore
 11. [ABAP RESTful Application Programming Model](https://www.sap-press.com/abap-restful-application-programming-model_6161/) - Lutz Baumbusch, Matthias Jäger, Michael Lensch, 2. vydanie, 2025. CDS, RAP, správanie a služby pre moderné aplikácie.
 12. [SAP HANA 2.0 Administration](https://www.sap-press.com/sap-hana-20-administration_5287/) - Mark Mergaerts, Bert Vanstechelman, 2022. Správa databázy SAP HANA 2.0, monitoring, dostupnosť a prevádzka.
 
-Odkazy vedú na stránky vydavateľstva SAP PRESS; ide o platené odborné knihy a nie o distribúciu ich obsahu.
+Odkazy vedú na stránky vydavateľstva SAP PRESS; ide o platené odborné knihy.
 
 SAP a SAP S/4HANA sú označenia spoločnosti SAP SE. Materiály sú nezávislé výukové podklady, nie oficiálna dokumentácia alebo certifikačný materiál spoločnosti SAP.
