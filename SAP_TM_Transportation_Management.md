@@ -196,6 +196,34 @@ Tieto tri ECC kódy patria do klasickej oblasti LE-TRA, nie do dokumentového mo
 > [!IMPORTANT]
 > Pre SAP Fiori nezadávajte automaticky App ID do príkazového poľa GUI. Aplikáciu vyhľadajte v SAP Fiori launchpade alebo [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/), zvoľte presnú verziu a skontrolujte technické požiadavky aj rolu.
 
+## 🖥️ Autentické snímky SAP TM
+
+Nasledujú ukážky skutočného rozhrania z oficiálnych školení SAP Learning. Obrázky sa zobrazujú priamo z pôvodného zdroja SAP a nie sú vygenerované. Presné vydanie konkrétnych zachytených obrazoviek nie je uvedené, preto ich neoznačujeme ako snímky konkrétnej ECC alebo S/4HANA verzie. Zdrojové lekcie sa venujú SAP S/4HANA Transportation Management.
+
+### 🚚 Transportation Cockpit
+
+![SAP TM - Transportation Cockpit s prepravnými dokladmi, mapou a plánovaním nákladu](https://learning.sap.com/service/media/topic/ad9b0c82-4bc5-4421-becc-76df2874d8a9/S48600_26_en-US_media/S48600_26_en-US_images/Transp_Cockpit_Standard.png)
+
+Snímka zobrazuje rozdelený Transportation Cockpit: plánovacie časové prehľady, zoznam dokladov, mapu trasy a vizualizáciu nakládky. Disponent môže podľa konfigurácie analyzovať priradenie prepravných jednotiek k dostupným zdrojom a kontrolovať plán.
+
+Zdroj: [SAP Learning - Planning Interactively](https://learning.sap.com/courses/business-processes-in-sap-s-4hana-transportation-management/planning-interactively_f95c171e-e105-4ec0-90b7-cfce1959ffc8), © SAP SE.
+
+### 📅 Transportation Cockpit - Gantt Chart
+
+![SAP TM - Gantt Chart s časovou dostupnosťou vozidiel a prepravnými aktivitami](https://learning.sap.com/service/media/topic/b879e6b8-0e8b-4dc8-bb06-7feed343f377/S48600_26_en-US_media/S48600_26_en-US_images/GanttChartDisplayOfResourcesAndDocuments_Scr.png)
+
+Skutočný časový prehľad v Transportation Cockpit je v pôvodnom školení doplnený vysvetľujúcimi poznámkami SAP. Pomáha orientovať sa v časových oknách vozidiel a návesov, vyťaženosti, stave prepravy a konfliktoch plánovania.
+
+Zdroj: [SAP Learning - Planning Interactively](https://learning.sap.com/courses/business-processes-in-sap-s-4hana-transportation-management/planning-interactively_f95c171e-e105-4ec0-90b7-cfce1959ffc8), © SAP SE.
+
+### 📑 Freight Unit - transakčná obrazovka
+
+![SAP TM - Edit Freight Unit Type, všeobecné údaje a parametre freight unit](https://learning.sap.com/service/media/topic/d31f9f20-1f01-4e73-8b0a-6ae987aa76c9/S48600_26_en-US_media/S48600_26_en-US_images/ScreenLayout_unlabeled.png)
+
+Ukážka transakčného rozhrania s kartami General Data, Business Partner, Stages, Document Flow a Statuses. Vidno typ freight unit, Incoterm, pravidlo Freight Unit Building Rule, hmotnosť, organizačné údaje a ostatné parametre. Snímka pomáha rozlíšiť údaje prepravnej jednotky od plánovania prepravnej zákazky.
+
+Zdroj: [SAP Learning - Accessing Transportation Management Using SAP Fiori Apps](https://learning.sap.com/courses/business-processes-in-sap-s-4hana-transportation-management/accessing-transportation-management-using-sap-fiori-apps_c879ffbb-996f-4434-ac1c-81a252a88bd7), © SAP SE.
+
 ## 🔗 Prepojenie SAP TM s ďalšími modulmi
 
 | Oblasť | Integračná väzba |
