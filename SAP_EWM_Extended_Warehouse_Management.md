@@ -180,6 +180,34 @@ V systéme SAP GUI s povoleným prístupom k EWM sa do príkazového poľa zadá
 
 V prostredí SAP Fiori Launchpad sa skladové procesy môžu vykonávať prostredníctvom príslušných aplikácií podľa používateľských rolí. Nie každý klasický transakčný kód je podporovaný v každej edícii S/4HANA. Presný názov aplikácie, produktové vydanie, systémové požiadavky a role si overte cez [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/).
 
+## 🖥️ Autentické snímky SAP EWM
+
+Nasledujú verejne prístupné ukážky skutočného rozhrania z oficiálnych školení SAP Learning. Obrázky sa zobrazujú priamo z pôvodného zdroja SAP, nejde o vygenerované simulácie. Vzhľad a dostupnosť funkcií závisia od vydania, konfigurácie a oprávnení.
+
+### 📦 SAP Business Client - Inbound Delivery
+
+![SAP EWM Business Client - ponuka Delivery Processing a Inbound Delivery](https://learning.sap.com/service/media/topic/a3ad0c93-73f9-4386-a2db-8feb00fde68c/S48100_2509_en-US_media/S48100_2509_en-US_images/S48100_U1L1_BC_Navigation.png)
+
+V skutočnej ponuke SAP EWM vidno navigáciu Extended Warehouse Management → Delivery Processing → Inbound Delivery. Obsahuje napríklad Maintain Inbound Delivery (`/SCWM/PRDI`) a Physical Goods Receipt (`/SCWM/GR`). Ukážka z kurzu pre **SAP S/4HANA Cloud Private Edition**, presné vydanie rozhrania nie je na snímke uvedené.
+
+Zdroj: [SAP Learning - Using the Warehouse Management Monitor](https://learning.sap.com/courses/exploring-business-processes-in-sap-ewm-for-sap-s-4hana-cloud-private-edition/using-the-warehouse-management-monitor), © SAP SE.
+
+### 📊 SAP Fiori - Workload Duration Forecast
+
+![SAP EWM Fiori - Workload Duration Forecast s prehľadom kapacít a činností](https://learning.sap.com/service/media/topic/b40201cd-d388-4623-b057-2a7d77582cad/S48450_2510_en-US_media/S48450_2510_en-US_images/S48450_2510_U4_L5_SCR_04.png)
+
+Aplikácia ukazuje predikciu pracovného zaťaženia v sklade podľa dátumu a činností. Môže pomôcť pri plánovaní zdrojov pre vychystávanie a balenie. Podľa zdrojovej lekcie je podpora AI-assisted predictive labor demand planning dostupná od **SAP S/4HANA Cloud Private Edition 2023 FPS3**. Neznamená to dostupnosť funkcie v každej inštalácii EWM.
+
+Zdroj: [SAP Learning - Performing AI-Assisted Predictive Labor Demand Planning](https://learning.sap.com/courses/configuring-labor-management-in-sap-ewm-for-sap-s-4hana-cloud-private-edition/performing-ai-assisted-predictive-labor-demand-planning), © SAP SE.
+
+### ⚙️ SAP GUI - Workload Forecast for Labor Demand Planning
+
+![SAP EWM - výber parametrov reportu /SCWM/R_LDP_WORKLOAD_FORECAST](https://learning.sap.com/service/media/topic/b40201cd-d388-4623-b057-2a7d77582cad/S48450_2510_en-US_media/S48450_2510_en-US_images/S48450_2510_U4_L5_SCR_08.png)
+
+Výberová obrazovka reportu `/SCWM/R_LDP_WORKLOAD_FORECAST` zobrazuje identifikátor skladu, parametre činností, časové obdobie predikcie a výber ukazovateľov. Snímka pochádza z lekcie pre **SAP S/4HANA Cloud Private Edition** k uvedenej funkcii. V školskom systéme vopred overte oprávnenia a zvolený režim Test Run.
+
+Zdroj: [SAP Learning - Performing AI-Assisted Predictive Labor Demand Planning](https://learning.sap.com/courses/configuring-labor-management-in-sap-ewm-for-sap-s-4hana-cloud-private-edition/performing-ai-assisted-predictive-labor-demand-planning), © SAP SE.
+
 ## 🔗 Integrácia s ďalšími modulmi
 
 | Modul | Prepojenie a praktický význam |
