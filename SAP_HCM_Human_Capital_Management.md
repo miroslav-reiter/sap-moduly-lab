@@ -184,6 +184,26 @@ Používateľ A má oprávnenie na personálne zobrazenie iba oddelenia FIN; pou
 - [ ] Zmeny robím výhradne v oprávnenom neprodukčnom prostredí.
 - [ ] Pri zdieľaní dôkazov nevkladám reálne osobné údaje.
 
+## 🖼️ Autentické ukážky používateľského rozhrania
+
+### 🔎 PA20 - zobrazenie personálnych kmeňových dát
+
+![Autentická obrazovka SAP GUI PA20 s možnosťami vyhľadávania personálnych dát](https://learning.sap.com/service/media/topic/fb0c2025-f1bf-4447-a00a-47b8411808e8/S4HR05_2605_en-US_media/S4HR05_2605_en-US_images/U2_Srch_Dtl_B_Dp_Flxbl_Scr.png)
+
+Obrazovka SAP HCM pre S/4HANA umožňuje používateľovi spresniť vyhľadávanie zamestnanca pomocou identifikačných a organizačných kritérií. V kurze si všimnite rozdiel medzi vyhľadaním personálneho záznamu a oprávnením zobraziť jeho konkrétny infotyp. PA20 slúži na zobrazenie, nie na úpravu kmeňových dát.
+
+Zdroj: [SAP Learning - Displaying HR Master Data (PA20)](https://learning.sap.com/courses/business-processes-in-sap-hcm-on-s-4hana/displaying-hr-master-data-pa20_aac1a6d3-26ba-4561-8935-656ae8939ab9).
+
+### 📝 PA30 - údržba personálnych kmeňových dát
+
+![Autentická obrazovka SAP GUI PA30 s vysvetlením tlačidiel pre prácu s infotypmi](https://learning.sap.com/service/media/topic/a3701771-f037-4f82-a657-2d06d7e3bd23/S4HR05_2605_en-US_media/S4HR05_2605_en-US_images/U2_HR_Mst_Dt_Mntn_Scr.png)
+
+Oficiálna vzdelávacia ukážka SAP HCM pre S/4HANA kombinuje výrez skutočnej obrazovky PA30 s vysvetlením dostupných operácií. Pri úprave personálneho záznamu je dôležité rozlíšiť založenie nového infotypu, zmenu existujúceho záznamu, jeho kopírovanie a ukončenie platnosti. Výber operácie môže ovplyvniť históriu dát aj následné spracovanie miezd.
+
+Zdroj: [SAP Learning - Maintaining HR Master Data (PA30)](https://learning.sap.com/courses/business-processes-in-sap-hcm-on-s-4hana/maintaining-hr-master-data-pa30_dc88ec4d-4ff2-4a49-b27d-74cc86c85dd1).
+
+> © 2026 SAP SE or an SAP affiliate company. All rights reserved. Snímky sú nezmenené, priamo z verejných vzdelávacích materiálov SAP Learning, a slúžia výlučne na vysvetlenie rozhrania. SAP a príslušné názvy produktov sú ochranné známky SAP SE alebo jeho pridružených spoločností. Nejde o materiál schválený ani sponzorovaný SAP. [Autorské práva SAP](https://www.sap.com/about/legal/copyright.html). Rok predstavuje aktuálny webový copyright; samostatný rok vyhotovenia obrazoviek nie je uvedený.
+
 ## 📚 Oficiálne zdroje a ďalšie štúdium
 
 1. [SAP Learning - Business Processes in SAP HCM on S/4HANA](https://learning.sap.com/courses/business-processes-in-sap-hcm-on-s-4hana)
