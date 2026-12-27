@@ -439,6 +439,28 @@ Modelový závod musí dodať 80 kusov do piatku. K dispozícii je 20 hotových 
 - [ ] Zmeny nevykonávam v živých podnikových dátach bez schváleného postupu.
 - [ ] Dôkazy kontrolujem podľa aktuálneho stavu systému a bez súkromných údajov.
 
+## 🖥️ Autentické snímky používateľského rozhrania SAP Fiori
+
+Snímky pochádzajú z verejných vzdelávacích lekcií SAP Learning pre SAP S/4HANA Cloud Public Edition. Sú nezmenené a slúžia na vysvetlenie rozhrania. Nejde o rozhranie klasického SAP ECC; dostupnosť aplikácií a zobrazenie závisia od konkrétnej edície, verzie, roly a konfigurácie.
+
+### 🏭 Manage Production Orders
+
+![Manage Production Orders - autentická snímka SAP Fiori](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_PPO.png)
+
+V aplikácii vidíte výrobné zákazky, stav, plánované termíny, materiál, množstvá a postup. Pravý panel predstavuje asistenciu Joule; jej dostupnosť závisí od nasadenia a oprávnení. Pri kontrole plánu sledujte stav zákazky a otvorené množstvo pred ďalším spracovaním.
+
+*Zdroj: [oficiálna lekcia SAP Learning](https://learning.sap.com/courses/applying-business-processes-in-manufacturing-operations-and-shopfloor-execution/explaining-shop-floor-confirmations-goods-movements-and-ai-assisted-order-release_fc907ef2-2dea-4ada-b305-3bea028b4baf) | [Originál snímky](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_PPO.png).*
+
+### ✅ Confirm Production Operation
+
+![Confirm Production Operation - autentická snímka SAP Fiori](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_Confirm_Prod_Op.png)
+
+Obrazovka potvrdenia operácie zobrazuje skutočné množstvo dobrých výrobkov, nepodarky, prepracovanie a súvisiace pohyby materiálu. Porovnajte skutočné údaje s plánom; potvrdenie v produktívnom systéme vykonávajte iba s príslušnými oprávneniami.
+
+*Zdroj: [oficiálna lekcia SAP Learning](https://learning.sap.com/courses/applying-business-processes-in-manufacturing-operations-and-shopfloor-execution/explaining-shop-floor-confirmations-goods-movements-and-ai-assisted-order-release_fc907ef2-2dea-4ada-b305-3bea028b4baf) | [Originál snímky](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_Confirm_Prod_Op.png).*
+
+© 2026 SAP SE or an SAP affiliate company. All rights reserved. SAP, SAP S/4HANA, SAP Fiori a Joule sú označenia SAP SE. Tento nezávislý vzdelávací materiál nie je sponzorovaný ani schválený SAP. [Pravidlá používania materiálov SAP](https://www.sap.com/about/legal/copyright.html).
+
 ## 📚 Oficiálne zdroje a ďalšie štúdium
 
 1. [SAP Learning - Discovering the Basics of S/4HANA Manufacturing](https://learning.sap.com/courses/discovering-the-basics-of-s-4hana-manufacturing)
