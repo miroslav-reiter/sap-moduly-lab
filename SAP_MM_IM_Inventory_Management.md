@@ -178,6 +178,30 @@ Skladový report uvádza 175 KS. Identifikujte rozdiel a navrhnite kontrolu.
 - [ ] Pri rozdiele je identifikovaná príčina, nie iba následok
 - [ ] Doklady a schválenia zachovávajú auditovateľnosť
 
+## 🖼️ Autentické obrazovky SAP GUI a SAP Fiori - Inventory Management
+
+Nasledujúce príklady sú skutočné snímky používateľského rozhrania z verejných lekcií SAP Learning. Snímky sú vložené z oficiálneho zdroja bez akejkoľvek úpravy na výlučne vzdelávacie účely. Rozhranie sa môže líšiť podľa vydania, konfigurácie a oprávnení.
+
+### MIGO - Goods Receipt Purchase Order (klasické SAP GUI)
+
+![MIGO - Goods Receipt Purchase Order (klasické SAP GUI) - autentická snímka zo SAP Learning](https://learning.sap.com/service/media/topic/f0bbc2af-61de-49ca-b1cf-96e531caba64/S4510_26_en-US_media/S4510_26_en-US_images/S4510_U1_L02_005.png)
+
+Na snímke vidíte prijatie tovaru podľa nákupnej objednávky, hlavičku dokladu, dodávateľa a položky s množstvami. Ide o autentické klasické GUI transakcie MIGO z výukového kurzu pre SAP S/4HANA; snímku neoznačujeme ako konkrétne vydanie ECC.
+
+[Oficiálny zdroj SAP Learning - Moving Goods with the Post Goods Movement App](https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/moving-goods-with-the-post-goods-movement-app), časť **SAP GUI Transaction for Goods Movements (MIGO)**.
+
+### Transfer Stock - In-Plant (SAP Fiori)
+
+![Transfer Stock - In-Plant (SAP Fiori) - autentická snímka zo SAP Learning](https://learning.sap.com/service/media/topic/ac037eff-e7a7-4b3d-bc21-a933f148ecab/S4510_26_en-US_media/S4510_26_en-US_images/S4510_U3_L01_005.png)
+
+Obrazovka moderného SAP S/4HANA ukazuje zásoby na skladových miestach a dialóg presunu s údajmi o množstve, dátume a druhu zásoby. Porovnajte s klasickým spracovaním pohybu materiálu v MIGO.
+
+[Oficiálny zdroj SAP Learning - Performing Transfer Postings](https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/performing-transfer-postings), časť **SAP Fiori App Transfer Stock - In-Plant**.
+
+© 2026 SAP SE or an SAP affiliate company. All rights reserved. Snímky sú z oficiálnych vzdelávacích materiálov SAP Learning, komentár je nezávislý a nevyjadruje partnerstvo ani schválenie zo strany SAP. SAP, SAP ERP, SAP S/4HANA, SAP HANA, SAP Business Suite, SAP Fiori a SAP GUI sú označenia SAP SE alebo jeho pridružených spoločností.
+
+[Podmienky použitia snímok a autorských materiálov SAP](https://www.sap.com/about/legal/copyright.html)
+
 ## 📚 Oficiálne zdroje
 
 1. [SAP Learning - Defining Inventory Management and Physical Inventory](https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/defining-inventory-management-and-physical-inventory-1)
