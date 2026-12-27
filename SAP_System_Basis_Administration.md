@@ -210,6 +210,30 @@ Vypracujte záznam pre náhle spomalenie výrobných transakcií od 11:10 do 11:
 - [ ] Rozlíšené dôkazy, hypotézy a ďalšie kroky
 - [ ] Dokumentované schválenie pred zmenou prevádzky
 
+## 🖼️ Autentické obrazovky SAP GUI - technická administrácia
+
+Nasledujúce snímky sú skutočné obrazovky z verejných výukových lekcií SAP Learning pre SAP S/4HANA a SAP Business Suite. Nejde o výstupy vlastného produkčného systému. Konkrétne vydanie SAP ECC pri snímkach nie je doložené, preto ich neoznačujeme ako snímky ECC. Snímky sú vložené z oficiálneho zdroja bez akejkoľvek úpravy na výlučne vzdelávacie účely.
+
+### SM37 - Simple Job Selection
+
+![SM37 - Simple Job Selection - autentická snímka zo SAP Learning](https://learning.sap.com/service/media/topic/b4422dc6-0c76-46fe-81d1-9fb051cc1ff9/TADM12_24_en-US_media/TADM12_24_en-US_images/Job_Selection.png)
+
+Výber dávkových úloh podľa názvu, používateľa, stavu a časového intervalu. Na snímke si všimnite kritériá výberu, nie možnosti zásahu do vykonávania úloh.
+
+[Oficiálny zdroj SAP Learning - Monitoring Background Processing](https://learning.sap.com/courses/technical-implementation-and-operation-ii-of-sap-s-4hana-and-sap-business-suite/monitoring-background-processing-1), časť **Monitoring Jobs**, prvá snímka (Simple Job Selection).
+
+### SM37 - Job Overview
+
+![SM37 - Job Overview - autentická snímka zo SAP Learning](https://learning.sap.com/service/media/topic/b4422dc6-0c76-46fe-81d1-9fb051cc1ff9/TADM12_24_en-US_media/TADM12_24_en-US_images/JobMonitoring.png)
+
+Výsledný prehľad úloh v SAP GUI ukazuje stav, trvanie, čas spustenia a prístup k protokolu. Pri práci iba na zobrazenie možno v príslušnom prostredí použiť aj `SM37DISP`.
+
+[Oficiálny zdroj SAP Learning - Monitoring Background Processing](https://learning.sap.com/courses/technical-implementation-and-operation-ii-of-sap-s-4hana-and-sap-business-suite/monitoring-background-processing-1), časť **Monitoring Jobs**, druhá snímka (Job Overview).
+
+© 2024 SAP SE or an SAP affiliate company. All rights reserved. Snímky sú z oficiálnych vzdelávacích materiálov SAP Learning, komentár je nezávislý a nevyjadruje partnerstvo ani schválenie zo strany SAP. SAP, SAP ERP, SAP S/4HANA, SAP HANA, SAP Business Suite, SAP Fiori a SAP GUI sú označenia SAP SE alebo jeho pridružených spoločností.
+
+[Podmienky použitia snímok a autorských materiálov SAP](https://www.sap.com/about/legal/copyright.html)
+
 ## 📚 Oficiálne zdroje
 
 1. [SAP Learning - Technical Implementation and Operation I](https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite)
