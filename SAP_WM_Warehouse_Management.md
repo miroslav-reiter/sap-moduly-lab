@@ -105,6 +105,22 @@ Presun medzi dvoma binmi v rovnakom sklade nemusí zmeniť celkovú zásobu skla
 
 Klasická transakcia nie je priamou náhradou EWM. V EWM sledujte warehouse monitor a funkcie tvorby/potvrdenia warehouse task podľa nasadenia. V Public Edition vyberajte aplikácie podľa role, aktivovaného rozsahu a konkrétneho vydania. [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/) umožňuje overiť názov, systémové požiadavky a dostupnosť.
 
+## 🖼️ Autentické ukážky skladového rozhrania SAP
+
+Nasledujúce snímky sú priamo z verejných výukových materiálov SAP Learning pre SAP S/4HANA Cloud Public Edition, warehouse management. Ide o novšie skladové riešenie; **nie sú to obrazovky klasického SAP ECC LE-WM ani transakcií LS24, LT01 či LT12.** Umožňujú porovnať moderné spracovanie skladových operácií s princípmi klasického WM. Obrázky zostávajú na serveri pôvodného zdroja.
+
+### 🔄 Create Posting Change - zmena typu zásoby
+
+![SAP S/4HANA Cloud - Create Posting Change, výber typu a množstva zásoby](https://learning.sap.com/service/media/topic/f4bf0965-3f93-4be0-9dc1-72960efd504c/SCLO10_2611_en-US_media/SCLO10_2611_en-US_images/U4L2_PostingChangeScree.png)
+
+Zdroj a obrazové práva: [SAP Learning - Executing Posting Changes and Goods Issues](https://learning.sap.com/courses/applying-business-processes-in-logistics-management/executing-posting-changes-and-goods-issues_adb46fb3-f60d-4814-bf40-bde576460491). Na obrazovke Create Posting Change sa vyberá existujúca skladová zásoba a cieľový typ zásoby, množstvo a prípadný skladový presun. Zobrazené rozhranie patrí k SAP S/4HANA Cloud Public Edition WM.
+
+### 📦 Physical Stock a Stock Overview - porovnanie skladovej zásoby
+
+![SAP S/4HANA Cloud - Physical Stock na úrovni skladových miest a Stock Overview na úrovni organizačnej štruktúry](https://learning.sap.com/service/media/topic/fc4d33b6-2c55-43b2-9ee0-4a3e978fc6ba/SCLO10_2611_en-US_media/SCLO10_2611_en-US_images/U2L3_Stock.png)
+
+Zdroj a obrazové práva: [SAP Learning - Receiving Goods and Putting Away Stock](https://learning.sap.com/courses/applying-business-processes-in-logistics-management/receiving-goods-and-putting-away-stock_e5d7b13e-1d4c-4193-828f-1b8f291291aa). Dve pôvodné obrazovky v jednom výukovom obrázku ukazujú fyzické množstvá podľa skladových miest a súhrnný pohľad Inventory Management. Zvýraznená hodnota 538 kusov predstavuje porovnanie rovnakého rozsahu skladu, nie zásoby celého závodu.
+
 ## 🔗 Integrácia s ďalšími modulmi
 
 | Modul | Význam |
