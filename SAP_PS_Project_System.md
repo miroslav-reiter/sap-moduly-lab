@@ -137,6 +137,22 @@ SAP Project System nemožno zamieňať s odlišnými aplikáciami SAP Project Ma
 
 📚 [SAP Learning - Project Profiles, WBS Elements and Financial Planning](https://learning.sap.com/courses/applying-business-processes-in-management-accounting-and-profitability-analysis/describing-project-profiles-wbs-elements-and-financial-planning_d52049e3-0011-4de7-8aba-0e1583fac9d4), [SAP Help - Project Cost Overview](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/4dd8cb7b1c484b4b93af84d00f60fdb8/1448cfa991784030b1a4a39f425cfd1c.html).
 
+## 🖼️ Autentické ukážky používateľského rozhrania SAP PS
+
+Nasledujúce dve snímky sú originálne anotované výukové obrazovky zo SAP Learning pre Project System v SAP S/4HANA. Ide o rozhranie reálneho systému s výukovými dátami, nie o generované makety. Ovládanie alebo vzhľad klasického SAP ECC sa môže líšiť. Obrázky zostávajú na serveri pôvodného zdroja.
+
+### 🗂️ Project Builder - projektová štruktúra a WBS
+
+![SAP Project Builder - WBS hierarchia, zoznam šablón a detail vybraného projektového objektu](https://learning.sap.com/service/media/topic/f0a51856-3236-404a-98d4-53722dea5c8b/S49200_20_en-US_media/S49200_20_en-US_images/ProjectBuilder_Image.png)
+
+Zdroj a obrazové práva: [SAP Learning - Creating Project Structures](https://learning.sap.com/courses/project-logistics-control-in-sap-s-4hana/creating-project-structures). Project Builder (typicky transakcia CJ20N) umožňuje pracovať s hierarchiou projektu, prvkami WBS, sieťami a detailnými údajmi vybraného objektu. Na snímke je výukový projekt Custom Forklift, jeho štruktúra vľavo a základné údaje vybraného WBS prvku vpravo.
+
+### 📅 Project Planning Board - termíny, náklady a kapacity
+
+![SAP Project Planning Board - tabuľková časť, časový plán Gantt a kapacitný prehľad](https://learning.sap.com/service/media/topic/feca9453-6997-4b67-b9bc-e660c2405325/S49200_20_en-US_media/S49200_20_en-US_images/Project_Planning_Board_Image.png)
+
+Zdroj a obrazové práva: [SAP Learning - Creating Project Structures](https://learning.sap.com/courses/project-logistics-control-in-sap-s-4hana/creating-project-structures). Plánovacia tabuľa spája zoznam projektových prvkov s grafickým kalendárom a zobrazením kapacít. Konzultant alebo projektový plánovač môže sledovať časové väzby, termíny a vyťaženie zdrojov v kontexte projektu.
+
 ## 🔗 Integrácia s ďalšími modulmi
 
 | Modul | Význam |
