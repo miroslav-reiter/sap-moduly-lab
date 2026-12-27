@@ -439,13 +439,13 @@ Modelový závod musí dodať 80 kusov do piatku. K dispozícii je 20 hotových 
 - [ ] Zmeny nevykonávam v živých podnikových dátach bez schváleného postupu.
 - [ ] Dôkazy kontrolujem podľa aktuálneho stavu systému a bez súkromných údajov.
 
-## 🖥️ Autentické snímky používateľského rozhrania SAP Fiori
+## 🖥️ Ukážky systémov SAP ECC a SAP HANA
 
-Snímky pochádzajú z verejných vzdelávacích lekcií SAP Learning pre SAP S/4HANA Cloud Public Edition. Sú nezmenené a slúžia na vysvetlenie rozhrania. Nejde o rozhranie klasického SAP ECC; dostupnosť aplikácií a zobrazenie závisia od konkrétnej edície, verzie, roly a konfigurácie.
+Snímky pochádzajú z verejných vzdelávacích lekcií SAP Learning pre SAP S/4HANA Cloud Public Edition. Zobrazujú SAP Fiori, nie rozhranie klasického SAP ECC; dostupnosť aplikácií a zobrazenie závisia od konkrétnej edície, verzie, roly a konfigurácie.
 
 ### 🏭 Manage Production Orders
 
-![Manage Production Orders - autentická snímka SAP Fiori](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_PPO.png)
+![Manage Production Orders - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_PPO.png)
 
 V aplikácii vidíte výrobné zákazky, stav, plánované termíny, materiál, množstvá a postup. Pravý panel predstavuje asistenciu Joule; jej dostupnosť závisí od nasadenia a oprávnení. Pri kontrole plánu sledujte stav zákazky a otvorené množstvo pred ďalším spracovaním.
 
@@ -453,7 +453,7 @@ V aplikácii vidíte výrobné zákazky, stav, plánované termíny, materiál, 
 
 ### ✅ Confirm Production Operation
 
-![Confirm Production Operation - autentická snímka SAP Fiori](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_Confirm_Prod_Op.png)
+![Confirm Production Operation - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/e83dfa3c-ef0d-4456-916e-b0e1b3bdc6fd/SCDM10_2611_en-US_media/SCDM10_2611_en-US_images/U1_L2_Confirm_Prod_Op.png)
 
 Obrazovka potvrdenia operácie zobrazuje skutočné množstvo dobrých výrobkov, nepodarky, prepracovanie a súvisiace pohyby materiálu. Porovnajte skutočné údaje s plánom; potvrdenie v produktívnom systéme vykonávajte iba s príslušnými oprávneniami.
 
