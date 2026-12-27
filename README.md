@@ -6,15 +6,15 @@ Praktické vzdelávacie laboratórium pre podnikové moduly **SAP ERP (SAP ECC) 
 
 SAP SE je spoločnosť vyvíjajúca podnikové informačné systémy. SAP ERP (Enterprise Resource Planning) je integrovaná softvérová platforma, pomocou ktorej firmy koordinujú svoje procesy a pracujú s navzájom prepojenými dátami. SAP nie je jeden samostatný program, ale ekosystém produktov, technológií a funkčných oblastí.
 
-- 🏭 Výrobné podniky plánujú výrobné zákazky, kapacity, materiál a realizáciu výroby (PP).
-- 📦 Nákup a logistika sledujú materiálové zásoby, dodávateľov a obstarávanie (MM).
-- 🛒 Predaj spracúva objednávky zákazníkov a dodávky (SD).
-- 💰 Účtovníctvo a controlling sledujú účtovné doklady, náklady a hospodársky výsledok (FI, CO).
-- 💻 Vývojári rozširujú riešenia pomocou ABAP a moderných vývojových nástrojov.
-- 👥 HCM/HR a Payroll podporujú personálnu administratívu a mzdy.
-- 🏬 WM a MM-IM riadia skladové operácie a evidenciu zásob; PM spravuje údržbu a PS podnikové projekty.
-- 📈 SAP BW podporuje dátové sklady a analytiku; SAP Basis zabezpečuje technickú správu systému.
-- 🛠️ CS a S/4HANA Service podporujú servis zákazníkov, EWM rozšírené skladové procesy a TM dopravu.
+1. 🏭 Výrobné podniky plánujú výrobné zákazky, kapacity, materiál a realizáciu výroby (PP).
+2. 📦 Nákup a logistika sledujú materiálové zásoby, dodávateľov a obstarávanie (MM).
+3. 🛒 Predaj spracúva objednávky zákazníkov a dodávky (SD).
+4. 💰 Účtovníctvo a controlling sledujú účtovné doklady, náklady a hospodársky výsledok (FI, CO).
+5. 💻 Vývojári rozširujú riešenia pomocou ABAP a moderných vývojových nástrojov.
+6. 👥 HCM/HR a Payroll podporujú personálnu administratívu a mzdy.
+7. 🏬 WM a MM-IM riadia skladové operácie a evidenciu zásob; PM spravuje údržbu a PS podnikové projekty.
+8. 📈 SAP BW podporuje dátové sklady a analytiku; SAP Basis zabezpečuje technickú správu systému.
+9. 🛠️ CS a S/4HANA Service podporujú servis zákazníkov, EWM rozšírené skladové procesy a TM dopravu.
 
 SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP S/4HANA je novšia generácia ERP postavená na databáze SAP HANA. SAP GUI je klientské rozhranie a SAP Fiori je moderný používateľský zážitok založený na aplikáciách a rolách. Samotné nainštalovanie SAP GUI alebo ABAP Development Tools nezabezpečí prístup k ERP serveru.
 
@@ -205,6 +205,64 @@ Príkazy nie sú klávesové skratky. Napíšte ich do príkazového poľa a pot
 3. Vytvorte oprávnený BTP trial účet podľa [SAP návodu na ABAP Environment](https://developers.sap.com/tutorials/abap-environment-trial-onboarding) a vytvorte ABAP Cloud Project.
 4. Prejdite [prvú ABAP konzolovú aplikáciu](https://developers.sap.com/tutorials/abap-environment-console-application). Pred prácou s firemnými dátami si overte oprávnenia a používajte výhradne schválené testovacie prostredie.
 5. Historické lokálne MiniSAP prostredie je zdokumentované v [SAP Lab](https://github.com/miroslav-reiter/sap-lab); ak aktuálne platná licencia alebo archív už nie sú dostupné, zvoľte podporované cloudové vývojové prostredie. Nepoužívajte licenčné obchádzky.
+
+### Oficiálne Portály a Možnosti Praktického Prístupu
+
+SAP ERP, SAP S/4HANA, SAP BTP a SAP HANA Cloud sú rôzne produkty a prostredia. Na výučbu podnikových modulov potrebujete prístup k vhodnej funkčnej a nakonfigurovanej inštancii ERP; samotná databáza, vývojové prostredie ani inštalácia klienta nenahrádzajú celý ERP systém.
+
+| Oficiálna služba | Čo získate | Podmienky a hranice |
+|---|---|---|
+| 🎓 [SAP Learning](https://learning.sap.com/) | Vzdelávacie kurzy a Learning Journeys | Mnohé výukové materiály sú bezplatné. Štúdium dokumentácie samo osebe neznamená prístup k živému ERP. |
+| 🧪 [SAP Learning Hub - Hands-on Practice](https://learning.sap.com/practice-systems?page=1) | Predpripravené SAP systémy s testovacími dátami, cvičeniami a scenármi pre vybrané kurzy | Na bežný Learning Hub sa vyžaduje príslušné predplatné. Prihláste sa do svojho kurzu, zvoľte systém a použite pridelené identifikátory a dáta. Podrobnosti: [Practice Systems Support](https://learning.sap.com/helpcenter/learninghub-subscription/practice-systems). |
+| 👩‍🎓 [SAP Learning Hub, Student Edition](https://learning.sap.com/free-student-edition) | Štúdium, vybrané výukové systémy a ďalšie vzdelávacie možnosti pre študentov a vysokoškolských pedagógov | Bezplatná edícia pre overených oprávnených záujemcov. Živé practice systems v tejto edícii zahŕňajú cloudové systémy, nie automaticky klasické ECC. Overte si [podmienky a FAQ](https://learning.sap.com/helpcenter/learninghub-student-edition). |
+| 🏭 [SAP S/4HANA Cloud Public Edition - Basic Trial](https://www.sap.com/products/erp/s4hana/trial.html) | Bezplatná ukážka vybraných procesov moderného ERP s pripravenými testovacími dátami v zdieľanom prostredí | SAP aktuálne uvádza 30-dňové skúšobné obdobie s možnosťou opakovaného predĺženia; podľa FAQ sa staré dáta do novej skúšobnej inštancie neprenášajú. K dispozícii sú vybrané scenáre predaja, nákupu, výroby, projektového riadenia, financií a kontroly kvality; nie sú dostupné plné administrátorské práva, customizing, správa kmeňových dát ani integrácia s BTP. Nie všetky moduly alebo transakcie z tohto repozitára sú dostupné. |
+| 🏢 [SAP S/4HANA Cloud Private Edition - Advanced Trial](https://www.sap.com/products/erp/cloud-erp-private/trial.html) a [SAP CAL](https://cal.sap.com/) | Predkonfigurovaná S/4HANA appliance, vhodná na rozsiahlejšie poznávanie ERP a testovanie podľa scenárov | SAP opisuje 30-dňové skúšobné obdobie, podmienky sa riadia aktuálnou ponukou. Potrebujete vlastné oprávnené konto a cloudovú infraštruktúru; za hosting, úložisko a sieť môžu vzniknúť náklady už počas skúšky. Overte si verziu, oprávnenia a spôsob ukončenia inštancie. [Oficiálny postup a náklady](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition/deploying-a-sandbox-system_a25d045d-9424-4c6a-a4e6-6a843272bfa6). |
+| ☁️ [SAP Business Technology Platform - Trial](https://developers.sap.com/tutorials/cp-trial-quick-onboarding/) | Vývojové a integračné služby, Cloud Foundry, ABAP a Kyma podľa aktuálnej ponuky | Trial je časovo a kapacitne obmedzený; SAP uvádza celkovú dobu do 90 dní. Free Tier v zmluvnom účte je iný režim než trial. Overte [pravidlá Trial Accounts and Free Tier](https://help.sap.com/docs/btp/sap-business-technology-platform/trial-accounts-and-free-tier). |
+| 🧑‍💻 [SAP BTP ABAP Environment - Trial](https://developers.sap.com/tutorials/abap-environment-trial-onboarding) | Moderný vývoj ABAP Cloud s ADT v Eclipse | Vhodné na ABAP, CDS a RAP; nejde o hotový ECC ani S/4HANA s aktivovanými podnikovými modulmi. Dostupnosť závisí od regiónu, kvót, účtu a služieb. |
+| 🗄️ [SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-mission-trial-1?embed=full) | Cloudová databáza vhodná na SQL, dátové modely a analytické úlohy | Trial/free tier majú obmedzenia kapacity a funkcií. [Nasadenie SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-deploying) vyžaduje vytvorenie databázovej inštancie a oprávnenia v BTP. Nevytvorí ERP, moduly FI, MM, SD ani PP. |
+| 🔑 [SAP Software Download Center](https://support.sap.com/en/my-support/software-downloads.html) | Oficiálne klienty a inštalačné médiá v rozsahu oprávnenia | Prístup k licencovanému softvéru sa riadi zmluvou, licenciou a právami účtu S-user. Bez oprávneného servera nie je klient SAP GUI samostatne použiteľným ERP. |
+
+Skôr než získate prístup, vyberte si konkrétny modul, verziu produktu, typ rozhrania a potrebnú podnikateľskú rolu. Ak sa napríklad učíte klasické transakcie `ME21N` alebo `MD04`, overte ich dostupnosť v konkrétnej ECC alebo S/4HANA inštancii. Ak sa učíte súčasné Fiori aplikácie SAP S/4HANA Cloud Public Edition, hľadajte kurz a výukový systém pre túto edíciu. Na učenie HCM a miezd overte aj lokalizáciu.
+
+### Ako sa Prihlásiť do SAP cez Mozilla Firefox a Ďalšie Prehliadače
+
+| Rozhranie | Spôsob prístupu | Kedy je vhodné |
+|---|---|---|
+| 🖥️ SAP GUI for Windows | Desktopová aplikácia SAP Logon, následne pripojenie k serveru podľa údajov správcu | Klasické transakčné obrazovky ECC, aj vybrané S/4HANA scenáre; širšia podpora natívnych GUI funkcií. |
+| 🌐 SAP GUI for HTML (WebGUI) | HTTPS adresa poskytnutá správcom, napríklad vo Firefox alebo inom podporovanom prehliadači | Práca s podporovanými klasickými transakciami cez webové rozhranie bez inštalácie SAP GUI for Windows. Rozsah sa môže líšiť. |
+| 🧭 SAP Fiori Launchpad | Vlastná adresa launchpadu organizácie alebo tréningového poskytovateľa; prihlásenie v prehliadači | Moderné aplikácie usporiadané podľa roly; podľa konfigurácie môže launchpad sprístupniť aj klasické webové transakcie. |
+| 🧰 SAP Business Client | Desktopové rozhranie kombinujúce SAP GUI a webové aplikácie | Organizácie používajúce obe používateľské rozhrania. |
+
+1. Získajte od správcu, lektora alebo autorizovaného poskytovateľa adresu výukového systému, používateľský účet, prípadný mandant (SAP Client), prístupovú rolu a informáciu o VPN alebo jednotnom prihlásení (SSO).
+2. V Mozilla Firefox otvorte presnú HTTPS adresu prideleného SAP GUI for HTML alebo SAP Fiori Launchpad. Ak je prístup chránený VPN či SSO, postupujte podľa pokynov organizácie.
+3. Po prihlásení skontrolujte názov a verziu prostredia, mandant a to, či ste v schválenom tréningovom systéme. Pracujte iba s pridelenými testovacími dátami.
+4. V SAP GUI for HTML použite podporovaný transakčný kód; vo Fiori vyhľadajte aplikáciu dostupnú pre vašu rolu. Ak transakciu alebo aplikáciu nevidíte, môže byť v danej edícii nedostupná, neaktivovaná alebo mimo pridelených oprávnení.
+5. Pre kompatibilitu prehliadača a aplikácií sa riaďte dokumentáciou konkrétnej verzie a dokumentáciou platformovej kompatibility uvedenou nižšie. Nie všetky funkcie SAP GUI for Windows fungujú rovnako v SAP GUI for HTML.
+
+Mozilla Firefox je iba používateľské rozhranie na prístup k serveru. Nemá v sebe SAP ERP, databázu ani potrebné licencie. Neexistuje jedna univerzálna verejná prihlasovacia adresa do všetkých SAP systémov. Administrátor musí pre WebGUI sprístupniť príslušnú službu na aplikačnom serveri; Fiori aplikácie vyžadujú správne nastavené služby a používateľské roly. Nepripájajte sa k cudzím serverom bez oprávnenia.
+
+Oficiálne zdroje: [SAP Learning - ICF a SAP GUI for HTML](https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite/using-the-internet-communication-framework-icf-), [SAP Help - Browser and Platform Support](https://help.sap.com/docs/SAPUI5/d625376e710e40cb9d40e43e1b02933b/74b59efa0eef48988d3b716bd0ecc933.html), [SAP Learning - Using SAP Fiori Launchpad](https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite/using-sap-fiori-launchpad_a9103226-f903-4afb-b471-c07be29c59e3) a [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/).
+
+### Externé Tréningové Systémy s Prístupom k SAP
+
+Ak nemáte školský, firemný ani oficiálny výukový účet, existujú komerčné služby ponúkajúce časovo obmedzený vzdialený prístup k reálnym výukovým inštanciám. Ide o samostatných poskytovateľov, nie o bezplatné servery spravované SAP SE. Nasledujúce možnosti vychádzajú z aktuálnych verejných ponúk poskytovateľov overených 27. decembra 2026. Pred objednaním skontrolujte zmluvu, licenčný rozsah, verziu systému, práva, dostupnosť modulu a cenu; samotné uvedenie ponuky nie je zárukou nezávislého overenia licencie, technického stavu ani odporúčaním na nákup.
+
+| Poskytovateľ | Deklarovaná ponuka | Overenie pred objednaním |
+|---|---|---|
+| 🌐 [Michael Management - SAP Sandbox Access](https://www.michaelmanagement.com/pages/sap-sandbox-access) | Platený prístup k SAP ECC 6.0 a S/4HANA, individuálne zdieľané účty, vyhradení mandanti a servery podľa plánu. | Presná verzia, modul a oprávnenia; GUI alebo webový prístup závisí od plánu. Vývoj, konfigurácia a administrácia môžu vyžadovať iný plán. |
+| 🏢 [IDES24 - SAP Access for Individuals & Freelancers](https://www.ides24.de/en/individuals) | Deklaruje výukové prostredia SAP ECC 6.0 a S/4HANA pre jednotlivcov a konzultantov; uvádza viacero podnikových oblastí. | Potvrďte konkrétnu verziu, dostupnosť zamýšľaného modulu alebo Fiori aplikácie, typ účtu a dohodnutý rozsah použitia. |
+| 📦 [Trellia - SAP System Access](https://trellia.com/sap-access) | Uvádza S/4HANA, ECC 6.0, BW/4HANA a BTP; podľa systému GUI, WebGUI alebo Fiori. | Overte edíciu, aktivované moduly, dostupné transakcie, trvanie prístupu, obmedzenia a oprávnenie na využitie pri školení. |
+
+Pred zaplatením si nechajte **písomne potvrdiť** konkrétnu verziu SAP, aktivované moduly, dostupnosť konkrétnych transakcií a Fiori aplikácií, povolenia na zmeny, režim zdieľania testovacích dát, dobu platnosti účtu, licenčný rozsah, cenu a podmienky obnovenia/zrušenia. Ak ste lektor, overte pri výučbe aj to, či každý účastník potrebuje vlastný účet a či zmluva umožňuje využitie vo vašom vzdelávacom scenári. Neprihlasujte sa cez verejne zdieľané účty a nevkladajte do externého tréningového systému reálne zákaznícke, personálne ani účtovné údaje.
+
+### Ktorú Možnosť si Vybrať
+
+1. **Začiatočník bez prístupu:** bezplatné materiály SAP Learning a obmedzený S/4HANA Public Edition Basic Trial.
+2. **Študent alebo vysokoškolský pedagóg:** najprv preveriť oprávnenie na SAP Learning Hub Student Edition a dostupnosť vhodného practice system.
+3. **Konzultant alebo funkčný používateľ:** firemný sandbox alebo SAP Learning Hub practice system zodpovedajúci modulu a verzii; prípadne zmluvne overený externý tréningový systém.
+4. **ABAP vývojár:** SAP BTP ABAP Environment a ADT; klasické ECC cvičenia vyžadujú osobitný oprávnený ABAP/ECC systém.
+5. **Databázový špecialista:** SAP HANA Cloud Trial/Free Tier na databázové úlohy a Database Explorer; ERP scenáre potrebujú samostatné ERP prostredie.
+6. **SAP Basis administrátor:** oprávnená firemná inštancia alebo individuálny sandbox/CAL s vhodnými administrátorskými právami a dohodnutými licenčnými podmienkami. Bežný zdieľaný tréningový účet obvykle nestačí na správu systému.
 
 ### 🖼️ Ukážky systémov SAP ECC a SAP HANA
 
