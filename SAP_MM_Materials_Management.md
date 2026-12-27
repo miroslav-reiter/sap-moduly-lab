@@ -312,13 +312,13 @@ Výrobný plán potrebuje 100 KS komponentu; voľne použiteľná zásoba je 65 
 - [ ] Očakávaný skladový a finančný účinok v testovacom prostredí
 - [ ] Zdokumentované testy vrátane negatívneho scenára a výsledku nápravy
 
-## 🖥️ Autentické snímky používateľského rozhrania SAP Fiori
+## 🖥️ Ukážky systémov SAP ECC a SAP HANA
 
-Snímky pochádzajú z verejných vzdelávacích lekcií SAP Learning pre SAP S/4HANA Cloud Public Edition. Sú nezmenené a slúžia na vysvetlenie rozhrania. Nejde o rozhranie klasického SAP ECC; dostupnosť aplikácií a zobrazenie závisia od konkrétnej edície, verzie, roly a konfigurácie.
+Snímky pochádzajú z verejných vzdelávacích lekcií SAP Learning pre SAP S/4HANA Cloud Public Edition. Zobrazujú SAP Fiori, nie rozhranie klasického SAP ECC; dostupnosť aplikácií a zobrazenie závisia od konkrétnej edície, verzie, roly a konfigurácie.
 
 ### 🛒 Manage Purchase Orders
 
-![Manage Purchase Orders - autentická snímka SAP Fiori](https://learning.sap.com/service/media/topic/c1ca5800-e42a-4480-847a-08dc42769366/S4C10_2608_en-US_media/S4C10_2608_en-US_images/Manage%20PurchaseOrdersStock.png)
+![Manage Purchase Orders - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/c1ca5800-e42a-4480-847a-08dc42769366/S4C10_2608_en-US_media/S4C10_2608_en-US_images/Manage%20PurchaseOrdersStock.png)
 
 Ukážka spojuje prehľad nákupných objednávok s obrazovkou novej objednávky. Skontrolujte dodávateľa, typ dokumentu, menu, materiál, objednávané množstvo a cenu.
 
@@ -326,7 +326,7 @@ Ukážka spojuje prehľad nákupných objednávok s obrazovkou novej objednávky
 
 ### 📦 Post Goods Receipt for Purchasing Document
 
-![Post Goods Receipt for Purchasing Document - autentická snímka SAP Fiori](https://learning.sap.com/service/media/topic/c1ca5800-e42a-4480-847a-08dc42769366/S4C10_2608_en-US_media/S4C10_2608_en-US_images/PostGoodsRStock.png)
+![Post Goods Receipt for Purchasing Document - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/c1ca5800-e42a-4480-847a-08dc42769366/S4C10_2608_en-US_media/S4C10_2608_en-US_images/PostGoodsRStock.png)
 
 Pri príjme tovaru porovnajte otvorené a dodané množstvo, závod, skladové miesto a druh zásoby. Zaúčtovanie predstavuje skutočný skladový pohyb; cvičenia vykonávajte iba v cvičnom prostredí.
 
@@ -334,7 +334,7 @@ Pri príjme tovaru porovnajte otvorené a dodané množstvo, závod, skladové m
 
 ### 🧾 Create Supplier Invoice
 
-![Create Supplier Invoice - autentická snímka SAP Fiori](https://learning.sap.com/service/media/topic/c1ca5800-e42a-4480-847a-08dc42769366/S4C10_2608_en-US_media/S4C10_2608_en-US_images/Create%20SupplierInvoiceStock.png)
+![Create Supplier Invoice - ukážka rozhrania SAP Fiori](https://learning.sap.com/service/media/topic/c1ca5800-e42a-4480-847a-08dc42769366/S4C10_2608_en-US_media/S4C10_2608_en-US_images/Create%20SupplierInvoiceStock.png)
 
 Ukážka vytvorenia dodávateľskej faktúry uzatvára nákupný tok. Overte nadväznosť faktúry na objednávku a príjem, množstvo a hodnotu podľa dokladov.
 
