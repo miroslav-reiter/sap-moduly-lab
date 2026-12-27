@@ -123,6 +123,22 @@ SAP Learning opisuje deväť fáz v príslušnom fázovom modeli: iniciácia, po
 
 📚 [SAP Learning - Introducing the Phase Model](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-asset-management/introducing-the-phase-model_d67a4149-addc-47a6-a93e-6f8c34d54323)
 
+## 🖼️ Autentické ukážky používateľského rozhrania SAP PM
+
+Tieto snímky pochádzajú priamo z verejného výukového scenára SAP S/4HANA Utilities na SAP Learning. Ide o moderné Fiori rozhranie plánovania údržby v SAP S/4HANA, nie o snímky klasických ECC transakcií IW21 alebo IW31. Obrázky zostávajú na serveri pôvodného zdroja.
+
+### 📊 Maintenance Planning Overview - prehľad plánovania údržby
+
+![SAP Fiori Maintenance Planning Overview s kartami objednávok, hlásení, chýbajúcich komponentov a priorít](https://learning.sap.com/service/media/topic/c950dbac-fc65-43a0-928d-fe68c9d734bb/IUT22_2501_en-US_media/IUT22_2501_en-US_images/U7_Maintenance_Planning2.png)
+
+Zdroj a obrazové práva: [SAP Learning - Exploring Inspection and Certification](https://learning.sap.com/courses/configuring-device-management-in-sap-s-4hana-utilities/exploring-inspection-and-certification). Plánovač sleduje otvorené hlásenia, zákazky údržby, chýbajúce komponenty a množstvá podľa priority. Z karty Orders for Planning sa dostane k zákazkám čakajúcim na plánovanie.
+
+### 📋 Maintenance Orders for Planning - zoznam zákaziek údržby
+
+![SAP Fiori Maintenance Orders for Planning - zoznam zákaziek s technickými objektmi, pracoviskami a plánovanými termínmi](https://learning.sap.com/service/media/topic/c950dbac-fc65-43a0-928d-fe68c9d734bb/IUT22_2501_en-US_media/IUT22_2501_en-US_images/U7_Maintenance_Planning5.png)
+
+Zdroj a obrazové práva: [SAP Learning - Exploring Inspection and Certification](https://learning.sap.com/courses/configuring-device-management-in-sap-s-4hana-utilities/exploring-inspection-and-certification). Ukážka z výukového scenára kontroly meracích zariadení zobrazuje filtrované zákazky, technický objekt, hlavné pracovisko a plánovaný začiatok a koniec. Odkaz Display Maintenance Order slúži na prechod k detailu vybranej zákazky.
+
 ## 🔗 Integrácia s ďalšími modulmi
 
 | Modul | Význam |
