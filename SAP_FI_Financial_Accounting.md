@@ -493,6 +493,26 @@ Používateľ zadáva faktúru s dátumom dokladu v predchádzajúcom mesiaci. D
 - [ ] Neobchádzam blokácie, oprávnenia alebo uzávierkové kontroly.
 - [ ] Dôkazy zaznamenávam bez súkromných údajov a zmeny nechávam schváliť.
 
+## 🖥️ Autentické ukážky používateľského rozhrania SAP FI
+
+### 📄 Hlavička a položky účtovného dokladu
+
+![SAP FI - zobrazenie hlavičky a jednotlivých položiek účtovného dokladu](https://learning.sap.com/service/media/topic/d44950c7-692b-4757-99e2-c22cc0bdc92b/F1122_2608_en-US_media/F1122_2608_en-US_images/U1_L2_nHeader_LineItemScreen.png)
+
+Na ukážke rozlišujeme údaje platné pre celý doklad od údajov konkrétnej účtovnej položky. Pri kontrole dokladu sa zamerajte na dátum účtovania, menu, typ dokladu a potom na účty a hodnoty jednotlivých položiek.
+
+Zdroj: [SAP Learning - štruktúra dokladu a kontrolné prvky účtovania](https://learning.sap.com/courses/explaining-general-concepts-of-postings/describing-the-structure-of-a-document-and-identifying-some-of-the-most-relevant-control-elements-of-record-to-report-postings_b964f82c-3b41-47da-b4df-b6320c3c4a23). © 2026 SAP SE or an SAP affiliate company. All rights reserved.
+
+### 🧾 Post General Journal Entries - výber typu dokladu
+
+![SAP Fiori - Post General Journal Entries a výber Journal Entry Type](https://learning.sap.com/service/media/topic/d44950c7-692b-4757-99e2-c22cc0bdc92b/F1122_2608_en-US_media/F1122_2608_en-US_images/U1_L2_JournType.png)
+
+Ukážka aplikácie SAP Fiori pre účtovanie dokladu ilustruje význam typu účtovného dokladu. Pred zápisom v testovacom prostredí overte, ktorý typ zodpovedá ekonomickej podstate transakcie a aké kontroly vyplývajú z nastavení konkrétneho účtovného okruhu.
+
+Zdroj: [SAP Learning - typ dokladu a kontrolné prvky](https://learning.sap.com/courses/explaining-general-concepts-of-postings/describing-the-structure-of-a-document-and-identifying-some-of-the-most-relevant-control-elements-of-record-to-report-postings_b964f82c-3b41-47da-b4df-b6320c3c4a23). © 2026 SAP SE or an SAP affiliate company. All rights reserved.
+
+Snímky sú neupravené ukážky označených funkcií z verejných vzdelávacích zdrojov SAP, nie záznamy zákazníckeho systému. Názvy, rozloženie a dostupnosť polí sa môžu líšiť podľa edície, verzie, roly a konfigurácie. Slúžia výlučne na vzdelávacie vysvetlenie; tento nezávislý materiál neznamená partnerstvo ani schválenie zo strany SAP. SAP a SAP S/4HANA sú ochranné známky alebo registrované ochranné známky SAP SE alebo jeho pridružených spoločností. [Pravidlá použitia snímok SAP](https://www.sap.com/about/legal/copyright.html).
+
 ## 📚 Oficiálne zdroje a ďalšie štúdium
 
 1. [SAP Learning - Outlining Financial and Management Accounting](https://learning.sap.com/courses/executing-basic-erp-processes-with-sap-s-4hana/outlining-financial-and-management-accounting)
