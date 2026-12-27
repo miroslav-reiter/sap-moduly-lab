@@ -21,10 +21,10 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 | Modul | Oblasť | Materiály |
 |---|---|---|
 | 🏭 **SAP PP** (Production Planning) | Plánovanie a riadenie výroby | [SAP PP - praktický sprievodca a cvičenia](SAP_PP.md) |
-| 📦 **SAP MM** (Materials Management) | Nákup a materiálové hospodárstvo | Pripravuje sa |
-| 🛒 **SAP SD** (Sales and Distribution) | Predaj a distribúcia | Pripravuje sa |
-| 💰 **SAP FI** (Financial Accounting) | Finančné účtovníctvo | Pripravuje sa |
-| 📊 **SAP CO** (Controlling) | Náklady a controlling | Pripravuje sa |
+| 📦 **SAP MM** (Materials Management) | Nákup a materiálové hospodárstvo | [SAP MM - praktický sprievodca a cvičenia](SAP_MM.md) |
+| 🛒 **SAP SD** (Sales and Distribution) | Predaj a distribúcia | [SAP SD - praktický sprievodca a cvičenia](SAP_SD.md) |
+| 💰 **SAP FI** (Financial Accounting) | Finančné účtovníctvo | [SAP FI - praktický sprievodca a cvičenia](SAP_FI.md) |
+| 📊 **SAP CO** (Controlling) | Náklady a controlling | [SAP CO - praktický sprievodca a cvičenia](SAP_CO.md) |
 | ✅ **SAP QM** (Quality Management) | Riadenie kvality | [SAP QM - praktický sprievodca a cvičenia](SAP_QM.md) |
 
 ## 🔗 Prepojenie modulov v podniku
