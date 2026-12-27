@@ -1,0 +1,413 @@
+# 🏭 SAP PP - Production Planning
+
+**SAP PP (Production Planning)** je modul, respektíve funkčná oblasť systému SAP ERP a SAP S/4HANA, ktorá slúži na plánovanie a riadenie výroby. Spája dopyt po výrobkoch, dostupnosť materiálov, výrobné kapacity, kmeňové dáta a realizáciu výrobného plánu. V terminológii SAP S/4HANA sa používa aj širšie označenie **SAP S/4HANA Manufacturing**.
+
+Podnik tak môže plánovať, čo, kedy, kde a v akom množstve vyrobí, preveriť potrebu komponentov, spracovať výrobnú zákazku a vyhodnotiť jej skutočný priebeh.
+
+📚 [Oficiálny úvod do SAP S/4HANA Manufacturing](https://learning.sap.com/courses/applying-business-processes-in-production-planning-and-manufacturing-operations/what-is-sap-s-4hana-manufacturing_e287259e-1495-4384-a1cb-d77c107646d0)
+
+## 📌 Na čo sa používa SAP PP
+
+- 📈 **Plánovanie potreby výrobkov** podľa prognóz a objednávok zákazníkov
+- 🧮 **Material Requirements Planning (MRP)** na výpočet materiálových potrieb v čase
+- 📋 **Kmeňové dáta výroby** na definovanie materiálu, komponentov a výrobných operácií
+- ⏱️ **Plánovanie kapacít a termínov** podľa možností zariadení a pracovísk
+- 🏗️ **Výrobné zákazky** na autorizované vykonanie výroby
+- 📦 **Výdaj komponentov a príjem hotových výrobkov** v integrácii s MM
+- ✅ **Potvrdzovanie operácií**, odvedené množstvo, čas a nepodarky
+- 📊 **Vyhodnocovanie výroby a nákladov** v prepojení s CO, FI, QM a ostatnými oblasťami
+
+Plánovanie a realizácia sú dve rozdielne činnosti. Plánovaná zákazka je návrh zásobovania, zatiaľ čo výrobná zákazka v diskrétnej výrobe predstavuje konkrétny riadiaci dokument výroby. Samotné vytvorenie plánovanej zákazky neznamená, že materiál bol reálne vyrobený.
+
+## ⚙️ Základné typy výroby
+
+| Typ výroby | Charakteristika | Typický riadiaci objekt | Príklad |
+|---|---|---|---|
+| 🛠️ **Diskrétna výroba** (Discrete Manufacturing) | Výrobok pozostáva z jednotlivých dielov a operácií, často sa sledujú konkrétne zákazky | Production Order, BOM, Routing, Work Center | Bicykel, čerpadlo, strojová súčiastka |
+| 🧪 **Procesná výroba** (Process Manufacturing, PP-PI) | Produkcia podľa receptúry, dávky a fáz. Môže obsahovať vedľajšie produkty a technologické parametre | Process Order, Master Recipe, Resource | Farby, potraviny, chemikálie |
+| 🔄 **Opakovaná výroba** (Repetitive Manufacturing, REM) | Veľké série štandardných výrobkov na linke, dôraz na množstvo za obdobie a kontinuálny tok výroby | Planned Order, výrobná linka, výrobná verzia, Product Cost Collector podľa nastavenia | Skrutky, štandardné automobilové diely |
+
+Typ výroby sa nevyberá podľa názvu odboru, ale podľa reálneho výrobného postupu, potreby sledovateľnosti, kalkulácie, kapacít a spôsobu riadenia výrobných zákaziek.
+
+**Stratégie plánovania dopytu**
+
+| Stratégia | Princíp |
+|---|---|
+| 📦 Make-to-Stock (MTS) | Výroba na sklad na základe očakávaného dopytu, napríklad prognózy |
+| 🧾 Make-to-Order (MTO) | Výroba na konkrétnu zákaznícku objednávku; skladové a plánovacie segmenty závisia od nastavenej stratégie |
+| 🧩 Assemble-to-Order (ATO) | Príprava komponentov vopred a dokončenie konfigurácie alebo montáže podľa objednávky |
+
+Zdroj: [SAP Learning - Overview of the Three Production Types](https://learning.sap.com/courses/applying-business-processes-in-production-planning-and-manufacturing-operations/overview-of-the-three-production-types_e8f8195a-a09b-484f-a606-30019bbdfc07)
+
+## 🏢 Organizačná štruktúra SAP PP
+
+| Jednotka alebo plánovací objekt | Význam | Modelový príklad |
+|---|---|---|
+| 🌐 **Client (Mandant)** | Logicky samostatný SAP klient s vlastnými organizačnými a aplikačnými dátami | 100 |
+| 🏢 **Company Code (Účtovný okruh)** | Účtovná jednotka, pre ktorú sa vedie finančné účtovníctvo | 1000 |
+| 🏭 **Plant (Závod)** | Jednotka logistiky, výroby, skladovania alebo plánovania | 1100 |
+| 📦 **Storage Location (Skladové miesto)** | Členenie zásob v rámci závodu | RM01, FG01 |
+| 🧭 **MRP Area (Oblasť MRP)** | Samostatná oblasť plánovania materiálov podľa konfigurácie | MRP oblasť závodu alebo samostatná skladová oblasť |
+| 🧑‍💼 **MRP Controller (Disponent MRP)** | Identifikátor zodpovednosti za plánovanie materiálov v závode | P01 |
+| 🏗️ **Work Center (Pracovisko)** | Kmeňový objekt pre vykonanie operácie, kapacity, termínovanie a kalkuláciu | WC-ASM |
+| 🧪 **Resource (Zdroj)** | Kmeňový objekt zdrojov pri procesnej výrobe | RES-MIX |
+
+Mandant, účtovný okruh, závod a skladové miesto sú organizačná štruktúra. **MRP Controller a Work Center nepatria do rovnakej právnej či účtovnej hierarchie**; ide o plánovaciu zodpovednosť a kmeňový objekt.
+
+```mermaid
+flowchart TD
+    C["🌐 Mandant 100"] --> CC["🏢 Účtovný okruh 1000"]
+    CC --> P["🏭 Závod 1100"]
+    P --> R["📦 RM01: Suroviny"]
+    P --> F["📦 FG01: Hotové výrobky"]
+    P -.-> W["🏗️ WC-ASM: Pracovisko"]
+    P -.-> M["🧭 MRP oblasť a disponent P01"]
+    classDef structure fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:2px;
+    classDef planning fill:#fff0d6,stroke:#a64b00,color:#172033,stroke-width:2px;
+    class C,CC,P,R,F structure;
+    class W,M planning;
+```
+
+Zdroj: [SAP Learning - Analyzing Manufacturing Organizational Structure and Master Data](https://learning.sap.com/courses/configuring-sap-s-4hana-cloud-public-edition-manufacturing-production-planning/analyzing-manufacturing-organizational-structure-and-master-data_e3818cf3-6696-45cf-a502-f6f221ed4d2d)
+
+## 🧩 Kmeňové dáta výroby (Master Data)
+
+| Kmeňový objekt | Účel | Čo preveriť |
+|---|---|---|
+| 📦 **Material Master (Kmeň materiálu)** | Identifikácia výrobku, polotovaru alebo komponentu; plánovacie a logistické parametre | Závod, jednotka množstva, procurement type, MRP type, lot size, termíny a časové údaje |
+| 🧱 **Bill of Materials - BOM (Kusovník)** | Komponenty a ich množstvá potrebné na výrobu | Alternatíva, platnosť, základné množstvo, jednotky a množstvo komponentov |
+| 🏗️ **Work Center (Pracovisko)** | Kde a akými zdrojmi sa operácia realizuje | Dostupná kapacita, vzorce, kalendár, nákladové stredisko podľa nastavenia |
+| 📋 **Routing (Výrobný postup)** | Určuje postupnosť operácií a údaje na termínovanie a náklady | Pracovisko, časy, riadiaci kľúč, platnosť, alternatíva |
+| 🧪 **Master Recipe (Kmeňová receptúra)** | Opis operácií a fáz procesnej výroby | Zdroj, fázy, materiálové priradenia a technologický postup |
+| 🔗 **Production Version (Výrobná verzia)** | Vyberá vhodnú kombináciu kusovníka a routingu alebo receptúry podľa množstva a platnosti | Dátumy, rozsah dávok, alternatíva BOM, priradený postup, výsledok kontroly konzistencie |
+
+V SAP S/4HANA je výrobná verzia dôležitou súčasťou výberu relevantného kusovníka a postupu. Existujú rozdiely oproti historickému ERP, preto treba pravidlá konkrétnej edície overiť. Pri nesprávnej platnosti alebo nesúlade verzie môže plánovanie vybrať iný postup alebo nevytvoriť očakávanú zákazku.
+
+```mermaid
+flowchart TD
+    MAT["📦 Kmeň materiálu"] --> VER["🔗 Výrobná verzia"]
+    BOM["🧱 BOM"] --> VER
+    RT["📋 Routing / receptúra"] --> VER
+    WC["🏗️ Pracovisko / zdroj"] --> RT
+    VER --> PO["🏭 Výrobná alebo procesná zákazka"]
+    classDef master fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:2px;
+    classDef check fill:#fff0d6,stroke:#a64b00,color:#172033,stroke-width:2px;
+    classDef output fill:#e4f6ed,stroke:#087844,color:#172033,stroke-width:2px;
+    class MAT,BOM,RT,WC master;
+    class VER check;
+    class PO output;
+```
+
+📚 [SAP Learning - Master Data as the Foundation](https://learning.sap.com/courses/applying-business-processes-in-production-planning-and-manufacturing-operations/master-data-as-the-foundation_f99f1ecc-3b91-44a2-9533-4ebd882f029e)
+
+📚 [SAP Learning - Analyzing Master Data Selection](https://learning.sap.com/courses/manage-production-orders-in-sap-s-4hana-manufacturing/analyzing-master-data-selection)
+
+## 🔄 Výrobný proces od dopytu po hotový výrobok
+
+Nasleduje zjednodušený model diskrétnej výroby na sklad. Skutočná firma môže používať dodatočné uvoľňovanie, skladové kroky, kontrolu kvality, automatické potvrdenia alebo iné poradie podľa konfigurácie.
+
+```mermaid
+flowchart TD
+    A["📈 Dopyt: prognóza / zákaznícka objednávka"] --> B["🧮 MRP: potreba materiálu v čase"]
+    B --> C{"Spôsob obstarania"}
+    C -->|"Externý nákup"| D["📦 Návrh nákupu / MM"]
+    C -->|"Interná výroba"| E["📋 Plánovaná zákazka"]
+    E --> F["🏭 Výrobná zákazka"]
+    F --> G{"Komponenty a kapacity dostupné?"}
+    G -->|"Nie"| H["⚠️ Analýza výnimky a nový termín"]
+    D -.->|"Doplnenie komponentov"| G
+    H --> G
+    G -->|"Áno"| I["✅ Uvoľnenie podľa procesu"]
+    I --> J["⚙️ Výdaj / staging komponentov a operácie"]
+    J --> K["📝 Potvrdenie množstva, času a nepodarkov"]
+    K --> L["📦 Príjem hotového výrobku"]
+    L --> M["📊 Kontrola nákladov a uzavretie"]
+    classDef normal fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:2px;
+    classDef success fill:#e4f6ed,stroke:#087844,color:#172033,stroke-width:2px;
+    classDef warning fill:#fff0d6,stroke:#a64b00,color:#172033,stroke-width:2px;
+    class A,B,D,E,F,J,K normal;
+    class I,L,M success;
+    class C,G,H warning;
+```
+
+### 📈 Dopyt a materiálové plánovanie (MRP)
+
+Pri MRP systém porovnáva časovo rozložené potreby so zásobami a očakávanými príjmami. Zohľadňuje napríklad spôsob obstarania, veľkosť dávky, bezpečnostnú zásobu, obstarávacie časy a viacúrovňový kusovník.
+
+Pri internej výrobe MRP môže vytvoriť plánovanú zákazku; pri externom nákupe môže vytvoriť návrh obstarania. Dôležité je overiť termín, množstvo, typ požiadavky a dostupnosť. **Výsledok MRP nie je dôkazom kapacitnej realizovateľnosti plánu.** Kapacity treba preveriť samostatne.
+
+### ⏱️ Plánovanie kapacity
+
+Závod môže mať dostatok dielov, ale nemá dostatok strojových hodín. Porovnávame požadovanú kapacitu zo zákaziek s dostupnou kapacitou podľa pracoviska, kalendára, zmien, odstávok a vzorcov.
+
+Kapacitné plánovanie pomáha rozhodnúť, či treba posunúť termín zákazky, presunúť operáciu na overené alternatívne pracovisko, upraviť plán dávok alebo zabezpečiť ďalšiu kapacitu. Nespravujeme dáta obchádzaním platnosti výrobných verzií.
+
+### 🏗️ Výrobná zákazka a realizácia
+
+Obsahuje najmä materiál, množstvo, termíny, operácie, komponenty a ich rezervácie. Typické stavy klasickej výrobnej zákazky:
+
+| Stav | Význam |
+|---|---|
+| 🆕 CRTD | Created - zákazka vytvorená |
+| ✅ REL | Released - zákazka uvoľnená |
+| ⏳ PCNF | Partially Confirmed - čiastočne potvrdená |
+| 📝 CNF | Confirmed - potvrdená |
+| 📦 DLV | Delivered - dodaná podľa dodacích pravidiel |
+| 🔧 TECO | Technically Completed - technicky dokončená |
+| 🔒 CLSD | Closed - uzatvorená |
+
+Stavy môžu existovať súčasne. Potvrdenie operácie nie je automaticky to isté ako príjem výrobku alebo finančné uzatvorenie zákazky. Zápis pohybov závisí od nastavenia, automatizácie a oprávnení.
+
+💡 Typický príklad pohybov zásob: **261** výdaj komponentov do zákazky, **101** príjem výrobku. Prípadné reverzácie **262** a **102** riešime iba v oprávnenom testovacom procese tak, aby zachovali konzistentnosť dokladov a skladových zásob.
+
+📚 [SAP Learning - Understanding MRP in SAP S/4HANA](https://learning.sap.com/courses/exploring-production-planning-in-sap-s-4hana/understanding-mrp-in-sap-s-4hana)
+
+📚 [SAP Learning - Capacity Planning](https://learning.sap.com/courses/exploring-the-capacity-planning-in-sap-s-4hana/outlining-sap-s-4hana-capacity-planning)
+
+## ⌨️ Najpodstatnejšie transakcie SAP PP
+
+> [!IMPORTANT]
+> Prehľad sa vzťahuje predovšetkým na klasické SAP GUI transakcie SAP ERP a SAP S/4HANA On-Premise alebo Private Edition. Existujú aj Fiori aplikácie alebo GUI for HTML. Nie každá transakcia je prístupná v každej edícii a používateľskej roli. Pred použitím si overte verziu, oprávnenie a presný názov transakcie v dokumentácii vášho SAP systému.
+
+🟢 Zobrazenie | 🟠 Plánovací beh alebo zmena | 🔵 Vytvorenie alebo vykonanie
+
+### 📦 Transakcie kmeňových dát
+
+| Transakcia | Úloha |
+|---|---|
+| 🔵 `MM01` / 🟠 `MM02` / 🟢 `MM03` | Vytvorenie, zmena a zobrazenie materiálu |
+| 🔵 `CS01` / 🟠 `CS02` / 🟢 `CS03` | Vytvorenie, zmena a zobrazenie materiálového kusovníka |
+| 🟢 `CS15` | Kde sa komponent používa v kusovníkoch (Where-Used List) |
+| 🔵 `CR01` / 🟠 `CR02` / 🟢 `CR03` | Vytvorenie, zmena a zobrazenie pracoviska |
+| 🔵 `CA01` / 🟠 `CA02` / 🟢 `CA03` | Vytvorenie, zmena a zobrazenie výrobného postupu |
+| 🟠 `C223` | Údržba a kontrola výrobných verzií |
+
+### 🧮 Plánovanie a analýza
+
+| Transakcia | Úloha |
+|---|---|
+| 🔵 `MD61` / 🟠 `MD62` / 🟢 `MD63` | Vytvorenie, zmena a zobrazenie plánovaných nezávislých potrieb (PIR) |
+| 🟠 `MD01` | Klasický celkový beh MRP; dostupnosť podľa edície |
+| 🟠 `MD01N` | MRP Live v SAP S/4HANA |
+| 🟠 `MD02` | Klasické viacúrovňové plánovanie jedného materiálu |
+| 🟠 `MD03` | Klasické jednoúrovňové plánovanie jedného materiálu |
+| 🟢 `MD04` | Aktuálny prehľad zásob a potrieb (Stock/Requirements List) |
+| 🔵 `MD11` / 🟠 `MD12` / 🟢 `MD13` | Vytvorenie, zmena a zobrazenie plánovanej zákazky |
+| 🟠 `CO40` | Individuálny prevod plánovanej zákazky na výrobnú zákazku |
+
+### 🏭 Výrobné a procesné zákazky
+
+| Transakcia | Úloha |
+|---|---|
+| 🔵 `CO01` / 🟠 `CO02` / 🟢 `CO03` | Vytvorenie, zmena a zobrazenie výrobnej zákazky |
+| 🟢 `COOIS` | Informačný systém výrobných zákaziek |
+| 🔵 `CO11N` | Potvrdenie operácie výrobnej zákazky |
+| 🔵 `CO15` | Potvrdenie výrobnej zákazky na úrovni zákazky |
+| 🔵 `COR01` / 🟠 `COR02` / 🟢 `COR03` | Vytvorenie, zmena a zobrazenie procesnej zákazky |
+| 🔵 `MIGO` | Pohyby materiálu, podľa typu pohybu napríklad výdaj alebo príjem |
+| 🟢 `MMBE` | Prehľad zásob materiálu |
+
+### 🖥️ SAP GUI a SAP Fiori
+
+| Činnosť | Klasická transakcia / cesta | Príklady SAP Fiori |
+|---|---|---|
+| 📦 Materiál | `MM03` | Manage Product Master Data (F1602) |
+| 🧱 Kusovník | `CS03` | Maintain Bill of Material (F1813), Visualize Bill of Material (F7802) |
+| 🔗 Výrobné verzie | `C223` | Manage Production Versions - C223 podľa edície |
+| 📈 Potreby a plánovanie | `MD61`, `MD01N` | Maintain PIRs (F3445), Schedule MRP Runs (F1339) |
+| 🧭 Pokrytie materiálu | `MD04` | Monitor Stock / Requirements List (MD04), Monitor Material Coverage |
+| 🏭 Zákazky | `CO03`, `COOIS` | Manage Production Orders (F2336) |
+| 📝 Potvrdenie operácií | `CO11N` | Confirm Production Operation (F3069) |
+
+Niektoré aplikácie majú podobný účel, ale odlišné funkcie a rozhranie. Aplikáciu neoznačujeme ako plnohodnotnú náhradu transakcie bez kontroly konkrétnej edície, verzie, rozsahu a používateľskej roly.
+
+📚 Overenie kódov a aplikácií: [SAP Help - Transaction Codes and Tables](https://help.sap.com/docs/support_content/sapo/3354621462.html), [SAP Help - CBP Transaction Codes](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af9ef57f504840d2b81be8667206d485/757db6535fe6b74ce10000000a174cb4.html), [SAP Help - BOM Apps](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/18ee18df146f46e9a7738186eebceaa7/5e641f76c48f43aea26fa0a1f698d689.html) a [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/).
+
+### 🔍 Autentické ukážky používateľského rozhrania
+
+Na precvičovanie orientácie v rozhraní použite verejne dostupné oficiálne lekcie a dokumentáciu SAP. Vizuály sa môžu líšiť podľa jazyka, verzie a témy rozhrania.
+
+- [SAP Learning - Processing Material Procurement (ukážka Stock/Requirements List)](https://learning.sap.com/courses/project-logistics-control-in-sap-s-4hana/processing-material-procurement)
+- [SAP Help - Monitor Stock / Requirements List (MD04)](https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/daf35d93b67542c0b1f6a18807e9f6e9.html)
+- [SAP Help - Display Production Order (CO03)](https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/e8021fefc094432eb038bcd7f3ea98fc.html)
+- [SAP Help - Manage Material Coverage](https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/31c16f543e0de830e10000000a44538d.html)
+- [SAP Help - Manage Production Orders or Process Orders](https://help.sap.com/docs/SAP_FIORI/5d441ea8c6ba4ee798d1a679165b3970/16426353b4456655e10000000a423f68.html)
+
+Odkazy smerujú na oficiálne zdroje, nie na lokálnu kópiu cudzieho rozhrania. Reálne študijné snímky z vlastného autorizovaného systému možno doplniť po kontrole, že neobsahujú dôverné údaje.
+
+## 🔗 Integrácia SAP PP s ďalšími modulmi
+
+| Modul | Príklad spolupráce s PP |
+|---|---|
+| 📦 **MM** | Zásobovanie komponentmi, nákupné požiadavky, pohyby materiálu |
+| 🛒 **SD** | Dopyt zákazníka, termín požiadavky, výroba na objednávku |
+| 💰 **FI** | Relevantné účtovné doklady pri pohyboch zásob a finančných operáciách |
+| 📊 **CO** | Kalkulácia, plánované a skutočné náklady zákaziek, odchýlky a vyúčtovanie |
+| ✅ **QM** | Kontrola kvality komponentov, výrobných operácií a hotového materiálu |
+| 🔧 **PM / EAM** | Dostupnosť zariadení a údržbové odstávky |
+| 🚚 **EWM** | Skladová logistika, staging komponentov a manipulácia s výrobkami |
+
+## 👨‍💻 Kto je a čo robí SAP PP konzultant
+
+SAP PP konzultant pomáha prepojiť výrobné požiadavky podniku s funkciami SAP. Spolupracuje s plánovačmi, výrobnými technológmi, pracovníkmi skladu, nákupom, controllingom a IT.
+
+| Oblasť práce | Praktický výstup konzultanta |
+|---|---|
+| 🔎 Analýza procesov | Popis existujúceho stavu, procesné mapy, konkrétne problémy a očakávania |
+| 🧭 Návrh cieľového procesu | Fit-to-standard workshop, rozhodnutie o scenároch výroby a integráciách |
+| ⚙️ Konfigurácia | Návrhy nastavenia MRP, výrobných zákaziek, termínovania a pracovísk |
+| 🧩 Kmeňové dáta | Dátová mapa, pravidlá tvorby materiálov, kusovníkov, postupov a verzií |
+| 🔗 Integrácia | Návrh väzieb MM, SD, QM, CO, FI alebo externých výrobných systémov |
+| 🧪 Testovanie | Test cases, vstupy, očakávané výsledky, dôkazy a evidencia chýb |
+| 🚚 Migrácia dát | Kontrola kvality, mapovanie, testovacie nahratie a odsúhlasenie výsledkov |
+| 🎓 Školenie používateľov | Návody, pracovné scenáre a podpora pri zaškolení |
+| 🚨 Podpora prevádzky | Analýza incidentov, príčiny chýb a návrhy bezpečných náprav |
+
+Konzultant nerozhoduje za plánovača o výrobe bez schválenej podnikovej kompetencie. Pri probléme najprv identifikuje dopad a príčinu, navrhne riešenie, otestuje ho v neprodukčnom prostredí a až po schválení sa zmena dostane do produkcie podľa pravidiel firmy.
+
+## 🧪 Praktický SAP PP lab
+
+Všetky nižšie uvedené hodnoty sú **fiktívny výukový príklad**. Kódy nemajú odkazovať na skutočný zákaznícky podnik a do produkčného systému nič nezapisujeme. Úlohy sa dajú vyriešiť aj v tabuľkovom procesore bez licencie SAP.
+
+### 📦 Cvičenie 1 - Overenie potrieb a kusovníka
+
+Montážny závod 1100 vyrába montážnu súpravu FG-100.
+
+```text
+Materiál: FG-100
+Závod: 1100
+Požadované množstvo: 100 ks
+Termín potreby: 15.1.
+Disponibilná počiatočná zásoba: 20 ks
+Potvrdený príjem pred termínom potreby: 30 ks
+Pre zjednodušenie bezpečnostná zásoba: 0 ks
+Pre zjednodušenie bez minimálnej dávky, scrap faktora a ďalších potrieb
+```
+
+| Komponent | Množstvo na 1 FG-100 | Zásoba | Včasný plánovaný príjem |
+|---|---:|---:|---:|
+| RM-210 Bočnica | 2 ks | 60 ks | 0 ks |
+| RM-220 Skrutka | 4 ks | 120 ks | 60 ks |
+| RM-230 Rozpera | 1 ks | 50 ks | 0 ks |
+
+**Zadanie**
+
+1. Vypočítajte čistú potrebu výroby FG-100.
+2. Vypočítajte celkovú potrebu komponentov pre novú výrobnú dávku.
+3. Určite, ktoré komponenty chýbajú, aby sa dalo vyrobiť celé množstvo.
+4. V školskom SAP systéme si bez úprav zobrazte materiál `MM03`, kusovník `CS03` a plánovaciu situáciu `MD04` pre jeden vlastný schválený modelový materiál.
+
+**Kontrola výsledku**
+
+| Materiál | Potreba novej výroby | Pokrytie | Chýba |
+|---|---:|---:|---:|
+| FG-100 | 100 ks | 50 ks | 50 ks výroby |
+| RM-210 | 100 ks | 60 ks | 40 ks |
+| RM-220 | 200 ks | 180 ks | 20 ks |
+| RM-230 | 50 ks | 50 ks | 0 ks |
+
+Výsledok ukazuje iba model čistých množstiev. Skutočný MRP vykonáva časové plánovanie podľa ďalších parametrov a jednotlivých prvkov.
+
+### 📋 Cvičenie 2 - Diagnostika nevhodnej výrobnej verzie
+
+Plánovač vytvára zákazku na 50 ks FG-100 s dátumom 15.1. Výrobná verzia 0001 má rozsah dávky 1 až 40 ks. Verzia 0002 má rozsah 41 až 200 ks, ale jej platnosť začína 1.2.
+
+**Zadanie**
+
+- Zistite, prečo ani jedna z uvedených výrobných verzií nespĺňa obe kritériá.
+- Navrhnite, aké podklady musí technológ potvrdiť pred zmenou verzie.
+- Skontrolujte vzťah medzi alternatívou kusovníka, routingom a pracoviskom.
+- Spíšte testovací prípad s hraničným množstvom 40 ks a 41 ks a s termínom 1.2.
+
+**Kontrola výsledku:** verzia 0001 nespĺňa množstevný rozsah, verzia 0002 ešte nie je platná. Nejde o chybu, ktorú riešime len prepisom dátumu. Najprv sa musí overiť technologická realizovateľnosť, schválenie dátových vlastníkov a ďalšie kritériá výberu.
+
+### ⏱️ Cvičenie 3 - Kapacitný konflikt
+
+Pre dávku 50 ks použite zjednodušené časy jedného pracoviska:
+
+```text
+Pracovisko: WC-ASM
+Nastavovací čas dávky: 20 min
+Čas operácie na kus: 6 min
+Disponibilná kapacita daného termínu: 240 min
+```
+
+**Zadanie:** vypočítajte celkovú kapacitnú potrebu a preťaženie. Navrhnite dva možné spôsoby riešenia a vysvetlite, prečo nemôže samotný dostatok komponentov zaručiť dodanie.
+
+**Kontrola výsledku:** 20 + 50 × 6 = 320 minút. V porovnaní s 240 minútami dostupnej kapacity ide o rozdiel 80 minút. Možnosťou je schválené termínovanie do ďalšej zmeny alebo použitie vopred validovaného alternatívneho pracoviska. Rozdelenie dávky môže priniesť ďalší nastavovací čas, preto ho treba prepočítať.
+
+### 📝 Cvičenie 4 - Zákazka, potvrdenia a sklad
+
+Modelová výrobná zákazka požaduje 50 ks. Vo výrobe vzniklo 48 vyhovujúcich kusov a 2 nepodarky.
+
+**Zadanie**
+
+1. Rozlíšte plánované množstvo, vyhovujúce množstvo a nepodarky.
+2. Zistite, aký je nedostatok voči pôvodnej potrebe 50 vyhovujúcich kusov.
+3. Uveďte, z ktorých dokladov sa preverí výdaj komponentov a príjem hotového výrobku.
+4. Vysvetlite rozdiel medzi potvrdením operácie a príjmom výrobku, najmä ak je aktívny automatický backflush alebo automatický príjem.
+
+**Kontrola výsledku:** vyhovujúcich je 48 ks, chýbajú 2 ks voči plánovanému vyhovujúcemu výstupu, podiel nepodarkov pri 50 spracovaných kusoch je 4 %. Dvojité účtovanie automatického výdaja alebo príjmu je chyba, ktorej sa vyhneme kontrolou reálnych materiálových dokladov.
+
+### 📊 Cvičenie 5 - Model skutočných nákladov
+
+| Položka | Množstvo | Jednotková hodnota | Modelové náklady |
+|---|---:|---:|---:|
+| RM-210 | 100 ks | 2,50 € | 250 € |
+| RM-220 | 200 ks | 0,15 € | 30 € |
+| RM-230 | 50 ks | 1,00 € | 50 € |
+| Strojový čas | 5 h | 42 € | 210 € |
+| Pracovný čas | 4 h | 18 € | 72 € |
+
+**Zadanie:** spočítajte náklady a vypočítajte náklady na jeden vyhovujúci kus z cvičenia 4. Porovnajte s modelovým cieľom 12 € na vyhovujúci kus.
+
+**Kontrola výsledku:** 612 € celkovo, 612 / 48 = 12,75 € na vyhovujúci kus; rozdiel oproti cieľu je 0,75 € na kus. Ide o zjednodušený výukový výpočet bez réžie, zúčtovania, vedľajších produktov alebo špecifických pravidiel oceňovania. Skutočné náklady SAP CO môžu byť odlišné.
+
+### 🧑‍💼 Cvičenie 6 - Incident SAP PP konzultanta
+
+Používateľ hlási: výrobná zákazka nie je uvoľnená a v zozname MD04 vidí komponenty po požadovanom termíne.
+
+**Úloha konzultanta**
+
+- Zaznamenajte číslo modelovej zákazky, závod, materiál, požadovaný termín a čas výskytu.
+- Preverte stav zákazky, konkrétne hlásenie, rezervácie, aktuálne zásoby, príjmy a platnosť kmeňových dát.
+- Odlíšte nedostatok zásob, chybu termínovania, nesprávnu výrobnú verziu a problém oprávnenia.
+- Dokumentujte hypotézu, dôkazy, dopad a navrhovanú nápravu.
+- Ak by bolo potrebné meniť dáta alebo konfiguráciu, pripravte testovací prípad mimo produkcie.
+
+**Vzor evidencie incidentu**
+
+```text
+Problém: plánovaný termín výroby nie je zabezpečený
+Očakávanie: potvrdené pokrytie všetkých potrebných komponentov do termínu
+Skutočnosť: jeden alebo viac prvkov má neskorší termín príjmu
+Dôkaz: modelový výpis MD04 a stav výrobnej zákazky
+Hypotéza: nesúlad termínu obstarania a termínu potreby
+Test: posúdenie alternatívneho termínu alebo schváleného zásobovania
+Výsledok: zaznamenať po overení v testovacom prostredí
+```
+
+## ✅ Kontrolný zoznam pred realizáciou
+
+- [ ] Mám povolené výukové prostredie s dostupnou funkčnosťou PP.
+- [ ] Overil som závod, typ výroby, produkt, obdobie a jednotky.
+- [ ] Rozlišujem dopyt, plánovanú zákazku, výrobnú zákazku a príjem výrobku.
+- [ ] Overil som kusovník, routing alebo receptúru, pracovisko a výrobnú verziu.
+- [ ] Overil som zásoby, potreby, termíny a kapacitu.
+- [ ] Rozlišujem plánované a skutočné pohyby, potvrdenia a náklady.
+- [ ] Zmeny nevykonávam v živých podnikových dátach bez schváleného postupu.
+- [ ] Dôkazy kontrolujem podľa aktuálneho stavu systému a bez súkromných údajov.
+
+## 📚 Oficiálne zdroje a ďalšie štúdium
+
+1. [SAP Learning - Discovering the Basics of S/4HANA Manufacturing](https://learning.sap.com/courses/discovering-the-basics-of-s-4hana-manufacturing)
+2. [SAP Learning - Exploring Production Planning in SAP S/4HANA](https://learning.sap.com/courses/exploring-production-planning-in-sap-s-4hana/understanding-mrp-in-sap-s-4hana)
+3. [SAP Learning - Manage Production Orders in SAP S/4HANA Manufacturing](https://learning.sap.com/courses/manage-production-orders-in-sap-s-4hana-manufacturing)
+4. [SAP Learning - Implementing SAP S/4HANA Cloud Public Edition, Manufacturing - Production Planning](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-manufacturing-production-planning)
+5. [SAP Learning - Analyzing the Master Data Relevant to Create Production Orders](https://learning.sap.com/courses/manage-production-orders-in-sap-s-4hana-manufacturing/analyzing-the-master-data-relevant-to-create-production-orders)
+6. [SAP Help - SAP S/4HANA Production Version Migration](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/d3a3eb7caa1842858bf0372e17ad3909/eacf3a5d51224118a4e480911569d19e.html)
+7. [SAP Help - Work Center Display](https://help.sap.com/docs/SAP_ERP_SPV/666b7ae6edfe4c05a90ac0150637f964/6025bf53d25ab64ce10000000a174cb4.html)
+8. [SAP Help - Routing Display](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/69c3a05bb8d44f02bdd2abe5e822da8e/dd24bf53d25ab64ce10000000a174cb4.html)
+9. [SAP Fiori Apps Reference Library](https://fioriappslibrary.hana.ondemand.com/)
+
+[⬅️ Späť na SAP Moduly Lab](README.md)
