@@ -14,6 +14,7 @@ SAP SE je spoločnosť vyvíjajúca podnikové informačné systémy. SAP ERP (E
 - 👥 HCM/HR a Payroll podporujú personálnu administratívu a mzdy.
 - 🏬 WM a MM-IM riadia skladové operácie a evidenciu zásob; PM spravuje údržbu a PS podnikové projekty.
 - 📈 SAP BW podporuje dátové sklady a analytiku; SAP Basis zabezpečuje technickú správu systému.
+- 🛠️ CS a S/4HANA Service podporujú servis zákazníkov, EWM rozšírené skladové procesy a TM dopravu.
 
 SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP S/4HANA je novšia generácia ERP postavená na databáze SAP HANA. SAP GUI je klientské rozhranie a SAP Fiori je moderný používateľský zážitok založený na aplikáciách a rolách. Samotné nainštalovanie SAP GUI alebo ABAP Development Tools nezabezpečí prístup k ERP serveru.
 
@@ -21,7 +22,7 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 
 ## 🗂️ Moduly SAP
 
-| N | Modul | Oblasť | Kľúčové SAP transakcie (ECC / klasické systémy) | Materiály |
+| N | Modul | Oblasť | Kľúčové SAP transakcie a aplikácie | Materiály |
 |---:|---|---|---|---|
 | 1 | 🏭 **SAP PP** (Production Planning) | Plánovanie a riadenie výroby | `MD01` - celkový beh MRP<br>`MD04` - aktuálne zásoby a potreby<br>`CO01` - vytvorenie výrobnej zákazky | [SAP PP](SAP_PP_Production_Planning.md) |
 | 2 | 📦 **SAP MM** (Materials Management) | Nákup a materiálové hospodárstvo | `ME21N` - vytvorenie nákupnej objednávky<br>`MIGO` - zaúčtovanie pohybu materiálu<br>`MIRO` - zadanie dodávateľskej faktúry | [SAP MM](SAP_MM_Materials_Management.md) |
@@ -37,32 +38,88 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 | 12 | ⚙️ **SAP System / Basis** (System Administration) | Technická prevádzka a správa SAP | `SM50` - prehľad pracovných procesov<br>`SM37` - kontrola dávkových úloh<br>`ST22` - analýza runtime chýb ABAP | [SAP System](SAP_System_Basis_Administration.md) |
 | 13 | 📈 **SAP BW** (Business Warehouse) | Dátový sklad a analytika (klasické BW 7.x) | `RSA1` - administrácia BW<br>`RSPC` - procesné reťazce<br>`RSRT` - monitor a test BW dopytov | [SAP BW](SAP_BW_Business_Warehouse.md) |
 | 14 | 📋 **SAP MM-IM** (Inventory Management) | Evidencia zásob, pohybov a fyzická inventúra | `MIGO` - pohyby materiálu<br>`MMBE` - prehľad zásob<br>`MB51` - zoznam materiálových dokladov | [SAP MM-IM](SAP_MM_IM_Inventory_Management.md) |
+| 15 | 🛠️ **SAP CS** (Customer Service) | Servis zákazníkov v klasickom ECC | `IW51` - vytvorenie servisného hlásenia<br>`IW31` - vytvorenie PM/CS zákazky<br>`IW33` - zobrazenie PM/CS zákazky | [SAP CS](SAP_CS_Customer_Service.md) |
+| 16 | 📦 **SAP EWM** (Extended Warehouse Management) | Rozšírené riadenie skladu | `/SCWM/MON` - monitor EWM<br>`/SCWM/PRDI` - správa prichádzajúcej dodávky<br>`/SCWM/PRDO` - správa odchádzajúceho dodacieho príkazu | [SAP EWM](SAP_EWM_Extended_Warehouse_Management.md) |
+| 17 | 🚚 **SAP TM** (Transportation Management) | Plánovanie a riadenie dopravy | `F3637` - Manage Freight Units (Fiori)<br>`/SCMTMS/PLN` - Transportation Cockpit<br>`F3635` - Manage Freight Orders (Fiori) | [SAP TM](SAP_TM_Transportation_Management.md) |
 
-> SAP Payroll a MM-IM sú špecializované oblasti HCM a MM; SAP System/Basis je technická administrácia, SAP BW samostatný analytický produkt. Kódy predstavujú typické transakcie klasických systémov, nie štatistické poradie používania. Ich dostupnosť závisí od verzie, lokalizácie, nasadenia a oprávnení.
+> SAP Payroll a MM-IM sú špecializované oblasti HCM a MM; SAP System/Basis je technická administrácia, SAP BW samostatný analytický produkt. Kódy označujú typické transakcie alebo výslovne uvedené aplikácie SAP Fiori, nie štatistické poradie používania. EWM a TM majú vlastné nástroje; SAP TM Fiori ID nie sú klasické kódy ECC. Klasické CS a moderné SAP S/4HANA Service nie sú totožné. Dostupnosť závisí od verzie, lokalizácie, nasadenia a oprávnení.
 
 
 ## 🔗 Prepojenie modulov v podniku
 
 ```mermaid
-flowchart TD
-    SD["🛒 SD: Predajný dopyt"] --> PP["🏭 PP: Plán výroby"]
-    PP --> MM["📦 MM: Komponenty a zásoby"]
-    PP --> EX["⚙️ Realizácia výroby"]
-    MM --> EX
-    EX --> QM["✅ QM: Kontrola kvality"]
-    EX --> CO["📊 CO: Náklady"]
-    MM --> FI["💰 FI: Účtovné doklady"]
-    EX --> FI
-    QM --> OUT["📦 Hotový výrobok"]
+flowchart TB
+    subgraph LOG["🏭 Obchod, výroba a logistika"]
+        direction TB
+        SD["🛒 SAP SD<br/>Predaj"]
+        PP["🏭 SAP PP<br/>Výroba"]
+        MM["📦 SAP MM<br/>Nákup"]
+        IM["📋 SAP MM-IM<br/>Zásoby"]
+        QM["✅ SAP QM<br/>Kvalita"]
+        WM["🏬 SAP WM<br/>Klasický sklad"]
+        EWM["📦 SAP EWM<br/>Rozšírený sklad"]
+        TM["🚚 SAP TM<br/>Doprava"]
+        SD --> PP --> MM --> IM
+        PP --> QM
+        QM -->|Uvoľnenie zásoby| IM
+        IM --> WM
+        IM --> EWM
+        SD --> TM
+    end
+
+    subgraph SERVICE["🔧 Servis, majetok a projekty"]
+        direction TB
+        PM["🔧 SAP PM<br/>Údržba majetku"]
+        CS["🛠️ SAP CS / Service<br/>Servis zákazníkov"]
+        PS["🗂️ SAP PS<br/>Projekty"]
+        CS ---|Technická realizácia| PM
+    end
+
+    subgraph PEOPLE["👥 Ľudské zdroje a mzdy"]
+        direction TB
+        HCM["👥 SAP HCM / HR<br/>Personálne procesy"]
+        PAY["🧾 SAP Payroll<br/>Mzdy"]
+        HCM --> PAY
+    end
+
+    subgraph FIN["💰 Financie a náklady"]
+        direction LR
+        FI["💰 SAP FI<br/>Účtovníctvo"]
+        CO["📊 SAP CO<br/>Controlling"]
+        FI --- CO
+    end
+
+    BW["📈 SAP BW<br/>Dátový sklad a analytika"]
+    BASIS["⚙️ SAP System / Basis<br/>Technická prevádzka"]
+
+    LOG -->|Doklady a náklady| FIN
+    SERVICE -->|Servisné a projektové náklady| FIN
+    SERVICE -.->|Materiály a služby| MM
+    PAY -->|Mzdové účtovanie| FIN
+    LOG -.->|Logistické dáta| BW
+    FIN -.->|Finančné dáta| BW
+    SERVICE -.->|Servisné dáta| BW
+    PEOPLE -.->|Oprávnené HR dáta| BW
+    BASIS -.-> LOG
+    BASIS -.-> SERVICE
+    BASIS -.-> PEOPLE
+    BASIS -.-> FIN
+    BASIS -.-> BW
+
     classDef module fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:2px;
-    classDef product fill:#e4f6ed,stroke:#087844,color:#172033,stroke-width:2px;
-    class SD,PP,MM,EX,QM,CO,FI module;
-    class OUT product;
+    classDef finance fill:#e4f6ed,stroke:#087844,color:#172033,stroke-width:2px;
+    classDef analytics fill:#fff3dc,stroke:#b7791f,color:#172033,stroke-width:2px;
+    classDef admin fill:#f1e8ff,stroke:#805ad5,color:#172033,stroke-width:2px;
+    class SD,PP,MM,IM,QM,WM,EWM,TM,PM,CS,PS,HCM,PAY module;
+    class FI,CO finance;
+    class BW analytics;
+    class BASIS admin;
 ```
 
-Diagram je zjednodušený príklad výrobného podniku. Prepojenia, účtovné zápisy a kontrola kvality závisia od konkrétnej konfigurácie.
+Diagram ukazuje typické väzby, nie povinné poradie všetkých činností. Predaj môže vyvolať výrobný alebo nákupný dopyt. MM-IM eviduje zásoby a pohyby; WM a EWM predstavujú rozdielne možnosti skladového riadenia podľa nasadenia (nie dva povinné po sebe idúce kroky). TM podporuje plánovanie a realizáciu dopravy. CS prepája servis zákazníka s technickou realizáciou, PM rieši údržbu majetku a PS projekty.
 
-Ďalšie väzby: MM-IM eviduje zásoby a pohyby, WM koordinuje fyzický sklad; PM a PS využívajú materiál a sledujú náklady. HCM a Payroll podporujú personálne a mzdové procesy s integráciou do FI/CO podľa nastavenia. BW konsoliduje údaje pre analytiku; SAP Basis zabezpečuje technickú prevádzku všetkých oblastí.
+FI a CO využívajú finančné údaje a náklady z podnikových procesov. HCM a Payroll podporujú personálnu administratívu a mzdy. BW poskytuje analytiku aj z ďalších oblastí; prenos HR dát vyžaduje primerané oprávnenia a účel spracovania. SAP System/Basis tvorí technické zázemie, nie ďalší procesný krok. Presné prepojenia, účtovné zápisy a dostupnosť funkcií závisia od konkrétnej konfigurácie, produktu a verzie systému.
+
 
 ## 🚀 Rýchly štart
 
