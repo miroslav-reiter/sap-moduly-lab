@@ -1,6 +1,6 @@
 # 🏭 SAP PP - Production Planning
 
-**SAP PP (Production Planning)** je modul, respektíve funkčná oblasť systému SAP ERP a SAP S/4HANA, ktorá slúži na plánovanie a riadenie výroby. Spája dopyt po výrobkoch, dostupnosť materiálov, výrobné kapacity, kmeňové dáta a realizáciu výrobného plánu. V terminológii SAP S/4HANA sa používa aj širšie označenie **SAP S/4HANA Manufacturing**.
+**SAP PP (Production Planning)** je modul, respektíve funkčná oblasť systému SAP ERP (SAP ECC) a SAP S/4HANA, ktorá slúži na plánovanie a riadenie výroby. Spája dopyt po výrobkoch, dostupnosť materiálov, výrobné kapacity, kmeňové dáta a realizáciu výrobného plánu. V terminológii SAP S/4HANA sa používa aj širšie označenie **SAP S/4HANA Manufacturing**.
 
 Podnik tak môže plánovať, čo, kedy, kde a v akom množstve vyrobí, preveriť potrebu komponentov, spracovať výrobnú zákazku a vyhodnotiť jej skutočný priebeh.
 
@@ -167,7 +167,7 @@ Stavy môžu existovať súčasne. Potvrdenie operácie nie je automaticky to is
 ## ⌨️ Najpodstatnejšie transakcie SAP PP
 
 > [!IMPORTANT]
-> Prehľad sa vzťahuje predovšetkým na klasické SAP GUI transakcie SAP ERP a SAP S/4HANA On-Premise alebo Private Edition. Existujú aj Fiori aplikácie alebo GUI for HTML. Nie každá transakcia je prístupná v každej edícii a používateľskej roli. Pred použitím si overte verziu, oprávnenie a presný názov transakcie v dokumentácii vášho SAP systému.
+> Prehľad sa vzťahuje predovšetkým na klasické SAP GUI transakcie SAP ERP (SAP ECC) a SAP S/4HANA On-Premise alebo Private Edition. Existujú aj Fiori aplikácie alebo GUI for HTML. Nie každá transakcia je prístupná v každej edícii a používateľskej roli. Pred použitím si overte verziu, oprávnenie a presný názov transakcie v dokumentácii vášho SAP systému.
 
 🟢 Zobrazenie | 🟠 Plánovací beh alebo zmena | 🔵 Vytvorenie alebo vykonanie
 
@@ -259,6 +259,8 @@ Na precvičovanie orientácie v rozhraní použite verejne dostupné oficiálne 
 - [SAP Help - Manage Material Coverage](https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/31c16f543e0de830e10000000a44538d.html)
 - [SAP Help - Manage Production Orders or Process Orders](https://help.sap.com/docs/SAP_FIORI/5d441ea8c6ba4ee798d1a679165b3970/16426353b4456655e10000000a423f68.html)
 
+Na výučbu v SAP ECC použite aj [SAP Help - MD04 (SAP ERP 6.03)](https://help.sap.com/docs/SAP_ERP/40951affb8ec4bd7acafbd19c2f23a23/16978eeb560e4ed4b8799f9c408244d4.html), [SAP Help - CO03 (SAP ERP 6.0 EHP4)](https://help.sap.com/docs/SAP_ERP_SPV/5366c1154ae5450eb1f6f63f3bf4abd2/5fcdb65334e6b54ce10000000a174cb4.html) a [autentickú snímku klasického GUI MD04 na strane 17 dokumentu SAP Help](https://help.sap.com/doc/80c6ad471d2d42598c766e3ef5c1fac4/2020.1/en-US/ERM-EN-PUBLIC.pdf#page=17). Presné vydanie ERP na tejto snímke nie je uvedené. Ďalšie autentické obrázky SAP HANA Database Explorer s licenciou a atribúciou sú v [hlavnom návode](README.md#-autentické-ukážky-sap-ecc-a-sap-hana).
+
 Odkazy smerujú na oficiálne zdroje, nie na lokálnu kópiu cudzieho rozhrania. Reálne študijné snímky z vlastného autorizovaného systému možno doplniť po kontrole, že neobsahujú dôverné údaje.
 
 ## 🔗 Integrácia SAP PP s ďalšími modulmi
@@ -293,7 +295,7 @@ Konzultant nerozhoduje za plánovača o výrobe bez schválenej podnikovej kompe
 
 ## 🧪 Praktický SAP PP lab
 
-Všetky nižšie uvedené hodnoty sú **fiktívny výukový príklad**. Kódy nemajú odkazovať na skutočný zákaznícky podnik a do produkčného systému nič nezapisujeme. Úlohy sa dajú vyriešiť aj v tabuľkovom procesore bez licencie SAP.
+Všetky nižšie uvedené hodnoty sú **testovacie údaje na výučbu**. Kódy nemajú odkazovať na skutočný zákaznícky podnik a do produkčného systému nič nezapisujeme. Úlohy sa dajú vyriešiť aj v tabuľkovom procesore bez licencie SAP.
 
 ### 📦 Cvičenie 1 - Overenie potrieb a kusovníka
 
@@ -451,10 +453,20 @@ Modelový závod musí dodať 80 kusov do piatku. K dispozícii je 20 hotových 
 
 ## 📖 Odporúčaná literatúra SAP PP
 
-1. [Production Planning with SAP S/4HANA](https://www.sap-press.com/production-planning-with-sap-s4hana_6031/)
-2. [Material Requirements Planning with SAP S/4HANA](https://www.sap-press.com/material-requirements-planning-with-sap-s4hana_5861/)
-3. [PP/DS with SAP S/4HANA](https://www.sap-press.com/ppds-with-sap-s4hana_5651/)
-4. [Production Planning and Control with SAP ERP](https://www.sap-press.com/production-planning-and-control-with-sap-erp_4191/)
+1. [Production Planning and Control with SAP ERP](https://www.sap-press.com/production-planning-and-control-with-sap-erp_4191/) - Jawad Akhtar, 2. aktualizované vydanie, 2016. SAP ECC: produkčné plánovanie, kmeňové dáta a klasické transakcie.
+2. [Using SAP ERP: An Introduction for Beginners and Business Users](https://www.sap-press.com/using-sap-erp_4155/) - Olaf Schulz, 3. vydanie, 2017. Orientácia v klasickom SAP ERP a podnikových procesoch.
+3. [SAP Transaction Codes: Your Quick Reference to Transactions in SAP ERP](https://www.sap-press.com/sap-transaction-codes_4070/) - Venki Krishnamoorthy, Martin Murray, Norman Reynolds, Peter Teesdale, 2. vydanie, 2016. Referenčná príručka transakčných kódov SAP ERP/ECC.
+4. [Production Planning with SAP S/4HANA](https://www.sap-press.com/production-planning-with-sap-s4hana_6031/) - Jawad Akhtar, 3. aktualizované vydanie, 2025. Kmeňové dáta, plánovanie a realizácia výroby v S/4HANA.
+5. [Material Requirements Planning with SAP S/4HANA](https://www.sap-press.com/material-requirements-planning-with-sap-s4hana_5861/) - Caetano Almeida, 2. aktualizované vydanie, 2024. MRP, konfigurácia plánovania a analýza materiálového pokrytia.
+6. [PP/DS with SAP S/4HANA](https://www.sap-press.com/ppds-with-sap-s4hana_5651/) - Mahesh Babu MG, 2. aktualizované vydanie, 2023. Rozšírené plánovanie výroby a detailné rozvrhovanie.
+7. [SAP S/4HANA: An Introduction](https://www.sap-press.com/sap-s4hana_5973/) - Devraj Bardhan a kolektív, 5. aktualizované vydanie, 2025. Architektúra, moduly a možnosti nasadenia S/4HANA.
+8. [Using SAP S/4HANA: An Introduction for Business Users](https://www.sap-press.com/using-sap-s4hana_5065/) - Wolfgang Fitznar, Dennis Fitznar, 2022. Orientácia podnikových používateľov v S/4HANA a SAP Fiori.
+9. [ABAP: An Introduction](https://www.sap-press.com/abap_4955/) - Brian O’Neill, Jelena Perfiljeva, 2. vydanie, 2020. Základný ABAP, práca s dátami a programovanie podnikových aplikácií.
+10. [ABAP in the Cloud: Development and Operations with SAP BTP, ABAP Environment](https://www.sap-press.com/abap-in-the-cloud_5236/) - Gairik Acharya, Aleksandar Debelic, Shubhangi (Deshmukh) Joshi, Aayush Dhawan, 2021. Vývoj a prevádzka ABAP aplikácií v SAP BTP.
+11. [ABAP RESTful Application Programming Model](https://www.sap-press.com/abap-restful-application-programming-model_6161/) - Lutz Baumbusch, Matthias Jäger, Michael Lensch, 2. vydanie, 2025. CDS, RAP, správanie a služby pre moderné aplikácie.
+12. [SAP HANA 2.0 Administration](https://www.sap-press.com/sap-hana-20-administration_5287/) - Mark Mergaerts, Bert Vanstechelman, 2022. Správa databázy SAP HANA 2.0, monitoring, dostupnosť a prevádzka.
+
+Odkazy smerujú na stránky vydavateľstva SAP PRESS. Knihy o ECC pokrývajú klasické SAP ERP, knihy o S/4HANA jeho novšiu generáciu; nejde o bezplatnú distribúciu ich obsahu.
 
 [🎓 Online kurzy SAP na VITA.sk](https://www.vita.sk/online-kurzy-sap/)
 
