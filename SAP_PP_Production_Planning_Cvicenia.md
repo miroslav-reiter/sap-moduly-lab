@@ -64,31 +64,7 @@ Praktický pracovný zošit k modulu **SAP PP (Production Planning)** pre začia
 
 </details>
 
-### ☁️ Cvičenie 3 - SAP S/4HANA Cloud Public Edition Trial
-
-**Cieľ:** Samostatne porovnať moderné cloudové ERP so SAP ECC.
-
-**Predpoklady:** Voliteľný SAP účet; iba zdieľané testovacie prostredie poskytovateľa.
-
-1. Otvorte [oficiálny SAP S/4HANA Cloud Public Edition Trial](https://www.sap.com/products/erp/s4hana/trial.html).
-2. Prečítajte si rozsah Basic Trial. SAP uvádza bezplatný 30-dňový prístup k vybraným scenárom so vzorovými údajmi v zdieľanom tenante. Nejde o kompletný licencovaný systém ani o plnohodnotnú správu kmeňových dát a konfigurácie.
-3. Ak chcete trial použiť, vlastným účtom vyberte **Try now** a dokončite dobrovoľnú registráciu podľa pokynov SAP.
-4. Prejdite uvítacou prehliadkou a nájdite dostupný výrobný scenár. Pomocou vyhľadávania aplikácií si zapíšte skutočne dostupný názov aplikácie a jej účel.
-5. Preštudujte prednastavený výrobný postup, napríklad zobrazenie zákazky alebo stav výroby, ak je vo vašom triale dostupný. Nepoužívajte firemné údaje. Ak požadovaná aplikácia chýba, zaznamenajte obmedzenie a využite oficiálnu SAP Learning simuláciu.
-6. Porovnajte aplikáciu Fiori s klasickou transakciou: kde je vyhľadávanie, filtre, tabuľka, detail a stav objektu?
-
-**Očakávaný výstup:** Porovnanie piatich prvkov ECC a Fiori. Uveďte iba aplikácie, ktoré ste reálne videli, alebo ktoré dokumentácia jednoznačne uvádza.
-
-<details>
-<summary>✅ Kontrolné otázky a riešenie</summary>
-
-- Môže tento trial garantovať dostupnosť `MM03`, `MD02`, `CO01` či všetkých PP funkcií? **Nie.** Klasické ECC transakcie a cloudové Fiori aplikácie treba rozlišovať.
-- Obsahuje trial produkčné údaje vašej firmy? **Nie.** Ponúka preddefinované scenáre a vzorové dáta.
-- Je vhodné vkladať reálne výrobné kusovníky? **Nie.**
-
-</details>
-
-### ⭐ Cvičenie 4 - SAP Easy Access, Favorites a navigácia do Production
+### ⭐ Cvičenie 3 - SAP Easy Access, Favorites a navigácia do Production
 
 **Cieľ:** Naučiť sa orientovať v klasickom SAP GUI a pripraviť vlastný pracovný zoznam transakcií.
 
@@ -111,30 +87,7 @@ Praktický pracovný zošit k modulu **SAP PP (Production Planning)** pre začia
 
 </details>
 
-### 🎮 Cvičenie 5 - SAP Tutor: demonštrácia, interaktívny tréning a test
-
-**Cieľ:** Precvičiť identický používateľský postup bez zásahu do ERP.
-
-**Predpoklady:** Lektorom pridelený SAP Tutor alebo oficiálna vzdelávacia simulácia. Názvy režimov a tlačidiel sa líšia podľa verzie. Historický SAP Tutor môže vyžadovať staršie prostredie; nesťahujte neoverený prehrávač.
-
-1. Otvorte schválenú simuláciu, napríklad zobrazenie materiálu, požiadaviek alebo výrobnej zákazky. V historickej ukážke SAP Tutor z prezentácie identifikujte štyri súbory `.sim`: **The Product Overview**, **The Product View**, **The Product Planning Table** a **Detailed Scheduling Plan**. Použite ich iba v dôveryhodnom, oprávnene nainštalovanom prostredí; dnešná kompatibilita nie je potvrdená. Nezamieňajte simuláciu s živým ERP.
-2. Najprv použite demonštračný režim (Demo), ak existuje. Pozorujte, kde lektor alebo simulácia zadáva kód, závod a materiál.
-3. Rovnaký postup zopakujte v interaktívnom alebo cvičnom režime (Interactive/Practice). Zapíšte si omyly, ktoré simulácia označí.
-4. Prejdite do testovacieho alebo hodnotiaceho režimu (Test/Assessment), ak ho vaša simulácia ponúka. Postup vykonajte bez nápovedy.
-5. Ak nemáte SAP Tutor, využite modernú SAP Learning simuláciu s režimami Demo, Practice a Test, ak sú pri konkrétnej lekcii dostupné. Zaznamenajte, čo ste skutočne použili.
-
-**Očakávaný výstup:** Porovnanie záznamov z jednotlivých režimov: úspešnosť krokov, počet nápovied a chyby. Skóre nezadávajte, ak ho simulácia nezobrazuje. Pri každej zo štyroch simulácií odlíšte prehľad výrobkov, detail produktu, plánovaciu tabuľku a podrobný časový plán.
-
-<details>
-<summary>✅ Kontrolné otázky a riešenie</summary>
-
-- Ktorý režim je vhodný na prvé zoznámenie? **Demo.**
-- Kedy má zmysel pracovať s nápovedou? **Pri interaktívnom precvičovaní.**
-- Čo overuje test bez pomoci? **Samostatnosť postupu, nie oprávnenie meniť produkčné údaje.**
-
-</details>
-
-### ⌨️ Cvičenie 6 - Transakčné kódy a pracovné úlohy
+### ⌨️ Cvičenie 4 - Transakčné kódy a pracovné úlohy
 
 **Cieľ:** Vybrať správny nástroj podľa účelu a rozlíšiť zobrazenie od zmeny.
 
@@ -164,6 +117,53 @@ Priraďte transakcie k činnostiam: zobrazenie materiálu, kusovníka, postupu, 
 | `MIGO` | Pohyby materiálu, napr. výdaj alebo príjem | 🔵 |
 
 **Prečo nie MD02 priamo v produkcii?** MRP môže vytvoriť alebo zmeniť návrhy obstarania. Nie je to čítací report. Obdobný účel nemá vždy rovnaké ovládanie vo Fiori; MRP Live (`MD01N`) je dostupný v príslušných nasadeniach a verziách S/4HANA a v triale nemusí byť prístupný.
+
+</details>
+
+### 🎮 Cvičenie 5 - SAP Tutor: demonštrácia, interaktívny tréning a test
+
+**Cieľ:** Precvičiť identický používateľský postup bez zásahu do ERP.
+
+**Predpoklady:** Lektorom pridelený SAP Tutor alebo oficiálna vzdelávacia simulácia. Názvy režimov a tlačidiel sa líšia podľa verzie. Historický SAP Tutor môže vyžadovať staršie prostredie; nesťahujte neoverený prehrávač.
+
+1. Otvorte schválenú simuláciu, napríklad zobrazenie materiálu, požiadaviek alebo výrobnej zákazky. V historickej ukážke SAP Tutor z prezentácie identifikujte štyri súbory `.sim`: **The Product Overview**, **The Product View**, **The Product Planning Table** a **Detailed Scheduling Plan**. Použite ich iba v dôveryhodnom, oprávnene nainštalovanom prostredí; dnešná kompatibilita nie je potvrdená. Nezamieňajte simuláciu s živým ERP.
+2. Najprv použite demonštračný režim (Demo), ak existuje. Pozorujte, kde lektor alebo simulácia zadáva kód, závod a materiál.
+3. Rovnaký postup zopakujte v interaktívnom alebo cvičnom režime (Interactive/Practice). Zapíšte si omyly, ktoré simulácia označí.
+4. Prejdite do testovacieho alebo hodnotiaceho režimu (Test/Assessment), ak ho vaša simulácia ponúka. Postup vykonajte bez nápovedy.
+5. Ak nemáte SAP Tutor, využite modernú SAP Learning simuláciu s režimami Demo, Practice a Test, ak sú pri konkrétnej lekcii dostupné. Zaznamenajte, čo ste skutočne použili.
+
+**Očakávaný výstup:** Porovnanie záznamov z jednotlivých režimov: úspešnosť krokov, počet nápovied a chyby. Skóre nezadávajte, ak ho simulácia nezobrazuje. Pri každej zo štyroch simulácií odlíšte prehľad výrobkov, detail produktu, plánovaciu tabuľku a podrobný časový plán.
+
+<details>
+<summary>✅ Kontrolné otázky a riešenie</summary>
+
+- Ktorý režim je vhodný na prvé zoznámenie? **Demo.**
+- Kedy má zmysel pracovať s nápovedou? **Pri interaktívnom precvičovaní.**
+- Čo overuje test bez pomoci? **Samostatnosť postupu, nie oprávnenie meniť produkčné údaje.**
+
+</details>
+
+### ☁️ Cvičenie 6 - SAP S/4HANA Cloud Public Edition Trial
+
+**Cieľ:** Samostatne porovnať moderné cloudové ERP so SAP ECC.
+
+**Predpoklady:** Voliteľný SAP účet; iba zdieľané testovacie prostredie poskytovateľa.
+
+1. Otvorte [oficiálny SAP S/4HANA Cloud Public Edition Trial](https://www.sap.com/products/erp/s4hana/trial.html).
+2. Prečítajte si rozsah Basic Trial. SAP uvádza bezplatný 30-dňový prístup k vybraným scenárom so vzorovými údajmi v zdieľanom tenante. Nejde o kompletný licencovaný systém ani o plnohodnotnú správu kmeňových dát a konfigurácie.
+3. Ak chcete trial použiť, vlastným účtom vyberte **Try now** a dokončite dobrovoľnú registráciu podľa pokynov SAP.
+4. Prejdite uvítacou prehliadkou a nájdite dostupný výrobný scenár. Pomocou vyhľadávania aplikácií si zapíšte skutočne dostupný názov aplikácie a jej účel.
+5. Preštudujte prednastavený výrobný postup, napríklad zobrazenie zákazky alebo stav výroby, ak je vo vašom triale dostupný. Nepoužívajte firemné údaje. Ak požadovaná aplikácia chýba, zaznamenajte obmedzenie a využite oficiálnu SAP Learning simuláciu.
+6. Porovnajte aplikáciu Fiori s klasickou transakciou: kde je vyhľadávanie, filtre, tabuľka, detail a stav objektu?
+
+**Očakávaný výstup:** Porovnanie piatich prvkov ECC a Fiori. Uveďte iba aplikácie, ktoré ste reálne videli, alebo ktoré dokumentácia jednoznačne uvádza.
+
+<details>
+<summary>✅ Kontrolné otázky a riešenie</summary>
+
+- Môže tento trial garantovať dostupnosť `MM03`, `MD02`, `CO01` či všetkých PP funkcií? **Nie.** Klasické ECC transakcie a cloudové Fiori aplikácie treba rozlišovať.
+- Obsahuje trial produkčné údaje vašej firmy? **Nie.** Ponúka preddefinované scenáre a vzorové dáta.
+- Je vhodné vkladať reálne výrobné kusovníky? **Nie.**
 
 </details>
 
