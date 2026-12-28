@@ -52,7 +52,7 @@ Praktický pracovný zošit k modulu **SAP PP (Production Planning)** pre začia
 3. Na ukážke označenej **Display Only for non Community Member** (pre nečlenov iba zobrazenie) použite navigáciu bez zápisu. Lektorom doplnený odkaz je [SAP IDES ECC 6 Free - Display Only](http://www.sap-interface.com/swf/live?p=Vmtaa2QyTnNRbEpRVkRBOQ==). Starší hlboký odkaz s ďalšou lomkou pred otáznikom pri nezávislej kontrole hlásil `Wrong URL ID or Session Expired !!`; preto začínajte na domovskej stránke a nepredpokladajte, že starý odkaz bude fungovať v inej relácii.
 4. Toto nie je oficiálny SAP portál. Jeho prevádzkovateľa, licenciu a interaktivitu mimo lektorom potvrdenej relácie sa nepodarilo nezávisle overiť. Stránka môže načítavať HTTP rámec aj cez HTTPS (mixed content), samotné HTTP nie je šifrované: nevkladajte heslo ani osobné údaje do neoverených externých stránok, nesťahujte zásuvné moduly a neznižujte zabezpečenie prehliadača.
 5. Pozorujte názov obrazovky, strom menu, príkazové pole, tlačidlá navigácie a stavový riadok. Nevytvárajte doklady, pre nečlenov je určené len zobrazenie.
-6. Ak prístup nefunguje, použite lektorovu ukážku SAP GUI, autorizované IDES alebo [oficiálnu dokumentáciu SAP](https://help.sap.com/). Oficiálnou alternatívou je [SAP S/4HANA Cloud Public Edition Trial](https://www.sap.com/products/erp/s4hana/trial.html) v cvičení 3.
+6. Ak prístup nefunguje, použite lektorovu ukážku SAP GUI, autorizované IDES alebo [oficiálnu dokumentáciu SAP](https://help.sap.com/). Oficiálnou alternatívou je [SAP S/4HANA Cloud Public Edition Trial](https://www.sap.com/products/erp/s4hana/trial.html) v cvičení 6.
 
 **Očakávaný výstup:** Päť pomenovaných prvkov rozhrania a označenie, či ste pracovali s ukážkou, simuláciou alebo živým školským klientom.
 
@@ -562,7 +562,7 @@ Pri predpokladanej stratégii, bez ďalších prvkov, model ukazuje 70 ks výrob
 <details>
 <summary>✅ Riešenie</summary>
 
-70 × 8 + 120 = **680 minút**; oproti 480 minútam ide o preťaženie **200 minút**. Dvojdávkový variant 35 + 35 ks by potreboval 2 × (120 + 35 × 8) = 800 minút celkovo, 400 minút na dve samostatné zmeny. Zvyšuje počet nastavení, preto nie je automaticky najlepšou voľbou.
+70 × 8 + 120 = **680 minút**; oproti 480 minútam ide o preťaženie **200 minút**. Dvojdávkový variant 35 + 35 ks by potreboval 2 × (120 + 35 × 8) = 800 minút celkovo, po 400 minút na každej z dvoch samostatných zmien. Zvyšuje počet nastavení, preto nie je automaticky najlepšou voľbou.
 
 MRP, kapacitná kontrola, skonvertovaná zákazka, uvoľnenie, výdaj, potvrdenie a príjem sú rozdielne kroky. Ak simulácia povoľuje iba prezeranie, tieto kroky riešte modelovo.
 
