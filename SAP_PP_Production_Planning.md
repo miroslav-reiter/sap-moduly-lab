@@ -295,6 +295,8 @@ Konzultant nerozhoduje za plánovača o výrobe bez schválenej podnikovej kompe
 
 ## 🧪 Praktický SAP PP lab
 
+📘 [Samostatné praktické cvičenia SAP PP](SAP_PP_Production_Planning_Cvicenia.md) - 21 úloh s krokmi, testovacími údajmi, očakávanými výsledkami a riešeniami pre klasické ECC aj S/4HANA Trial.
+
 Všetky nižšie uvedené hodnoty sú **testovacie údaje na výučbu**. Kódy nemajú odkazovať na skutočný zákaznícky podnik a do produkčného systému nič nezapisujeme. Úlohy sa dajú vyriešiť aj v tabuľkovom procesore bez licencie SAP.
 
 ### 📦 Cvičenie 1 - Overenie potrieb a kusovníka
