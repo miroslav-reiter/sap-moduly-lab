@@ -123,6 +123,8 @@ FI a CO využívajú finančné údaje a náklady z podnikových procesov. HCM a
 
 ## 🚀 Rýchly štart
 
+📘 [Praktické cvičenia SAP PP](SAP_PP_Production_Planning_Cvicenia.md) - orientácia v ECC a S/4HANA Trial, plánovanie výroby a kontrola výsledkov.
+
 1. Otvorte [SAP PP](SAP_PP_Production_Planning.md) a prejdite výrobné scenáre.
 2. Vyberte si cvičenie a oboznámte sa s modelovými vstupmi.
 3. Najprv pracujte so zobrazením dát a výpočtami mimo systému.
