@@ -73,35 +73,40 @@ Cvičenia používajú modelové testovacie údaje. Zobrazovacie kroky sú urče
 
 ## 🧾 Ťaháky transakcií SAP (EN / SK)
 
-Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý obsahuje kód transakcie alebo označené ID aplikácie, anglický názov a slovenský význam. PDF je vhodné na tlač, PNG na zobrazenie alebo prezentovanie. Ide o výber kľúčových transakcií, nie štatistické poradie používania.
+Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý má dve strany a obsahuje kód transakcie alebo označené ID aplikácie, anglický názov a slovenský význam. Dvojstranové PDF je vhodné na tlač a dva samostatné PNG obrázky na zobrazenie alebo prezentovanie. Ide o výber kľúčových transakcií, nie štatistické poradie používania.
 
-| Modul | Počet položiek | PDF | Obrázok PNG |
+| Modul | Počet položiek | PDF | Obrázky PNG |
 |---|---:|---|---|
-| SAP BW | 16 | [PDF](SAP_BW_Business_Warehouse/SAP_BW_Business_Warehouse_Transakcne_Kody.pdf) | [PNG](SAP_BW_Business_Warehouse/SAP_BW_Business_Warehouse_Transakcne_Kody.png) |
-| SAP CO | 16 | [PDF](SAP_CO_Controlling/SAP_CO_Controlling_Transakcne_Kody.pdf) | [PNG](SAP_CO_Controlling/SAP_CO_Controlling_Transakcne_Kody.png) |
-| SAP CS | 16 | [PDF](SAP_CS_Customer_Service/SAP_CS_Customer_Service_Transakcne_Kody.pdf) | [PNG](SAP_CS_Customer_Service/SAP_CS_Customer_Service_Transakcne_Kody.png) |
-| SAP EWM | 16 | [PDF](SAP_EWM_Extended_Warehouse_Management/SAP_EWM_Extended_Warehouse_Management_Transakcne_Kody.pdf) | [PNG](SAP_EWM_Extended_Warehouse_Management/SAP_EWM_Extended_Warehouse_Management_Transakcne_Kody.png) |
-| SAP FI | 16 | [PDF](SAP_FI_Financial_Accounting/SAP_FI_Financial_Accounting_Transakcne_Kody.pdf) | [PNG](SAP_FI_Financial_Accounting/SAP_FI_Financial_Accounting_Transakcne_Kody.png) |
-| SAP HCM / HR | 16 | [PDF](SAP_HCM_Human_Capital_Management/SAP_HCM_Human_Capital_Management_Transakcne_Kody.pdf) | [PNG](SAP_HCM_Human_Capital_Management/SAP_HCM_Human_Capital_Management_Transakcne_Kody.png) |
-| SAP MM | 16 | [PDF](SAP_MM_Materials_Management/SAP_MM_Materials_Management_Transakcne_Kody.pdf) | [PNG](SAP_MM_Materials_Management/SAP_MM_Materials_Management_Transakcne_Kody.png) |
-| SAP MM-IM | 16 | [PDF](SAP_MM_IM_Inventory_Management/SAP_MM_IM_Inventory_Management_Transakcne_Kody.pdf) | [PNG](SAP_MM_IM_Inventory_Management/SAP_MM_IM_Inventory_Management_Transakcne_Kody.png) |
-| SAP Payroll | 16 | [PDF](SAP_Payroll/SAP_Payroll_Transakcne_Kody.pdf) | [PNG](SAP_Payroll/SAP_Payroll_Transakcne_Kody.png) |
-| SAP PM | 16 | [PDF](SAP_PM_Plant_Maintenance/SAP_PM_Plant_Maintenance_Transakcne_Kody.pdf) | [PNG](SAP_PM_Plant_Maintenance/SAP_PM_Plant_Maintenance_Transakcne_Kody.png) |
-| SAP PP | 16 | [PDF](SAP_PP_Production_Planning/SAP_PP_Production_Planning_Transakcne_Kody.pdf) | [PNG](SAP_PP_Production_Planning/SAP_PP_Production_Planning_Transakcne_Kody.png) |
-| SAP PS | 16 | [PDF](SAP_PS_Project_System/SAP_PS_Project_System_Transakcne_Kody.pdf) | [PNG](SAP_PS_Project_System/SAP_PS_Project_System_Transakcne_Kody.png) |
-| SAP QM | 16 | [PDF](SAP_QM_Quality_Management/SAP_QM_Quality_Management_Transakcne_Kody.pdf) | [PNG](SAP_QM_Quality_Management/SAP_QM_Quality_Management_Transakcne_Kody.png) |
-| SAP SD | 16 | [PDF](SAP_SD_Sales_and_Distribution/SAP_SD_Sales_and_Distribution_Transakcne_Kody.pdf) | [PNG](SAP_SD_Sales_and_Distribution/SAP_SD_Sales_and_Distribution_Transakcne_Kody.png) |
-| SAP System | 16 | [PDF](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody.pdf) | [PNG](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody.png) |
-| SAP TM | 13 | [PDF](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody.pdf) | [PNG](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody.png) |
-| SAP WM | 16 | [PDF](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody.pdf) | [PNG](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody.png) |
+| SAP BW | 32 | [PDF (2 strany)](SAP_BW_Business_Warehouse/SAP_BW_Business_Warehouse_Transakcne_Kody.pdf) | [PNG 1](SAP_BW_Business_Warehouse/SAP_BW_Business_Warehouse_Transakcne_Kody.png) · [PNG 2](SAP_BW_Business_Warehouse/SAP_BW_Business_Warehouse_Transakcne_Kody_Strana_2.png) |
+| SAP CO | 32 | [PDF (2 strany)](SAP_CO_Controlling/SAP_CO_Controlling_Transakcne_Kody.pdf) | [PNG 1](SAP_CO_Controlling/SAP_CO_Controlling_Transakcne_Kody.png) · [PNG 2](SAP_CO_Controlling/SAP_CO_Controlling_Transakcne_Kody_Strana_2.png) |
+| SAP CS | 32 | [PDF (2 strany)](SAP_CS_Customer_Service/SAP_CS_Customer_Service_Transakcne_Kody.pdf) | [PNG 1](SAP_CS_Customer_Service/SAP_CS_Customer_Service_Transakcne_Kody.png) · [PNG 2](SAP_CS_Customer_Service/SAP_CS_Customer_Service_Transakcne_Kody_Strana_2.png) |
+| SAP EWM | 32 | [PDF (2 strany)](SAP_EWM_Extended_Warehouse_Management/SAP_EWM_Extended_Warehouse_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_EWM_Extended_Warehouse_Management/SAP_EWM_Extended_Warehouse_Management_Transakcne_Kody.png) · [PNG 2](SAP_EWM_Extended_Warehouse_Management/SAP_EWM_Extended_Warehouse_Management_Transakcne_Kody_Strana_2.png) |
+| SAP FI | 32 | [PDF (2 strany)](SAP_FI_Financial_Accounting/SAP_FI_Financial_Accounting_Transakcne_Kody.pdf) | [PNG 1](SAP_FI_Financial_Accounting/SAP_FI_Financial_Accounting_Transakcne_Kody.png) · [PNG 2](SAP_FI_Financial_Accounting/SAP_FI_Financial_Accounting_Transakcne_Kody_Strana_2.png) |
+| SAP HCM / HR | 32 | [PDF (2 strany)](SAP_HCM_Human_Capital_Management/SAP_HCM_Human_Capital_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_HCM_Human_Capital_Management/SAP_HCM_Human_Capital_Management_Transakcne_Kody.png) · [PNG 2](SAP_HCM_Human_Capital_Management/SAP_HCM_Human_Capital_Management_Transakcne_Kody_Strana_2.png) |
+| SAP MM | 32 | [PDF (2 strany)](SAP_MM_Materials_Management/SAP_MM_Materials_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_MM_Materials_Management/SAP_MM_Materials_Management_Transakcne_Kody.png) · [PNG 2](SAP_MM_Materials_Management/SAP_MM_Materials_Management_Transakcne_Kody_Strana_2.png) |
+| SAP MM-IM | 32 | [PDF (2 strany)](SAP_MM_IM_Inventory_Management/SAP_MM_IM_Inventory_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_MM_IM_Inventory_Management/SAP_MM_IM_Inventory_Management_Transakcne_Kody.png) · [PNG 2](SAP_MM_IM_Inventory_Management/SAP_MM_IM_Inventory_Management_Transakcne_Kody_Strana_2.png) |
+| SAP Payroll | 32 | [PDF (2 strany)](SAP_Payroll/SAP_Payroll_Transakcne_Kody.pdf) | [PNG 1](SAP_Payroll/SAP_Payroll_Transakcne_Kody.png) · [PNG 2](SAP_Payroll/SAP_Payroll_Transakcne_Kody_Strana_2.png) |
+| SAP PM | 32 | [PDF (2 strany)](SAP_PM_Plant_Maintenance/SAP_PM_Plant_Maintenance_Transakcne_Kody.pdf) | [PNG 1](SAP_PM_Plant_Maintenance/SAP_PM_Plant_Maintenance_Transakcne_Kody.png) · [PNG 2](SAP_PM_Plant_Maintenance/SAP_PM_Plant_Maintenance_Transakcne_Kody_Strana_2.png) |
+| SAP PP | 32 | [PDF (2 strany)](SAP_PP_Production_Planning/SAP_PP_Production_Planning_Transakcne_Kody.pdf) | [PNG 1](SAP_PP_Production_Planning/SAP_PP_Production_Planning_Transakcne_Kody.png) · [PNG 2](SAP_PP_Production_Planning/SAP_PP_Production_Planning_Transakcne_Kody_Strana_2.png) |
+| SAP PS | 32 | [PDF (2 strany)](SAP_PS_Project_System/SAP_PS_Project_System_Transakcne_Kody.pdf) | [PNG 1](SAP_PS_Project_System/SAP_PS_Project_System_Transakcne_Kody.png) · [PNG 2](SAP_PS_Project_System/SAP_PS_Project_System_Transakcne_Kody_Strana_2.png) |
+| SAP QM | 32 | [PDF (2 strany)](SAP_QM_Quality_Management/SAP_QM_Quality_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_QM_Quality_Management/SAP_QM_Quality_Management_Transakcne_Kody.png) · [PNG 2](SAP_QM_Quality_Management/SAP_QM_Quality_Management_Transakcne_Kody_Strana_2.png) |
+| SAP SD | 30 | [PDF (2 strany)](SAP_SD_Sales_and_Distribution/SAP_SD_Sales_and_Distribution_Transakcne_Kody.pdf) | [PNG 1](SAP_SD_Sales_and_Distribution/SAP_SD_Sales_and_Distribution_Transakcne_Kody.png) · [PNG 2](SAP_SD_Sales_and_Distribution/SAP_SD_Sales_and_Distribution_Transakcne_Kody_Strana_2.png) |
+| SAP System | 31 | [PDF (2 strany)](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody.pdf) | [PNG 1](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody.png) · [PNG 2](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody_Strana_2.png) |
+| SAP TM | 28 | [PDF (2 strany)](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody.png) · [PNG 2](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody_Strana_2.png) |
+| SAP WM | 32 | [PDF (2 strany)](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody.png) · [PNG 2](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody_Strana_2.png) |
 
-**Spolu 269 položiek v 17 prehľadoch.** Dostupnosť transakcií a aplikácií závisí od nasadenia (ECC / S/4HANA), verzie a oprávnení. Pri SAP TM sú Fiori App ID a klasické dopravné transakcie výslovne odlíšené.
+**Spolu 537 položiek v 17 dvojstranových prehľadoch (34 strany).** Dostupnosť transakcií a aplikácií závisí od nasadenia (ECC / S/4HANA), verzie a oprávnení. Pri SAP TM sú Fiori App ID a klasické dopravné transakcie výslovne odlíšené.
 
 <details>
 <summary>📚 Oficiálne zdroje SAP a rozsah ťahákov</summary>
 
-### PP (16 položiek)
+### PP (32 položiek)
 - https://learning.sap.com/courses/applying-business-processes-in-production-planning-and-manufacturing-operations/what-is-sap-s-4hana-manufacturing_e287259e-1495-4384-a1cb-d77c107646d0
+- https://help.sap.com/docs/SAP_ERP_SPV/85d3fce10e264972a0155c8b46ecf93b/f3a9ce5314894208e10000000a174cb4.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af9ef57f504840d2b81be8667206d485/757db6535fe6b74ce10000000a174cb4.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/prodord/3138698382.html
+
+
 - https://learning.sap.com/courses/applying-business-processes-in-production-planning-and-manufacturing-operations/overview-of-the-three-production-types_e8f8195a-a09b-484f-a606-30019bbdfc07
 - https://learning.sap.com/courses/configuring-sap-s-4hana-cloud-public-edition-manufacturing-production-planning/analyzing-manufacturing-organizational-structure-and-master-data_e3818cf3-6696-45cf-a502-f6f221ed4d2d
 - https://learning.sap.com/courses/applying-business-processes-in-production-planning-and-manufacturing-operations/master-data-as-the-foundation_f99f1ecc-3b91-44a2-9533-4ebd882f029e
@@ -114,8 +119,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/31c16f543e0de830e10000000a44538d.html
 - https://learning.sap.com/courses/project-logistics-control-in-sap-s-4hana/processing-material-procurement
 
-### MM (16 položiek)
+### MM (32 položiek)
 - https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement
+- https://help.sap.com/docs/SAP_ERP/6cfdc7caaef746cd9c7543e32e7e87c0/9906b753128eb44ce10000000a174cb4.html
+- https://help.sap.com/docs/SAP_ERP/6cfdc7caaef746cd9c7543e32e7e87c0/9306b753128eb44ce10000000a174cb4.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/spmm/3362168095.html
+
+
 - https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/identifying-the-organizational-units-in-procurement
 - https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/maintaining-business-partner-master-data
 - https://learning.sap.com/courses/purchasing-in-sap-s-4hana/working-with-purchasing-info-records-1
@@ -128,8 +138,12 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://help.sap.com/docs/SAP_ERP/967e1c2a6a8c4183b7e07d28e7574445/787db65334e6b54ce10000000a174cb4.html
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/8a57feade137489098f59374c06f1e0e/1407b753128eb44ce10000000a174cb4.html
 
-### SD (16 položiek)
+### SD (30 položiek)
 - https://learning.sap.com/courses/exploring-sap-s-4hana-sales-essentials
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/9905622a5c1f49ba84e9076fc83a9c2c/028f6754e90d8c4ce10000000a4450e5.html
+- https://help.sap.com/docs/sap_s4hana_cloud/a376cd9ea00d476b96f18dea1247e6a5/e4783f2a97134dfbbad89d9d8b46e296.html
+
+
 - https://learning.sap.com/courses/executing-basic-erp-processes-with-sap-s-4hana/using-organizational-units-and-master-data-in-sap-s-4hana-sales
 - https://learning.sap.com/courses/functions-innovations-in-sap-s-4hana-sales/working-with-business-partners_a6b68cce-1d88-41a5-b2c4-513775c98be6
 - https://learning.sap.com/courses/exploring-end-to-end-business-processes-in-sap/using-master-data-in-sales_a0aa80d2-c28a-4159-95fb-e7669b21f282
@@ -142,8 +156,14 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/courses/profitability-analysis-in-sap-s-4hana/analyzing-the-integration-with-sales-order-management
 - https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-processing-for-sales-kits-31q-jp/overview-table?locale=en-US&state=PRODUCTION&version=2608
 
-### FI (16 položiek)
+### FI (32 položiek)
 - https://learning.sap.com/courses/executing-basic-erp-processes-with-sap-s-4hana/outlining-financial-and-management-accounting
+- https://help.sap.com/docs/SUPPORT_CONTENT/fiaccounting/3361878372.html?locale=ja-JP
+- https://help.sap.com/docs/SUPPORT_CONTENT/fiaccounting/3361880826.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/fiaccounting/3361880465.html
+- https://help.sap.com/docs/SAP_ERP/b1f00e6e67d64c4d9218c3247f57de23/f236d7531a4d444de10000000a174cb4.html
+
+
 - https://learning.sap.com/courses/customizing-core-settings-in-financial-accounting-in-sap-s4hana/managing-organizational-units-in-financial-accounting-fi
 - https://learning.sap.com/courses/exploring-cross-functional-customizing-in-sap-s-4hana-cloud-private-edition/defining-business-partner-settings_ac8473d2-c4ef-4c41-850c-206e6fad8476
 - https://learning.sap.com/courses/explaining-general-concepts-of-postings/explaining-the-basic-concepts-of-postings-and-documents_af02b1a9-7fdb-4f1a-88c9-f3121d7624f1
@@ -156,8 +176,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/26c2d5e366bc44c1a98f2a9212a0c49d/ba2746582d6e0a02e10000000a44147b.html
 - https://help.sap.com/docs/SUPPORT_CONTENT/fiaccounting/3361878372.html?locale=ja-JP
 
-### CO (16 položiek)
+### CO (32 položiek)
 - https://learning.sap.com/courses/outlining-cost-management-and-profitability-analysis/outlining-management-accounting-in-sap-s-4hana_b8c91e0e-e286-4c8d-a0c5-c3febb1abc6d
+- https://help.sap.com/docs/SAP_ERP/b1f00e6e67d64c4d9218c3247f57de23/f236d7531a4d444de10000000a174cb4.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/5e23dc8fe9be4fd496f8ab556667ea05/ebc64252eaa43507e10000000a441470.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/6d5c8dacefc54f6b879285c366aec1b1/a4e7cc53a8b77214e10000000a174cb4.html
+
+
 - https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana/describing-the-components-of-management-accounting
 - https://learning.sap.com/courses/configuring-cost-center-accounting/describing-the-organizational-units-on-which-cost-center-accounting-is-based_c2f992a3-b04f-4bf0-ad28-55c5fa7fdc3b
 - https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-4hana/managing-master-data-2
@@ -170,8 +195,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/courses/cost-object-controlling-in-sap-s-4hana/performing-variance-calculation
 - https://learning.sap.com/courses/profit-center-accounting-in-sap-4hana/outlining-profitability-and-sales-accounting-options
 
-### QM (16 položiek)
+### QM (32 položiek)
 - https://learning.sap.com/courses/applying-sap-s-4hana-quality-management
+- https://help.sap.com/docs/service-asset-manager/sap-service-and-asset-manager-configuration-guide/inspection-lots
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/2bc3ee8d1c83404e8cf62418640004f2/16c1b65334e6b54ce10000000a174cb4.html
+- https://help.sap.com/docs/SAP_S4HANA_CLOUD/d1e58be39d884a0dbf75a7526a9acbf4/1346ba53422bb54ce10000000a174cb4.html
+
+
 - https://learning.sap.com/courses/implementing-sap-s-4hana-quality-management/creating-an-inspection-plan_ceaec3e7-4eca-4815-acf6-f52a0f0e4fbe
 - https://learning.sap.com/courses/performing-quality-management-at-goods-receipt-and-during-goods-movement/explaining-the-lifecycle-of-an-inspection-lot_e2e9f870-6ec9-4fd9-883c-9faeb3fdadd5
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/21aead0c98bd4755abdacd91c99e3393/c505bf5362ebb44ce10000000a174cb4.html
@@ -184,8 +214,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/service/media/topic/e164fa64-29e9-41da-81d1-f137d17746c4/SCLO40_2612_en-US_media/SCLO40_2612_en-US_images/SCLO40%20-%20QMScreen2.png
 - https://learning.sap.com/courses/applying-sap-s-4hana-cloud-public-edition-warehouse-management/contextualizing-and-configuring-qm-in-the-warehouse_da916b8f-b743-4693-a9f3-bfa1a0db5e6e
 
-### HCM (16 položiek)
+### HCM (32 položiek)
 - https://learning.sap.com/courses/business-processes-in-sap-hcm-on-s-4hana
+- https://help.sap.com/docs/SUPPORT_CONTENT/erphcm/3562421042.html
+- https://help.sap.com/docs/ERP_HCM/d3bc4479e3344626be836c03a5c6962f/ef95e0535e56424de10000000a174cb4.html
+- https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_752/121e5b11c7a54942bd1cbbc8ec242a53.html
+
+
 - https://learning.sap.com/courses/time-management-in-sap-hcm-for-s-4hana/outlining-structures-in-hcm
 - https://learning.sap.com/courses/business-processes-in-sap-hcm-on-s-4hana/enhancing-the-organizational-structure_d3c085d2-d04d-448f-987b-1d6e76d6f9c4
 - https://learning.sap.com/courses/master-data-configuration-in-sap-hcm-for-s-4hana/evaluating-infotype-attributes_ce112f23-09ec-4cac-8538-45f5c0baec3d
@@ -200,8 +235,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://help.sap.com/docs/nullSUPPORT_CONTENT/erphcm/3354684137.html
 - https://help.sap.com/docs/SUPPORT_CONTENT/erphcm/3562421042.html
 
-### WM (16 položiek)
+### WM (32 položiek)
 - https://learning.sap.com/courses/processes-in-sap-s-4hana-ewm/differentiating-the-sap-solutions-for-warehouse-management
+- https://help.sap.com/docs/sap_s4hana_on-premise/b2dee5e83e2446149294f9860a7c08f0/e15bbb536b13b44ce10000000a174cb4.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/b2dee5e83e2446149294f9860a7c08f0/e8ccc2537d3ab74ce10000000a174cb4.html
+- https://help.sap.com/docs/SAP_Inventory_Manager/3f02d437a7d94ec88ecb2f1f5b1d687d/efe30c7e0b6f4cc69c8ed2d19c16ea91.html
+
+
 - https://learning.sap.com/courses/exploring-business-processes-for-supply-chain-execution-in-sap-s-4hana-cloud-private-edition/positioning-warehouse-management
 - https://help.sap.com/docs/SAP_Inventory_Manager/3f02d437a7d94ec88ecb2f1f5b1d687d/efe30c7e0b6f4cc69c8ed2d19c16ea91.html
 - https://learning.sap.com/service/media/topic/f4bf0965-3f93-4be0-9dc1-72960efd504c/SCLO10_2611_en-US_media/SCLO10_2611_en-US_images/U4L2_PostingChangeScree.png
@@ -212,8 +252,12 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/courses/applying-sap-s-4hana-cloud-public-edition-warehouse-management/contextualizing-warehouse-management-in-s-4hana-cloud-public-edition_bd13ab0e-5798-44e8-b1bd-4cf3c892ed40
 - https://help.sap.com/docs/SUPPORT_CONTENT/erpscm/3362168388.html
 
-### PM (16 položiek)
+### PM (32 položiek)
 - https://learning.sap.com/courses/exploring-business-processes-in-sap-s-4hana-asset-management/modelling-maintenance-processing_b8e0e043-315c-42e3-bc4f-7f0dfaa12325
+- https://help.sap.com/docs/SAP_ERP/11825b10747e4ee4b91ecc1dba612536/240a205cebe6470496d25e5689c636d7.html
+- https://help.sap.com/docs/SAP_ERP_SPV/39615c43587c4405aba2de8ebf33cd66/abcf771eb50f407ab72593eaad3aaec3.html
+
+
 - https://help.sap.com/docs/service-asset-manager/sap-service-and-asset-manager-configuration-guide/supported-sap-transaction-codes-for-sap-service-and-asset-manager
 - https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-asset-management/introducing-the-phase-model_d67a4149-addc-47a6-a93e-6f8c34d54323
 - https://learning.sap.com/service/media/topic/c950dbac-fc65-43a0-928d-fe68c9d734bb/IUT22_2501_en-US_media/IUT22_2501_en-US_images/U7_Maintenance_Planning2.png
@@ -223,8 +267,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e72f747389b340229f7fa343975bfa57/78c09d53839cca11e10000000a44176d.html
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/9a02a02d849d4b38a7320d94a71d2a22/b1b69953d1ddb27ae10000000a423f68.html
 
-### PS (16 položiek)
+### PS (32 položiek)
 - https://learning.sap.com/courses/exploring-logistics-projects-in-sap-s-4hana/describing-project-management-with-sap-s-4hana-project-system-2
+- https://help.sap.com/docs/SAP_ERP/666b7ae6edfe4c05a90ac0150637f964/2606b753128eb44ce10000000a174cb4.html
+- https://help.sap.com/docs/SAP_ERP/666b7ae6edfe4c05a90ac0150637f964/f305b753128eb44ce10000000a174cb4.html
+- https://help.sap.com/docs/SAP_ERP/666b7ae6edfe4c05a90ac0150637f964/ae05b753128eb44ce10000000a174cb4.html
+
+
 - https://learning.sap.com/courses/project-financials-control-in-sap-s-4hana/creating-project-structures-1
 - https://learning.sap.com/courses/discovering-the-basics-of-sap-s-4hana-project-system/outlining-networks_a7fd473d-5b9d-46da-b549-b6f12721be45
 - https://help.sap.com/docs/SAP_ERP/344eeec6ef34438dbce0a2cb90701130/328fd153370e4608e10000000a174cb4.html
@@ -238,8 +287,16 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/service/media/topic/feca9453-6997-4b67-b9bc-e660c2405325/S49200_20_en-US_media/S49200_20_en-US_images/Project_Planning_Board_Image.png
 - https://help.sap.com/docs/SUPPORT_CONTENT/prosys/3363505772.html
 
-### Payroll (16 položiek)
+### Payroll (32 položiek)
 - https://learning.sap.com/courses/business-processes-in-hcm-payroll-for-s-4-hana/introducing-sap-payroll_ebc101a3-d3ae-4764-a197-51f5490ba033
+- https://help.sap.com/docs/ERP_HCM/59aa85fa242147d288c26a09d15d61b5/fe4ddd538636424de10000000a174cb4.html
+- https://help.sap.com/docs/PRODUCT_ID/e2456ce1796a44e7bf55811e67a03792/89a1b153010b3543e10000000a44538d.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/ba566f6093324c6b8acbd431787ca8ef/65f5ad538f21cd46e10000000a44538d.html
+- https://help.sap.com/docs/ERP_HCM/e2456ce1796a44e7bf55811e67a03792/189cb153010b3543e10000000a44538d.html?locale=sk-SK&state=PRODUCTION&version=6.18.latest
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/ba566f6093324c6b8acbd431787ca8ef/411faf532a422009e10000000a441470.html
+- https://help.sap.com/docs/HR_RENEWAL_SPV/30a774850db543818d09f51c57eeff06/8148ac531a073543e10000000a44538d.html
+
+
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/ba566f6093324c6b8acbd431787ca8ef/4525a853f93edb72e10000000a4450e5.html
 - https://help.sap.com/docs/HR_RENEWAL/30a774850db543818d09f51c57eeff06/c999d652293c0026e10000000a4450e5.html?language=en-US&version=2.5.latest
 - https://learning.sap.com/courses/payroll-configuration-in-sap-hcm-for-s-4hana/processing-payroll_cef503b4-d61f-4c5b-be5a-4776fa114583
@@ -254,8 +311,14 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://help.sap.com/docs/ERP_HCM_SPV/e2456ce1796a44e7bf55811e67a03792/0bfeaa53eac60749e10000000a44176d.html
 - https://help.sap.com/docs/ERP_HCM/e2456ce1796a44e7bf55811e67a03792/8148ac531a073543e10000000a44538d.html
 
-### System (16 položiek)
+### System (31 položiek)
 - https://learning.sap.com/service/media/topic/b4422dc6-0c76-46fe-81d1-9fb051cc1ff9/TADM12_24_en-US_media/TADM12_24_en-US_images/Job_Selection.png
+- https://help.sap.com/docs/SUPPORT_CONTENT/basis/3354611343.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/basis/3354611259.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/basis/3354611716.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/basis/3354611686.html
+
+
 - https://learning.sap.com/courses/technical-implementation-and-operation-ii-of-sap-s-4hana-and-sap-business-suite/monitoring-background-processing-1
 - https://learning.sap.com/service/media/topic/b4422dc6-0c76-46fe-81d1-9fb051cc1ff9/TADM12_24_en-US_media/TADM12_24_en-US_images/JobMonitoring.png
 - https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite
@@ -268,8 +331,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/courses/technical-implementation-and-operation-ii-of-sap-s-4hana-and-sap-business-suite/sap-system-landscape-1
 - https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite/describing-software-logistics-for-as-abap-based-sap-systems
 
-### BW (16 položiek)
+### BW (32 položiek)
 - https://learning.sap.com/courses/getting-started-building-an-on-premise-data-warehouse-using-sap-bw-4hana/describing-how-sap-bw-4hana-supports-data-warehousing_f641e3d4-4c02-40f8-a56e-8080a2371567
+- https://help.sap.com/docs/SUPPORT_CONTENT/bwdabc/3767023185.html
+- https://help.sap.com/docs/SAP_BW4HANA/ee8f1a1acc9f46f39b7c79eef625ada2/7b5bce89037f4897a69b02ecda028517.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/bwplaolap/3361383677.html
+
+
 - https://learning.sap.com/courses/analytics-with-sap-solutions/describing-the-sap-data-modeling-solutions_a5ad8da4-d20b-40d2-af29-026003c67ab1
 - https://learning.sap.com/courses/analytics-with-sap-solutions/creating-data-models-using-sap-bw-4hana_a6cd9009-747a-40e4-809b-e1155f229406
 - https://learning.sap.com/courses/upgrading-your-sap-bw-skills-to-sap-bw-4hana/working-with-compositeproviders_ce27d3fa-a3bb-4c25-9f1f-743088d7627c
@@ -282,8 +350,11 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/courses/upgrading-your-sap-bw-skills-to-sap-bw-4hana/working-with-the-new-tools-of-sap-bw-4hana_e67dcf1a-a673-47a4-85fd-c8a8d47668c4
 - https://learning.sap.com/service/media/topic/bce2eb99-69b0-46cd-8212-a0595f2eb587/DBW462_22_en-US_media/DBW462_22_en-US_images/BW4Cockpit2b_LJ.png
 
-### MM-IM (16 položiek)
+### MM-IM (32 položiek)
 - https://learning.sap.com/service/media/topic/f0bbc2af-61de-49ca-b1cf-96e531caba64/S4510_26_en-US_media/S4510_26_en-US_images/S4510_U1_L02_005.png
+- https://help.sap.com/docs/SAP_S4HANA_CLOUD/32da8359c8ee4e8b8e8c5e15cacba5aa/3961bd534f22b44ce10000000a174cb4.html
+
+
 - https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/moving-goods-with-the-post-goods-movement-app
 - https://learning.sap.com/service/media/topic/ac037eff-e7a7-4b3d-bc21-a933f148ecab/S4510_26_en-US_media/S4510_26_en-US_images/S4510_U3_L01_005.png
 - https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/performing-transfer-postings
@@ -294,8 +365,13 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://help.sap.com/docs/SAP_ERP/666b7ae6edfe4c05a90ac0150637f964/4407b753128eb44ce10000000a174cb4.html
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/9905622a5c1f49ba84e9076fc83a9c2c/b8fbc492055a4801b92456ff68a6d971.html
 
-### CS (16 položiek)
+### CS (32 položiek)
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/f340785101c548c9beeda9284efd18a0/1286c1536ca9b54ce10000000a174cb4.html
+- https://help.sap.com/docs/service-asset-manager/sap-service-and-asset-manager-configuration-guide/supported-sap-transaction-codes-for-sap-service-and-asset-manager
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/09d5264e467d4491a82a32335a52e45f/9bb499bb5d794b35b23d438eb28d7079.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/c656eb1b955f40dbaed55c9d46a46d51.html
+
+
 - https://help.sap.com/docs/SAP_ERP/cfff13ea14f3430488af41bbc02dbb69/80e7c353b677b44ce10000000a174cb4.html
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/09d5264e467d4491a82a32335a52e45f/9bb499bb5d794b35b23d438eb28d7079.html
 - https://help.sap.com/docs/SAP_ERP/7732262d25a44fa3bfc1b67cb7f2640e/28d6b65334e6b54ce10000000a174cb4.html
@@ -308,8 +384,15 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-service-management/introducing-service-order-management-and-monitoring_c75846f1-6c1c-4ae4-b1a7-12f560575119
 - https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition-service-management/creating-service-orders-and-service-confirmations_d9a942ce-e887-4c86-9c5b-b955255b15ba
 
-### EWM (16 položiek)
+### EWM (32 položiek)
 - https://learning.sap.com/courses/exploring-business-processes-in-sap-ewm-for-sap-s-4hana-cloud-private-edition/introducing-sap-s4-hana-extended-warehouse-management
+- https://help.sap.com/docs/SUPPORT_CONTENT/sewm/3354623031.html?locale=pl-PL
+- https://help.sap.com/docs/SUPPORT_CONTENT/sewm/3354622407.html
+- https://help.sap.com/docs/sap_s4hana_on-premise/9832125c23154a179bfa1784cdc9577a/4fc7441636fe1b10e10000000a42189d.html
+- https://help.sap.com/docs/s4hana-best-practices/create-warehouse-storage-bins-and-fixed-bin-assignments-3kr-0043ae83a80d31de8d7617ed8e26b8ea/overview-table?version=2502
+- https://help.sap.com/docs/SAP_EXTENDED_WAREHOUSE_MANAGEMENT/3d97bec9bf1649099384bb8167df3cf2/224860538ca27e0de10000000a4450e5.html
+
+
 - https://learning.sap.com/courses/processes-in-sap-s-4hana-ewm/differentiating-the-sap-solutions-for-warehouse-management
 - https://help.sap.com/docs/SAP_EXTENDED_WAREHOUSE_MANAGEMENT/3d97bec9bf1649099384bb8167df3cf2/51cdcb53ad377114e10000000a174cb4.html
 - https://help.sap.com/docs/service-asset-manager/sap-service-and-asset-manager-configuration-guide/supported-sap-transaction-codes-for-sap-service-and-asset-manager
@@ -323,8 +406,19 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý ob
 - https://learning.sap.com/courses/applying-sap-s-4hana-cloud-public-edition-warehouse-management/contextualizing-warehouse-management-in-s-4hana-cloud-public-edition_bd13ab0e-5798-44e8-b1bd-4cf3c892ed40
 - https://help.sap.com/docs/SUPPORT_CONTENT/sewm/3354623031.html
 
-### TM (13 položiek)
+### TM (28 položiek)
 - https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e3dc5400c1cc41d1bc0ae0e7fd9aa5a2/3dbac2009df0459da845e03e6802817f.html?locale=en-US
+- https://help.sap.com/doc/ce01d82756b947a1a043a5d5a3204226/2408.07/en-US/WN_CE2408.2_EN.pdf#page=58
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e322becd165844e5868e590bc8efafaf/b69ff3818e7b4347891b89c4f81bc0fc.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e3dc5400c1cc41d1bc0ae0e7fd9aa5a2/3b953243e1cb47b09cdf1676df007dd5.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e3dc5400c1cc41d1bc0ae0e7fd9aa5a2/9705053a6d9048ca853f277fa213f37c.html
+- https://help.sap.com/docs/SUPPORT_CONTENT/erpscm/3362167920.html
+- https://help.sap.com/doc/1bbbbe4fcda442f783430c879e7e4f18/2510.000/en-US/SAP_S4HANA_MFG_LOGISTICS_PRODUCT_ASSISTANCE.pdf#page=74
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e3dc5400c1cc41d1bc0ae0e7fd9aa5a2/53d66e42cf6f4da9a1e040c6e65eef85.html?locale=en-US&state=PRODUCTION&version=2025.002
+- https://help.sap.com/docs/SAP_S4HANA_CLOUD/a376cd9ea00d476b96f18dea1247e6a5/865b5644c58a4dc295238f65db4effd9.html
+- https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e322becd165844e5868e590bc8efafaf/0d57d9e96c404cb69d517cf0bcd9498d.html
+
+
 - https://help.sap.com/docs/SAP_TRANSPORTATION_MANAGEMENT/54cf405c9d9e4c96bf091967ea29d6a7/04474a8485384e3fbfcb346d943b3217.html
 - https://help.sap.com/doc/PRODUCTION/pdfa4322f56824ae221e10000000a4450e5/1511%20001/en-US/SIMPL_OP1511_FPS01.pdf#page=193
 - https://help.sap.com/docs/r/61e246f4b34c4e1790d8b7651c0b40a8/latest/en-US/6486beeb38114fdc94261ef2829d5b03.html
