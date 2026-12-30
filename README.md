@@ -104,6 +104,10 @@ Otázky sú pôvodné vzdelávacie scenáre podľa verejných vzdelávacích té
 
 Overenie odkazov na certifikácie a vzdelávacie cesty: 30.12.2026. Aktuálne kódy a formát skúšky si overte pred registráciou. Pri CS, HCM, MM-IM, Basis a WM ide o príbuznú, nie samostatnú totožnú certifikáciu; pri PS a QM uvádzame vzdelávaciu cestu, pretože aktuálnu samostatnú vstupnú skúšku sme nepotvrdili.
 
+## 📘 Podrobné návody k SAP transakciám
+
+- [SAP MM - TOP T-Code MM03, MM19 a MMD3](SAP_MM_Materials_Management/SAP_MM_TOP_Transakcne_Kody.md) - vyhľadávanie materiálu, zobrazenie k dátumu a MRP profily, 14 dodaných záberov a praktické cvičenia s riešeniami.
+
 ## 🧾 Ťaháky transakcií SAP (EN / SK)
 
 Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý má dve strany a obsahuje kód transakcie alebo označené ID aplikácie, anglický názov a slovenský význam. Dvojstranové PDF je vhodné na tlač a dva samostatné PNG obrázky na zobrazenie alebo prezentovanie. Ide o výber kľúčových transakcií, nie štatistické poradie používania.
