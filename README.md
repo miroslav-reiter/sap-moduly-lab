@@ -45,6 +45,32 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 > SAP Payroll a MM-IM sú špecializované oblasti HCM a MM; SAP System/Basis je technická administrácia, SAP BW samostatný analytický produkt. Kódy označujú typické transakcie alebo výslovne uvedené aplikácie SAP Fiori, nie štatistické poradie používania. EWM a TM majú vlastné nástroje; SAP TM Fiori ID nie sú klasické kódy ECC. Klasické CS a moderné SAP S/4HANA Service nie sú totožné. Dostupnosť závisí od verzie, lokalizácie, nasadenia a oprávnení.
 
 
+## 🧩 Praktické cvičenia pre jednotlivé moduly
+
+Samostatné pracovné zošity nadväzujú na hlavné materiály. Obsahujú postupy, testovacie dáta, očakávané výstupy a rozbaľovacie kontrolné riešenia. K dispozícii je **273 praktických cvičení v 17 pracovných zošitoch** (21 cvičení SAP PP a 252 nových cvičení v ostatných oblastiach).
+
+| N | Modul | Praktické cvičenia | Počet |
+|---:|---|---|---:|
+| 1 | SAP PP (Production Planning) | [Cvičenia](SAP_PP_Production_Planning_Cvicenia.md) | 21 |
+| 2 | SAP MM (Materials Management) | [Cvičenia](SAP_MM_Materials_Management_Cvicenia.md) | 15 |
+| 3 | SAP SD (Sales and Distribution) | [Cvičenia](SAP_SD_Sales_and_Distribution_Cvicenia.md) | 15 |
+| 4 | SAP FI (Financial Accounting) | [Cvičenia](SAP_FI_Financial_Accounting_Cvicenia.md) | 16 |
+| 5 | SAP CO (Controlling) | [Cvičenia](SAP_CO_Controlling_Cvicenia.md) | 16 |
+| 6 | SAP QM (Quality Management) | [Cvičenia](SAP_QM_Quality_Management_Cvicenia.md) | 17 |
+| 7 | SAP HCM / HR (Human Capital Management) | [Cvičenia](SAP_HCM_Human_Capital_Management_Cvicenia.md) | 16 |
+| 8 | SAP WM (Warehouse Management) | [Cvičenia](SAP_WM_Warehouse_Management_Cvicenia.md) | 15 |
+| 9 | SAP PM (Plant Maintenance) | [Cvičenia](SAP_PM_Plant_Maintenance_Cvicenia.md) | 17 |
+| 10 | SAP PS (Project System) | [Cvičenia](SAP_PS_Project_System_Cvicenia.md) | 17 |
+| 11 | SAP Payroll | [Cvičenia](SAP_Payroll_Cvicenia.md) | 16 |
+| 12 | SAP System / Basis | [Cvičenia](SAP_System_Basis_Administration_Cvicenia.md) | 15 |
+| 13 | SAP BW (Business Warehouse) | [Cvičenia](SAP_BW_Business_Warehouse_Cvicenia.md) | 15 |
+| 14 | SAP MM-IM (Inventory Management) | [Cvičenia](SAP_MM_IM_Inventory_Management_Cvicenia.md) | 15 |
+| 15 | SAP CS (Customer Service) | [Cvičenia](SAP_CS_Customer_Service_Cvicenia.md) | 17 |
+| 16 | SAP EWM (Extended Warehouse Management) | [Cvičenia](SAP_EWM_Extended_Warehouse_Management_Cvicenia.md) | 15 |
+| 17 | SAP TM (Transportation Management) | [Cvičenia](SAP_TM_Transportation_Management_Cvicenia.md) | 15 |
+
+Cvičenia používajú modelové testovacie údaje. Zobrazovacie kroky sú určené pre autorizované výukové prostredie; zmeny vykonávajte iba v schválenom neprodukčnom klientovi. Všetky výpočtové úlohy majú offline alternatívu. Dostupnosť transakcií a Fiori aplikácií závisí od nasadenia, verzie a oprávnení.
+
 ## 🔗 Prepojenie modulov v podniku
 
 ```mermaid
