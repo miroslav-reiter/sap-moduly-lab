@@ -1,8 +1,8 @@
-# SAP MM (Materials Management) - TOP T-Code: MM03, MM19 a MMD3 📦
+# SAP MM (Materials Management) - TOP T-Code: MM03, MM19, MMD3 a MMBE 📦
 
 **Autor:** Miroslav Reiter | IT Academy
 
-**Transakcie:** `MM03` - Display Current, `MM19` - Display at Key Date, `MMD3` - Display MRP Profile.
+**Transakcie:** `MM03` - Display Current, `MM19` - Display at Key Date, `MMD3` - Display MRP Profile, `MMBE` - Stock Overview.
 
 [Naspäť na SAP Moduly Lab](../README.md) | [SAP MM - certifikačný test](SAP_MM_Materials_Management_Certifikacny_Test.md)
 
@@ -13,6 +13,7 @@
 | `MM03` | Display Current | Aktuálne kmeňové údaje konkrétneho materiálu |
 | `MM19` | Display at Key Date | Kmeňové údaje materiálu s prihliadnutím na plánované zmeny k zvolenému dátumu |
 | `MMD3` | Display MRP Profile | Definíciu existujúceho profilu plánovania materiálových potrieb |
+| `MMBE` | Stock Overview | Aktuálne evidované zásoby konkrétneho materiálu podľa organizačných úrovní a typov zásob |
 
 ## Na čo slúži MM03?
 
@@ -325,3 +326,173 @@ Zobrazený dialóg **Material: MRP profile (1)** obsahuje zbalený panel Search 
 15. [SAP ERP Help - MRP and Forecast Profiles](https://help.sap.com/docs/SAP_ERP/66326f67e0e1416d83c0fdfa4060189d/766db6531de6b64ce10000000a174cb4.html)
 
 Snímky obrazovky: dodané tréningové podklady Miroslava Reitera, zachované bez úprav. Textové interpretácie zodpovedajú viditeľným názvom na snímkach; presný vzhľad a dostupnosť funkcií iného systému sa môžu líšiť.
+
+## MMBE - Stock Overview (prehľad zásob) 📦
+
+Transakcia `MMBE` slúži na zobrazenie aktuálne evidovaných zásob konkrétneho materiálu podľa organizačných úrovní, druhov a prípadne špeciálnych zásob. Pomáha pri kontrole dostupných množstiev, ich umiestnenia a stavu. Na rozdiel od MM03 nečíta iba definíciu kmeňa materiálu; ukazuje údaje o zásobách. MMBE nevytvára pohyby materiálu a samotné zobrazenie nemení stav skladu.
+
+### Navigácia v SAP Easy Access
+
+![SAP Easy Access - MMBE Stock Overview](images/mmbe/01_easy_access_stock_menu.png)
+
+**Overená cesta na snímke:** Logistics > Materials Management > Inventory Management > Environment > Stock > MMBE - Stock Overview.
+
+Alternatívou je zadať `MMBE` do príkazového poľa SAP GUI. Snímka potvrdzuje aj ďalšie transakcie skupiny Stock:
+
+| T-Code | Anglický názov | Slovenský význam |
+|---|---|---|
+| MMBE | Stock Overview | Prehľad aktuálnych zásob jedného materiálu. |
+| MD04 | Stock/Requirements List | Dynamický zoznam zásob a potrieb (plánovacie prvky). |
+| MB53 | Plant Stock Availability | Dostupnosť zásob na úrovni závodu. |
+| CO09 | Availability Overview | Prehľad dostupnosti materiálu podľa pravidiel kontroly dostupnosti. |
+| MB52 | Warehouse Stock | Zoznam skladových zásob materiálov. |
+| MB5M | Expiration Date List | Zoznam dátumov exspirácie. |
+| MB5B | Stock for Posting Date | Zásoby k účtovnému dátumu; vhodnejšie pre otázky o minulom stave než MMBE. |
+| MB5T | Stock in Transit | Zásoby na ceste. |
+| MBBS | Valuated Special Stock | Oceňované špeciálne zásoby. |
+| MBLB | Stock with Subcontractor | Zásoby u subdodávateľa. |
+| J3RFLVMOBVED | Stock Overview (Russia) | Lokalizovaný prehľad zásob pre Rusko; jeho dostupnosť závisí od nasadenia. |
+
+Nadradené priečinky **Goods Movement**, **Material Document**, **Reservation**, **Periodic Processing** a **Environment** zoskupujú pohyby materiálu, materiálové doklady, rezervácie, periodické spracovanie a súvisiace prehľady. Pod Environment sú tiež **List Displays**, **Information**, **Balances Display**, **Consignment**, **Batch Where-Used List**, **Batch Search Strategy** a **Inventory Controlling**. Ide o navigačné skupiny, nie aktuálny skladový stav.
+
+### Vstupná obrazovka - Stock Overview: Company Code/Plant/Storage Location/Batch
+
+![MMBE - výberová obrazovka](images/mmbe/02_initial_selection.png)
+
+Výberová obrazovka rozlišuje štyri oblasti: **Database selections**, **Stock Type Selection**, **List Display** a **Additional Selection Criteria**. V dodanom zábere nie je vybratý materiál, závod, skladové miesto ani šarža. Preto z neho nemožno vyčítať žiadne výsledné množstvo zásob.
+
+#### Database selections - výber údajov
+
+| Anglický názov | Čo znamená |
+|---|---|
+| Material | Kód jedného materiálu. Zelený symbol = predstavuje rovnosť; ikona vstupnej nápovedy umožňuje hľadať platný kód. |
+| Plant | Závod. Zadanie presnej hodnoty alebo dolnej a hornej hranice obmedzí výsledky na príslušné závody. |
+| Storage location | Skladové miesto v rámci závodu, napríklad samostatná skladová zóna evidovaná v MM-IM. Rovnaký kód v dvoch závodoch nemusí predstavovať totožné miesto. |
+| Batch | Šarža, teda samostatne identifikovaná dávka materiálu spravovaného po šaržiach. |
+| to | Horná hranica rozsahu. Prvé pole je dolná hranica a druhé horná. |
+| Žltá šípka | Otvorenie Multiple Selection pre Plant, Storage location alebo Batch. |
+
+Pri vyhľadávaní začnite konkrétnym materiálom; závod a skladové miesto doplňte podľa otázky. Ak ich ponecháte prázdne, rozsah zobrazenia sa riadi dostupnými záznamami, ostatnými filtrami a oprávneniami.
+
+#### Stock Type Selection - typy zásob
+
+| Anglický názov | Čo znamená |
+|---|---|
+| Also Select Special Stocks | Zahrnie špeciálne zásoby, ktoré sa evidujú oddelene podľa ich typu alebo vlastníctva/priradenia. Na snímke zaškrtnuté. |
+| Also Select Stock Commitments | Zahrnie relevantné záväzné alebo priradené množstvá zásob (napríklad rezervované množstvá v zobrazovanej konfigurácii). Na snímke zaškrtnuté. Viditeľné stĺpce závisia od Display version a konfigurácie. |
+
+**Dôležité:** zásoba evidovaná v sklade nemusí byť celá použiteľná na konkrétny predajný či výrobný dopyt. Pri dostupnosti do konkrétneho termínu overujte tiež rezervácie, plánované príjmy, potreby a pravidlá ATP (*Available-to-Promise*). Na to môže slúžiť MD04 alebo CO09 podľa účelu.
+
+#### List Display - nastavenie zobrazenia
+
+| Anglický názov | Čo znamená |
+|---|---|
+| Special Stock Indicator | Indikátor špeciálnej zásoby, ktorým možno vybrané kategórie filtrovať. Hodnoty vyberajte pomocou dostupnej nápovedy. |
+| Display version | Varianta zobrazenia typov zásob a poradia stĺpcov, definovaná konfiguráciou. Na snímke má hodnotu 1; nepredstavuje verziu SAP. |
+| Display Unit of Measure | Merná jednotka pre zobrazenie množstva. Ak zvolíte alternatívnu jednotku, musí existovať platný prepočet. Na snímke je pole prázdne. |
+| No Zero Stock Lines | Potlačenie riadkov s nulovou zásobou. Na snímke zaškrtnuté; pri hľadaní nulových miest môže byť užitočné voľbu vypnúť. |
+| Decimal Place as per Unit | Zohľadní počet desatinných miest podľa jednotky. Na snímke nezaškrtnuté. |
+
+#### Selection of Display Levels - hierarchia zobrazenia
+
+| Anglický názov | Slovenský význam |
+|---|---|
+| Company Code | Účtovný okruh, organizačná jednotka finančného účtovníctva. |
+| Plant | Závod, napríklad výrobný alebo logistický areál. |
+| Storage Location | Skladové miesto v závode. |
+| Batch | Šarža, ak je materiál spravovaný po šaržiach. |
+| Special Stock | Samostatná vetva špeciálnych zásob podľa typu a priradenia. |
+
+Všetkých päť volieb je na dodanom zábere zaškrtnutých. V reálnom výsledku možno údaje rozbaliť v hierarchii; súhrnné riadky nepočítajte ako nové zásoby navyše k ich podriadeným riadkom. Nie každá kategória sa eviduje na najnižšej úrovni, napríklad zásoba u subdodávateľa sa eviduje na príslušnej úrovni odlišne od vlastného skladového miesta.
+
+#### Additional Selection Criteria
+
+**MRP Area** je plánovacia oblasť materiálových potrieb v rámci organizačného plánovania. Môže pomôcť zúžiť pohľad podľa priradenia zásob k plánovacím oblastiam, ak sú používané. Na snímke je možné zadať interval alebo otvoriť viacnásobný výber. Výber MRP Area nevyvolá MRP plánovací beh.
+
+**Horná lišta:** Menu (ponuka), Save as Variant... (uloženie kritérií ako variantu zobrazenia/výberu), Back (späť), Exit (ukončenie), Cancel (zrušenie), System (systémová ponuka), Execute (vykonanie prehľadu), Get Variant... (načítanie uloženej varianty). Výberová varianta uloží kritériá, nie fyzickú zásobu; jej uloženie treba odlíšiť od zobrazenia.
+
+### Vyhľadanie materiálu cez F4 🔎
+
+![MMBE - vstupná nápoveda Material Number](images/mmbe/03_material_search.png)
+
+Ide o rovnaký typ vstupnej nápovedy ako pri MM03. Viditeľná **Category** je Material transferred from CAD system, **Language Key** EN, **Maximum No. of Hits** 500. **Material description** a **Material** sú prázdne; **Start Search** spustí hľadanie. Hodnota 500 opäť označuje limit výsledkov vyhľadania materiálu, nie zásobu ani počet nájdených materiálov. Vyberte správne číslo materiálu, až potom Execute spustí report MMBE.
+
+### Multiple Selection for Plant - výber závodov 🏭
+
+![MMBE - Plant Select Single Values](images/mmbe/04_plant_single_values.png)
+
+**Select Single Values** zahŕňa jednotlivé hodnoty (accept/include). Do stĺpca **Single value** zadajte každý požadovaný závod zvlášť. **Options pushbutton** umožňuje nastaviť podmienku výberu, napríklad rovnosť, podľa možností klienta.
+
+![MMBE - Plant Select Ranges](images/mmbe/05_plant_select_ranges.png)
+
+**Select Ranges** zahŕňa interval hodnoty medzi **Lower limit** (dolná hranica) a **Upper limit** (horná hranica). Rozsah vyberá kódy podľa systémového porovnania a nemusí znamenať súvislý zoznam geograficky blízkych závodov.
+
+![MMBE - Plant Exclude Single Values](images/mmbe/06_plant_exclude_single.png)
+
+**Exclude Single Values** vylúči konkrétne hodnoty, napríklad jeden závod z širšieho výberu. Záložka **Exclude Ranges** vylúči interval. Hoci je na všetkých troch snímkach viditeľná, obsah tejto poslednej záložky nie je v dodaných záberoch otvorený.
+
+| Záložka | Význam podmienky |
+|---|---|
+| Select Single Values | Zahrnúť presné hodnoty. |
+| Select Ranges | Zahrnúť intervaly. |
+| Exclude Single Values | Vylúčiť presné hodnoty. |
+| Exclude Ranges | Vylúčiť intervaly. |
+
+V bežnej viacnásobnej selekcii sa zahrnuté skupiny kombinujú a vylúčené hodnoty odoberajú zo zvoleného rozsahu; ak je výber iba vylučujúci, výsledok môže byť široký. MMBE ním obmedzuje report, nie práva používateľa. Na dodaných obrázkoch nie sú vyplnené konkrétne kódy závodov. Zelená fajka potvrdzuje výber, červené X ruší dialóg, kôš maže výberové riadky. Pri neoznačených ikonách použite tooltip konkrétneho klienta.
+
+### Multiple Selection for Batch - výber šarží
+
+![MMBE - Batch Select Single Values](images/mmbe/07_batch_single_values.png)
+
+Dialóg pre Batch má rovnaké štyri záložky, ale **Single value** obsahuje kódy šarží, nie závodov. Týmto spôsobom sa dá porovnať viac výrobných dávok vybraného materiálu alebo niektoré dávky z prehľadu vylúčiť. Samotný filter nemení šaržu, dátum exspirácie ani blokovanie zásoby. Vyberte iba existujúce hodnoty vo výukovom systéme; dodaná snímka neobsahuje žiadny vyplnený kód.
+
+### Ako interpretovať výsledok MMBE
+
+Nasledujúci výklad vychádza z oficiálnej dokumentácie SAP; **dodané snímky neobsahujú vyplnený výsledkový prehľad, množstvá ani jednotky konkrétneho materiálu**. Nasledujúce typy zásob sa môžu objaviť ako stĺpce alebo samostatné vetvy podľa konfigurácie.
+
+| Anglický typ zásoby | Čo znamená |
+|---|---|
+| Unrestricted-use stock | Zásoba bez obmedzenia používania z hľadiska typu zásoby. Jej disponibilita na konkrétny účel môže závisieť aj od záväzkov či kontroly dostupnosti. |
+| Quality inspection stock | Zásoba čakajúca na vyhodnotenie kvality. Nemožno automaticky predpokladať, že je voľne použiteľná. |
+| Blocked stock | Blokovaná zásoba, ktorá sa nemá bežne vydať ako neobmedzená, kým neprebehne príslušná schválená akcia. |
+| Restricted-use stock | Zásoba s obmedzeným používaním; typicky relevantná pri aktívnej správe statusu šarží. |
+| Stock in transfer / Stock in transit | Množstvá v procese presunu alebo na ceste; nemajú sa automaticky počítať ako voľná zásoba cieľového skladu. |
+| Special stock | Zásoby evidované oddelene, napríklad konsignačné zásoby dodávateľa, zásoba pre predajnú zákazku, projekt či subdodávateľa. Typ závisí od obchodného procesu. |
+
+Pri posudzovaní výsledku vždy čítajte organizačnú úroveň, typ zásoby a mernú jednotku spolu. Zásobu rôznych jednotiek nesčítavajte bez riadneho prepočtu. Nepočítajte súčet závodu a jeho skladových miest dvakrát. MMBE je obraz súčasných evidovaných množstiev, nie dôkaz fyzickej inventúry či garancia dostupnosti na termín.
+
+### Praktické cvičenia k MMBE 🧩
+
+1. **Výber transakcie:** Potrebujete skontrolovať aktuálny skladový stav materiálu. Kedy použijete MMBE a kedy MM03?
+2. **Organizačný výber:** Vysvetlite rozdiel medzi Plant, Storage location a Batch. Ak chcete zobraziť viac presných závodov, ktorú záložku použijete?
+3. **Vylúčenie:** Ako vylúčite jeden presný závod zo širšieho rozsahu?
+4. **Nulové riadky:** Prečo nemusí byť skladové miesto viditeľné pri zapnutom No Zero Stock Lines?
+5. **Typ zásoby:** Prečo zásoba v Quality inspection stock nemusí byť dostupná pre okamžité vydanie? Líši sa to od rezervovaného množstva?
+6. **Dátum:** Ktorá transakcia zo zachyteného menu je určená na prehľad zásoby k účtovnému dátumu?
+7. **Interpretácia záberu:** Vieš z dodaných obrázkov zistiť výsledné množstvo konkrétneho materiálu? Čo chýba?
+
+<details>
+
+<summary>✅ Zobraziť správne odpovede / Show answers</summary>
+
+1. MMBE zobrazuje stav zásob, MM03 aktuálne kmeňové údaje materiálu.
+2. Plant je závod, Storage location je skladové miesto v závode a Batch je konkrétna šarža. Viaceré presné závody patria do Select Single Values.
+3. Použite Exclude Single Values. Pri vylúčení intervalu slúži Exclude Ranges.
+4. Zapnuté No Zero Stock Lines skrýva riadky bez zásoby, preto absencia riadka nemusí znamenať, že skladové miesto neexistuje.
+5. O použití zásoby čakajúcej na kontrolu kvality rozhoduje príslušný kvalitatívny proces. Rezervácia či iný záväzok je priradenie množstva k potrebe, nie rovnaký typ zásoby.
+6. MB5B - Stock for Posting Date.
+7. Nie. Zábery ukazujú menu, kritériá a výberové dialógy, nie výslednú tabuľku so zásobami, jednotkami a organizačnými údajmi.
+
+</details>
+
+### Oficiálne zdroje SAP k MMBE
+
+1. [SAP Help - Stock Overview: Company Code/Plant/Storage Location/Batch (MMBE)](https://help.sap.com/docs/PRODUCT_ID/9905622a5c1f49ba84e9076fc83a9c2c/b8fbc492055a4801b92456ff68a6d971.html)
+2. [SAP Learning - Using the Advanced Transaction for Goods Receipt (Stock Overview)](https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/using-the-advanced-transaction-for-goods-receipt)
+3. [SAP Learning - Performing the Process of Vendor Consignment (MMBE menu)](https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/performing-the-process-of-vendor-consignment)
+4. [SAP Help - Stocks in the Material Master Record](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/fc62bd534f22b44ce10000000a174cb4.html)
+5. [SAP Help - Inventory Management: Stock Overview Display Versions](https://help.sap.com/docs/SAP_ERP/75c4b203fca64320b998cc04e2eb1468/899bc7536e8e2a4be10000000a174cb4.html)
+6. [SAP Help - Using Selection options and Multiple Selection](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/b1c834a22d05483b8a75710743b5ff26/67bac6f956184ecdba2f9bc3cf718b84.html)
+7. [SAP Help - Batch Handling](https://help.sap.com/docs/SAP_ERP/072e1e902dfa4546970c7966a47c42da/3506b853ff98b44ce10000000a174cb4.html)
+8. [SAP Learning - Using Classic Stock Lists and Document Lists](https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/using-classic-stock-lists-and-document-lists)
+9. [SAP Help - Reporting in Inventory Management](https://help.sap.com/docs/SAP_ERP/486a00b003484f8e982245cb8d61a3bd/5863bd534f22b44ce10000000a174cb4.html)

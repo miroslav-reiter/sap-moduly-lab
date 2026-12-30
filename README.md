@@ -106,7 +106,7 @@ Overenie odkazov na certifikácie a vzdelávacie cesty: 30.12.2026. Aktuálne k�
 
 ## 📘 Podrobné návody k SAP transakciám
 
-- [SAP MM - TOP T-Code MM03, MM19 a MMD3](SAP_MM_Materials_Management/SAP_MM_TOP_Transakcne_Kody.md) - vyhľadávanie materiálu, zobrazenie k dátumu a MRP profily, 14 dodaných záberov a praktické cvičenia s riešeniami.
+- [SAP MM - TOP T-Code MM03, MM19, MMD3 a MMBE](SAP_MM_Materials_Management/SAP_MM_TOP_Transakcne_Kody.md) - vyhľadávanie materiálu, zobrazenie k dátumu, MRP profily a prehľad zásob, 21 dodaných záberov a praktické cvičenia s riešeniami.
 
 ## 🧾 Ťaháky transakcií SAP (EN / SK)
 
