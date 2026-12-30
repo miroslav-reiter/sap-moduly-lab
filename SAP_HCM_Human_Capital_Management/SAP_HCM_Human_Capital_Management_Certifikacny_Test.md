@@ -23,6 +23,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Create a warehouse task / vytvoriť skladovú úlohu
 - D. Run asset depreciation / spustiť odpisy majetku
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- B. Hiring personnel action / personálna akcia prijatia
+
+**Vysvetlenie / Explanation:** A hiring personnel action guides creation of the relevant employee master data. / Personálna akcia prijatia riadi vytvorenie príslušných kmeňových dát zamestnanca.
+
+</details>
+
 ### 2. A manager needs to see which positions report to an organizational unit. Which component models this relationship? / Manažér potrebuje zistiť, ktoré pozície patria do organizačnej jednotky. Ktorý komponent to modeluje?
 
 **Vyberte 1 / Select 1**
@@ -31,6 +43,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Production Planning / plánovanie výroby
 - C. Organizational Management / organizačný manažment
 - D. Material valuation / oceňovanie materiálu
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- C. Organizational Management / organizačný manažment
+
+**Vysvetlenie / Explanation:** Organizational Management models organizational units, positions and relationships. / Organizačný manažment modeluje organizačné jednotky, pozície a vzťahy.
+
+</details>
 
 ### 3. Which TWO principles support accurate HR master data? / Ktoré DVA princípy podporujú presné kmeňové dáta HR?
 
@@ -41,6 +65,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Use one employee number for everyone / používať jedno osobné číslo pre všetkých
 - D. Verify the personnel number and infotype / overiť osobné číslo a infotyp
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, D**
+
+- A. Maintain valid-from and valid-to dates / udržiavať platnosť od a do
+- D. Verify the personnel number and infotype / overiť osobné číslo a infotyp
+
+**Vysvetlenie / Explanation:** Effective dates and identification allow consistent history and correct records. / Dátumy platnosti a identifikácia umožňujú konzistentnú históriu a správne záznamy.
+
+</details>
+
 ### 4. A job role describes standard duties but many employees occupy distinct positions. What is the distinction? / Pracovné zaradenie opisuje štandardné povinnosti, ale zamestnanci obsadzujú rôzne pozície. Aký je rozdiel?
 
 **Vyberte 1 / Select 1**
@@ -49,6 +86,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Both denote a company code / obe označujú účtovný okruh
 - C. A job is a bank account / zaradenie je bankový účet
 - D. A position is a salary payment / pozícia je výplata
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- A. Job is a general classification, position is a specific organizational assignment / pracovné zaradenie je všeobecná klasifikácia, pozícia konkrétne organizačné zaradenie
+
+**Vysvetlenie / Explanation:** Jobs describe general duties and positions are staffing objects in a structure. / Pracovné zaradenia opisujú všeobecné povinnosti, pozície sú personálne objekty v organizačnej štruktúre.
+
+</details>
 
 ### 5. An employee changes departments next month. Which action preserves their history? / Zamestnanec budúci mesiac mení oddelenie. Ktorý postup zachová históriu?
 
@@ -59,6 +108,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Alter system date / zmeniť systémový dátum
 - D. Maintain the organizational assignment with the correct effective date / upraviť organizačné zaradenie so správnym dátumom účinnosti
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- D. Maintain the organizational assignment with the correct effective date / upraviť organizačné zaradenie so správnym dátumom účinnosti
+
+**Vysvetlenie / Explanation:** Effective-dated master data preserves the previous assignment. / Kmeňové dáta s dátumom účinnosti zachovávajú predošlé zaradenie.
+
+</details>
+
 ### 6. Which record type is central to grouping related employee data in classic SAP HCM? / Ktorý typ záznamu združuje súvisiace údaje zamestnanca v klasickom SAP HCM?
 
 **Vyberte 1 / Select 1**
@@ -67,6 +128,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Infotype / infotyp
 - C. Work center / pracovisko
 - D. Cost estimate / kalkulácia
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- B. Infotype / infotyp
+
+**Vysvetlenie / Explanation:** Infotypes organize HR data by categories and effective validity. / Infotypy zoskupujú personálne údaje podľa kategórií a časovej platnosti.
+
+</details>
 
 ### 7. Which TWO inputs are relevant for employee time management? / Ktoré DVA vstupy sú relevantné pre riadenie pracovného času?
 
@@ -77,6 +150,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Recorded absences and attendances / evidované neprítomnosti a dochádzka
 - D. Material price / cena materiálu
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, C**
+
+- B. Work schedule / pracovný rozvrh
+- C. Recorded absences and attendances / evidované neprítomnosti a dochádzka
+
+**Vysvetlenie / Explanation:** Schedules provide planned time; recorded events provide actual time information. / Rozvrhy poskytujú plánovaný čas, evidované udalosti údaje o skutočnom čase.
+
+</details>
+
 ### 8. HR analysts should see aggregate staffing but not unnecessary personal records. Which control is preferable? / HR analytici majú vidieť súhrnné počty, nie nepotrebné osobné záznamy. Ktorá kontrola je vhodná?
 
 **Vyberte 1 / Select 1**
@@ -85,6 +171,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Export every employee record / exportovať všetky záznamy
 - C. Apply role-based access and supply appropriately aggregated reports / uplatniť prístup podľa rolí a poskytnúť súhrnné reporty
 - D. Disable all authorizations / vypnúť oprávnenia
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- C. Apply role-based access and supply appropriately aggregated reports / uplatniť prístup podľa rolí a poskytnúť súhrnné reporty
+
+**Vysvetlenie / Explanation:** Least privilege and aggregation limit exposure of personal data. / Minimálne oprávnenia a agregácia obmedzujú sprístupnenie osobných údajov.
+
+</details>
 
 ### 9. A manager approves an employee request using a self-service interface. What should control which requests are visible? / Manažér schvaľuje žiadosť zamestnanca cez samoobslužné rozhranie. Čo má riadiť viditeľnosť žiadostí?
 
@@ -95,6 +193,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Browser resolution / rozlíšenie prehliadača
 - D. Public access / verejný prístup
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- A. Manager role and relevant organizational relationships / rola manažéra a príslušné organizačné vzťahy
+
+**Vysvetlenie / Explanation:** The role and permitted organizational scope drive access decisions. / Rola a povolený organizačný rozsah riadia rozhodnutia o prístupe.
+
+</details>
+
 ### 10. An HR report counts 48 active staff in April. Which TWO controls improve confidence in this count? / Personálny report zobrazuje 48 aktívnych pracovníkov v apríli. Ktoré DVE kontroly zvyšujú dôveryhodnosť počtu?
 
 **Vyberte 2 / Select 2**
@@ -103,6 +213,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Add terminated employees regardless of date / pridať ukončených bez ohľadu na dátum
 - C. Remove personnel identifiers before counting duplicates / odstrániť identifikátory pred kontrolou duplicít
 - D. Check the definition of active employment and duplicate assignments / overiť definíciu aktívneho pracovného pomeru a duplicity zaradenia
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, D**
+
+- A. Use an explicit reporting date / použiť explicitný dátum reportu
+- D. Check the definition of active employment and duplicate assignments / overiť definíciu aktívneho pracovného pomeru a duplicity zaradenia
+
+**Vysvetlenie / Explanation:** Effective dates, business definitions and uniqueness are essential to correct headcount. / Dátumy, obchodné definície a jedinečnosť sú zásadné pre správny počet pracovníkov.
+
+</details>
 
 ### 11. An HR specialist wants to check who is assigned to a position on a future date. Which approach is appropriate? / Personalista chce preveriť obsadenie pozície v budúcnosti. Ako postupovať?
 
@@ -113,6 +236,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Change the position title / zmeniť názov pozície
 - D. Evaluate dated organizational relationships for the chosen date / vyhodnotiť časovo platné organizačné vzťahy k dátumu
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- D. Evaluate dated organizational relationships for the chosen date / vyhodnotiť časovo platné organizačné vzťahy k dátumu
+
+**Vysvetlenie / Explanation:** OM relationships have validity periods; the reporting date affects results. / Vzťahy OM majú obdobia platnosti, dátum reportu ovplyvňuje výsledok.
+
+</details>
+
 ### 12. The business is migrating classic HCM to SAP SuccessFactors. Which TWO considerations are important? / Podnik migruje klasické HCM do SAP SuccessFactors. Ktoré DVE hľadiská sú dôležité?
 
 **Vyberte 2 / Select 2**
@@ -121,6 +256,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Map data and effective-dated records / mapovať dáta a záznamy s platnosťou
 - C. Review role permissions and integration boundaries / preveriť oprávnenia rolí a integračné hranice
 - D. Copy every user's password / kopírovať každé heslo používateľa
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, C**
+
+- B. Map data and effective-dated records / mapovať dáta a záznamy s platnosťou
+- C. Review role permissions and integration boundaries / preveriť oprávnenia rolí a integračné hranice
+
+**Vysvetlenie / Explanation:** SuccessFactors is distinct; data mapping and access/integration design require explicit work. / SuccessFactors je odlišné riešenie; mapovanie dát a návrh prístupov a integrácie vyžadujú osobitnú prácu.
+
+</details>
 
 ## Oficiálne verejné zdroje / Official public sources
 

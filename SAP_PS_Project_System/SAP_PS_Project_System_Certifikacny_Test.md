@@ -35,6 +35,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - C. Sales area / Predajná oblasť
 - D. Material group / Skupina materiálov
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+EN: WBS elements represent the hierarchical structure of project scope.
+
+SK: Prvky WBS predstavujú hierarchickú štruktúru rozsahu projektu.
+
+</details>
+
 ### 2.
 **EN:** Which PS object defines activities and dependencies for scheduling work?
 **SK:** Ktorý objekt PS definuje činnosti a závislosti pri plánovaní termínov?
@@ -44,6 +56,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - B. Bank statement / Bankový výpis
 - C. Network / Sieť projektu
 - D. Pricing condition record / Záznam cenovej podmienky
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+EN: Networks contain activities and relationships used for scheduling.
+
+SK: Siete obsahujú činnosti a väzby využívané pri plánovaní termínov.
+
+</details>
 
 ### 3.
 **EN:** Which two are useful for project scheduling?
@@ -55,6 +79,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - C. Sales pricing currency / Mena predajnej ceny
 - D. Supplier bank IBAN / IBAN dodávateľa
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, B**
+
+EN: Durations and relationships determine dependent timing.
+
+SK: Trvania a väzby určujú nadväzujúce termíny.
+
+</details>
+
 ### 4.
 **EN:** A WBS has planned cost EUR 10,000 and actual cost EUR 12,300. What is the simple actual-minus-plan variance?
 **SK:** WBS má plánované náklady 10 000 EUR a skutočné 12 300 EUR. Aká je jednoduchá odchýlka skutočnosť mínus plán?
@@ -64,6 +100,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - B. EUR 2,300 over plan / 2 300 EUR nad plánom
 - C. EUR 22,300 over plan / 22 300 EUR nad plánom
 - D. EUR 0 / 0 EUR
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+EN: 12,300 - 10,000 = 2,300 above plan.
+
+SK: 12 300 - 10 000 = 2 300 nad plánom.
+
+</details>
 
 ### 5.
 **EN:** Which two distinctions matter in project financial control?
@@ -75,6 +123,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - C. Planned cost versus actual cost / Plánované verzus skutočné náklady
 - D. Material group versus customer address / Skupina materiálu verzus adresa odberateľa
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, C**
+
+EN: Cost planning, budget authorization and consumption are distinct concepts.
+
+SK: Plánovanie nákladov, schválený rozpočet a jeho čerpanie sú odlišné pojmy.
+
+</details>
+
 ### 6.
 **EN:** A purchase order needs to allocate costs directly to a project. What is relevant for account assignment?
 **SK:** Nákupná objednávka má priradiť náklady priamo projektu. Čo je relevantné pre kontáciu?
@@ -84,6 +144,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - B. An unrelated production order / Nesúvisiaca výrobná zákazka
 - C. The employee's personal bank account / Osobný účet zamestnanca
 - D. The appropriate WBS element or project account assignment / Príslušný prvok WBS alebo kontácia projektu
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+EN: Project account assignment directs procurement costs to the correct project object.
+
+SK: Kontácia projektu smeruje náklady obstarávania na správny projektový objekt.
+
+</details>
 
 ### 7.
 **EN:** An installation task must start only after design is completed. Which relationship is appropriate in the simple case?
@@ -95,6 +167,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - C. Inventory difference / Inventúrny rozdiel
 - D. Start-to-start with no restriction / Začiatok - začiatok bez obmedzenia
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+EN: Finish-to-start models the stated predecessor condition.
+
+SK: Väzba koniec - začiatok modeluje uvedenú podmienku predchodcu.
+
+</details>
+
 ### 8.
 **EN:** Which PS feature can document significant project events without requiring every task to be a financial item?
 **SK:** Ktorá funkcia PS môže zdokumentovať významné udalosti bez toho, aby každá bola finančnou položkou?
@@ -104,6 +188,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - B. Bank reconciliation / Bankové odsúhlasenie
 - C. Material lot size / Veľkosť dávky materiálu
 - D. Tax code / Daňový kód
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+EN: Milestones mark key progress or events in the project.
+
+SK: Míľniky označujú kľúčový postup alebo udalosti projektu.
+
+</details>
 
 ### 9.
 **EN:** Which two items should a controller inspect when commitments grow but actual costs remain low?
@@ -115,6 +211,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - C. Sales logo / Predajné logo
 - D. Expected receipts or invoices / Očakávané príjmy alebo faktúry
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, D**
+
+EN: Open procurement can generate commitments before actual costs are posted.
+
+SK: Otvorené obstarávanie môže vytvárať záväzky pred zaúčtovaním skutočných nákladov.
+
+</details>
+
 ### 10.
 **EN:** An investment project has accumulated eligible costs. Which process can transfer costs to an asset under appropriate rules?
 **SK:** Investičný projekt akumuloval oprávnené náklady. Ktorý proces môže preniesť náklady na majetok podľa príslušných pravidiel?
@@ -124,6 +232,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - B. Settlement / Zúčtovanie
 - C. Payroll posting / Zaúčtovanie miezd
 - D. Screen personalization / Personalizácia obrazovky
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+EN: Settlement transfers project costs to configured recipients, such as assets.
+
+SK: Zúčtovanie prenáša projektové náklady na konfigurovaných príjemcov, napríklad majetok.
+
+</details>
 
 ### 11.
 **EN:** Which transaction is Project Builder in classic GUI if the user has rights?
@@ -135,6 +255,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - C. VA05 / VA05
 - D. PA30 / PA30
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+EN: CJ20N supports working with project structures.
+
+SK: CJ20N podporuje prácu s projektovými štruktúrami.
+
+</details>
+
 ### 12.
 **EN:** Which transaction can display actual project cost/revenue line items in classic SAP GUI?
 **SK:** Ktorá transakcia môže v klasickom SAP GUI zobraziť skutočné položky nákladov a výnosov projektu?
@@ -144,6 +276,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - B. QE51N / QE51N
 - C. MMBE / MMBE
 - D. SU01 / SU01
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+EN: CJI3 provides actual cost/revenue line items for projects.
+
+SK: CJI3 poskytuje skutočné položky nákladov a výnosov projektov.
+
+</details>
 
 ### 13.
 **EN:** What must be considered before changing a project baseline or budget?
@@ -155,6 +299,18 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - C. Deleting all actual postings / Zmazanie všetkých skutočných zápisov
 - D. Removing dependencies to hide delays / Odstránenie väzieb na skrytie omeškania
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+EN: Changes should follow authorized project governance and retain traceability.
+
+SK: Zmeny majú dodržať schválené riadenie projektu a vysledovateľnosť.
+
+</details>
+
 ### 14.
 **EN:** A network has two successive activities of 2 and 3 working days, with no lag or overlap. Minimum simplified duration?
 **SK:** Sieť má dve po sebe idúce činnosti trvajúce 2 a 3 pracovné dni, bez oneskorenia či prekrytia. Minimálne zjednodušené trvanie?
@@ -164,4 +320,16 @@ Počet otázok: 14. Odporúčaný čas: 25 minút (len pedagogické odporúčani
 - B. 6 working days / 6 pracovných dní
 - C. 1 working day / 1 pracovný deň
 - D. 3 working days / 3 pracovné dni
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+EN: Consecutive durations add to 5; a real schedule also considers calendars and constraints.
+
+SK: Po sebe idúce trvania sa sčítajú na 5; reálny plán zohľadňuje aj kalendáre a obmedzenia.
+
+</details>
 

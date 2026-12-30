@@ -25,6 +25,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Purchasing organization / Nákupná organizácia
 - **D.** Sales office / Predajná kancelária
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Storage bin / Skladová pozícia
+
+A storage bin is the exact physical address in a warehouse. / Skladová pozícia je presná fyzická adresa v sklade.
+
+</details>
+
 ## 2. Jedna odpoveď / Single answer
 
 **SK:** Tovar dorazí na rampu a má byť uložený do regálu. Ktorý doklad EWM riadi fyzický pohyb?
@@ -35,6 +47,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Purchase contract / Nákupná zmluva
 - **C.** Warehouse task / Skladová úloha
 - **D.** Service notification / Servisné hlásenie
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Warehouse task / Skladová úloha
+
+A warehouse task describes the stock movement to execute. / Skladová úloha opisuje pohyb zásoby, ktorý treba vykonať.
+
+</details>
 
 ## 3. Jedna odpoveď / Single answer
 
@@ -47,6 +71,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Purchase requisition / Požiadavka na nákup
 - **D.** Warehouse order / Skladový príkaz
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Warehouse order / Skladový príkaz
+
+A warehouse order groups tasks according to creation rules. / Skladový príkaz zoskupuje úlohy podľa pravidiel tvorby.
+
+</details>
+
 ## 4. Dve odpovede / Two answers
 
 **SK:** Ktoré dva kmeňové údaje podporujú automatické zaskladnenie?
@@ -57,6 +93,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Storage bins and their attributes / Skladové pozície a ich vlastnosti
 - **C.** Employee payroll class / Mzdová trieda pracovníka
 - **D.** Customer tax number alone / Iba daňové číslo zákazníka
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, B**
+
+- **A.** Warehouse product settings / Skladové nastavenia produktu
+- **B.** Storage bins and their attributes / Skladové pozície a ich vlastnosti
+
+Product and bin properties enable valid storage decisions. / Vlastnosti produktu a pozícií umožňujú správne rozhodnutie o uložení.
+
+</details>
 
 ## 5. Jedna odpoveď / Single answer
 
@@ -69,6 +118,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Purchasing condition / Nákupná podmienka
 - **D.** General ledger account / Účet hlavnej knihy
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Handling unit / Manipulačná jednotka
+
+A handling unit associates packaging and packed goods. / Manipulačná jednotka združuje obal a zabalený tovar.
+
+</details>
+
 ## 6. Jedna odpoveď / Single answer
 
 **SK:** Pracovník potvrdzuje menšie množstvo než plánované. Čo má nasledovať?
@@ -79,6 +140,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Always confirm the original quantity / Vždy potvrdiť pôvodné množstvo
 - **C.** Record actual quantity and applicable exception / Evidovať skutočné množstvo a príslušnú výnimku
 - **D.** Change product base unit to hide discrepancy / Zmeniť základnú jednotku produktu na skrytie rozdielu
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Record actual quantity and applicable exception / Evidovať skutočné množstvo a príslušnú výnimku
+
+Exceptions must reflect the physical result and agreed procedures. / Výnimky musia odrážať fyzický výsledok a dohodnuté postupy.
+
+</details>
 
 ## 7. Jedna odpoveď / Single answer
 
@@ -91,6 +164,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Invoice verification / Overenie faktúry
 - **D.** Wave management / Riadenie vĺn
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Wave management / Riadenie vĺn
+
+Waves group outbound requirements for coordinated processing. / Vlny zoskupujú požiadavky výdaja na koordinované spracovanie.
+
+</details>
+
 ## 8. Jedna odpoveď / Single answer
 
 **SK:** Výškový sklad a predexpedičná zóna potrebujú odlišné pravidlá vyhľadávania. Ktorý objekt rozlišuje tieto oblasti?
@@ -101,6 +186,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Company code / Účtovný okruh
 - **C.** Business partner role / Rola obchodného partnera
 - **D.** Billing type / Typ fakturácie
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Storage type / Typ skladu
+
+Storage types group bins with similar physical or operational characteristics. / Typy skladu zoskupujú pozície s podobnými fyzickými alebo prevádzkovými vlastnosťami.
+
+</details>
 
 ## 9. Jedna odpoveď / Single answer
 
@@ -113,6 +210,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Service billing / Fakturácia servisu
 - **D.** Tax calculation / Výpočet dane
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Replenishment / Dopĺňanie zásob
+
+Replenishment restores stock for picking. / Dopĺňanie obnoví zásobu určenú na vychystávanie.
+
+</details>
+
 ## 10. Dve odpovede / Two answers
 
 **SK:** Ktoré dve kontroly sú užitočné, ak nemožno vychystať výdajovú dodávku?
@@ -123,6 +232,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Payroll tax code / Mzdový daňový kód
 - **C.** Unrelated customer invoice numbers / Nesúvisiace čísla faktúr
 - **D.** Available warehouse stock / Dostupná skladová zásoba
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, D**
+
+- **A.** Open warehouse tasks and exceptions / Otvorené skladové úlohy a výnimky
+- **D.** Available warehouse stock / Dostupná skladová zásoba
+
+Stock and warehouse execution status identify common blockers. / Zásoba a stav skladovej realizácie odhalia bežné prekážky.
+
+</details>
 
 ## 11. Jedna odpoveď / Single answer
 
@@ -135,6 +257,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Change stock directly without evidence / Priamo zmeniť zásobu bez dokladu
 - **D.** Enter count, investigate and process difference under approved workflow / Zadať počet, preveriť a spracovať rozdiel schváleným postupom
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Enter count, investigate and process difference under approved workflow / Zadať počet, preveriť a spracovať rozdiel schváleným postupom
+
+Controlled inventory adjustment preserves traceability. / Riadená inventúrna oprava zachováva dohľadateľnosť.
+
+</details>
+
 ## 12. Jedna odpoveď / Single answer
 
 **SK:** Čo najlepšie odlišuje EWM od evidencie zásob na úrovni skladového miesta?
@@ -145,6 +279,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Only material type creation / Iba tvorba materiálových typov
 - **C.** Only vendor accounting / Iba účtovníctvo dodávateľov
 - **D.** Only customer pricing / Iba ceny zákazníkov
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Detailed bin-level warehouse execution / Detailná skladová realizácia na úrovni pozícií
+
+EWM manages detailed warehouse execution, whereas MM-IM manages inventory quantities at broader organizational levels. / EWM riadi detailnú skladovú realizáciu, MM-IM eviduje zásoby na širšej organizačnej úrovni.
+
+</details>
 
 ## Oficiálne zdroje / Official sources
 

@@ -23,6 +23,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. To share admin credentials / zdieľať heslá správcu
 - D. To avoid logging / vyhnúť sa logovaniu
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- B. To develop and validate changes before controlled production import / vyvíjať a overovať zmeny pred riadeným produkčným importom
+
+**Vysvetlenie / Explanation:** A landscape separates stages and supports governed changes. / Systémová krajina oddeľuje etapy a podporuje riadené zmeny.
+
+</details>
+
 ### 2. Which TWO checks should precede a controlled transport import? / Ktoré DVE kontroly majú predchádzať riadenému importu transportu?
 
 **Vyberte 2 / Select 2**
@@ -31,6 +43,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Ignore dependencies / ignorovať závislosti
 - C. Delete import logs / vymazať importné protokoly
 - D. Verify dependencies, approvals and relevant test evidence / overiť závislosti, schválenia a relevantné výsledky testovania
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, D**
+
+- A. Confirm correct request and target system / potvrdiť správnu požiadavku a cieľový systém
+- D. Verify dependencies, approvals and relevant test evidence / overiť závislosti, schválenia a relevantné výsledky testovania
+
+**Vysvetlenie / Explanation:** Transport identity, dependencies and approval reduce deployment risk. / Identita transportu, závislosti a schválenie znižujú riziko nasadenia.
+
+</details>
 
 ### 3. An ABAP user reports a short dump. Which tool is the appropriate classic first diagnostic? / Používateľ ABAP hlási short dump. Ktorý klasický nástroj je vhodný na prvotnú diagnostiku?
 
@@ -41,6 +66,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. ST22
 - D. VA01
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- C. ST22
+
+**Vysvetlenie / Explanation:** ST22 is the ABAP dump analysis transaction. / ST22 je transakcia na analýzu výpisov ABAP po páde.
+
+</details>
+
 ### 4. A background job fails overnight. Which classic tool shows job status and logs? / Dávková úloha v noci zlyhá. Ktorý klasický nástroj ukazuje stav a protokol úlohy?
 
 **Vyberte 1 / Select 1**
@@ -49,6 +86,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. SU01
 - C. FB60
 - D. MIGO
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- A. SM37
+
+**Vysvetlenie / Explanation:** SM37 is the background job monitoring transaction. / SM37 slúži na monitorovanie dávkových úloh.
+
+</details>
 
 ### 5. Which TWO checks help investigate a suspected authorization failure in classic AS ABAP? / Ktoré DVE kontroly pomôžu pri podozrení na chybu oprávnenia v AS ABAP?
 
@@ -59,6 +108,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Review the relevant roles and authorized trace with security staff / preveriť roly a oprávnené trasovanie s bezpečnostným tímom
 - D. Give SAP_ALL universally / prideliť SAP_ALL všetkým
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, C**
+
+- B. Review SU53 immediately after the failure / preveriť SU53 bezprostredne po chybe
+- C. Review the relevant roles and authorized trace with security staff / preveriť roly a oprávnené trasovanie s bezpečnostným tímom
+
+**Vysvetlenie / Explanation:** SU53 reports a failed authorization check; controlled tracing and role review help diagnose the problem. / SU53 zobrazuje nesplnenú kontrolu oprávnenia, riadené trasovanie a kontrola rolí pomáhajú diagnostike.
+
+</details>
+
 ### 6. An approved new employee needs access to a classic ABAP system. Which tool is commonly used for user maintenance? / Schválený nový zamestnanec potrebuje prístup do klasického ABAP systému. Ktorý nástroj sa bežne používa na správu používateľa?
 
 **Vyberte 1 / Select 1**
@@ -67,6 +129,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. SM37
 - C. SE16N
 - D. SU01
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- D. SU01
+
+**Vysvetlenie / Explanation:** SU01 is user maintenance; necessary roles should follow an approved assignment. / SU01 slúži na správu používateľa; roly sa prideľujú podľa schválenia.
+
+</details>
 
 ### 7. An application experiences slow response and high load. Which TWO actions are appropriate first? / Aplikácia má pomalú odozvu a vysoké zaťaženie. Ktoré DVE činnosti sú vhodným prvým krokom?
 
@@ -77,6 +151,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Restart production without approval / reštartovať produkciu bez schválenia
 - D. Erase system logs / vymazať systémové protokoly
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, B**
+
+- A. Check workload and resource monitoring / preveriť monitorovanie záťaže a zdrojov
+- B. Correlate affected periods, transactions, and logs / dať do súvisu obdobia, transakcie a protokoly
+
+**Vysvetlenie / Explanation:** Evidence-based diagnosis precedes disruptive corrective actions. / Diagnostika založená na dôkazoch predchádza rušivým zásahom.
+
+</details>
+
 ### 8. An authorized administrator needs to configure transport routes for an AS ABAP landscape. Which classic transaction is directly relevant? / Oprávnený správca potrebuje konfigurovať transportné trasy v krajine AS ABAP. Ktorá klasická transakcia je relevantná?
 
 **Vyberte 1 / Select 1**
@@ -85,6 +172,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. STMS
 - C. MMBE
 - D. PA30
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- B. STMS
+
+**Vysvetlenie / Explanation:** STMS manages the Transport Management System. / STMS spravuje Transport Management System.
+
+</details>
 
 ### 9. Which TWO purposes does an SAP system client concept serve? / Ktoré DVA účely plní koncept klienta SAP systému?
 
@@ -95,6 +194,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Logically separate client-specific application data / logicky oddeliť klientsky závislé aplikačné dáta
 - D. Support separate client-specific configuration and users where applicable / podporiť klientsky závislú konfiguráciu a používateľov podľa potreby
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C, D**
+
+- C. Logically separate client-specific application data / logicky oddeliť klientsky závislé aplikačné dáta
+- D. Support separate client-specific configuration and users where applicable / podporiť klientsky závislú konfiguráciu a používateľov podľa potreby
+
+**Vysvetlenie / Explanation:** Clients define logical boundaries; some repository and technical settings remain cross-client. / Klienty definujú logické hranice; niektoré objekty repozitára a technické nastavenia sú medziklientské.
+
+</details>
+
 ### 10. A newly deployed Fiori app is unavailable to approved users. What should be checked first? / Nová aplikácia Fiori nie je dostupná schváleným používateľom. Čo preveriť najskôr?
 
 **Vyberte 1 / Select 1**
@@ -103,6 +215,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Disable TLS / vypnúť TLS
 - C. Verify app activation, assigned launchpad content and relevant authorization / overiť aktiváciu, priradený obsah launchpadu a oprávnenia
 - D. Delete application data / vymazať aplikačné dáta
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- C. Verify app activation, assigned launchpad content and relevant authorization / overiť aktiváciu, priradený obsah launchpadu a oprávnenia
+
+**Vysvetlenie / Explanation:** Fiori availability depends on deployed services, assigned content, and backend authorizations. / Dostupnosť Fiori závisí od služieb, priradeného obsahu a oprávnení backendu.
+
+</details>
 
 ### 11. Before a major S/4HANA upgrade, which TWO preparations reduce risk? / Pred významným upgrade S/4HANA, ktoré DVE prípravy znižujú riziko?
 
@@ -113,6 +237,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Prepare verified backup, restoration and cutover plans / pripraviť overený plán zálohy, obnovy a prechodu
 - D. Use production as first experiment / použiť produkciu ako prvý experiment
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, C**
+
+- A. Assess prerequisites and compatibility / posúdiť predpoklady a kompatibilitu
+- C. Prepare verified backup, restoration and cutover plans / pripraviť overený plán zálohy, obnovy a prechodu
+
+**Vysvetlenie / Explanation:** Compatibility and validated recovery planning are fundamental to controlled upgrades. / Kompatibilita a overený plán obnovy sú základom riadeného upgrade.
+
+</details>
+
 ### 12. A company moves from on-premise infrastructure to S/4HANA Cloud Public Edition. Which statement is accurate? / Firma prechádza z vlastnej infraštruktúry na S/4HANA Cloud Public Edition. Ktoré tvrdenie je presné?
 
 **Vyberte 1 / Select 1**
@@ -121,6 +258,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Every classic transaction is available unrestricted / každá klasická transakcia je neobmedzene dostupná
 - C. The customer has no identity or business authorization tasks / zákazník nemá úlohy identity ani oprávnení
 - D. The provider/customer responsibility boundary changes, and tenant administration remains relevant / mení sa hranica zodpovednosti poskytovateľa a zákazníka, správa tenantu zostáva relevantná
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- D. The provider/customer responsibility boundary changes, and tenant administration remains relevant / mení sa hranica zodpovednosti poskytovateľa a zákazníka, správa tenantu zostáva relevantná
+
+**Vysvetlenie / Explanation:** Public cloud administration differs from on-premise Basis; scope and tools depend on the service model. / Správa public cloud sa líši od on-premise Basis; rozsah a nástroje závisia od servisného modelu.
+
+</details>
 
 ## Oficiálne verejné zdroje / Official public sources
 

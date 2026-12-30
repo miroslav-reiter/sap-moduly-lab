@@ -75,6 +75,8 @@ Cvičenia používajú modelové testovacie údaje. Zobrazovacie kroky sú urče
 
 **17 neoficiálnych autorských testov, 214 dvojjazyčných otázok a 17 samostatných kľúčov riešení.** / 17 original unofficial practice tests, 214 bilingual questions and 17 separate explained answer keys.
 
+Pod každou otázkou je rozbaľovacia správna odpoveď s vysvetlením v slovenčine aj angličtine; predvolene je skrytá. / Each question includes a collapsed answer with an explanation in Slovak and English.
+
 Otázky sú pôvodné vzdelávacie scenáre podľa verejných vzdelávacích tém SAP. Nejde o oficiálne skúškové zadania, prevzaté skúškové otázky, ani o garanciu úspechu. SAP dnes podľa konkrétnej certifikácie používa praktické systémové alebo scenárové hodnotenie. Testy dopĺňajú praktické cvičenia, nenahrádzajú oficiálnu prípravu. Zmeny v SAP vykonávajte iba v schválenom výukovom prostredí. / Original study scenarios only; actual formats and policies are determined by SAP.
 
 - [Oficiálny katalóg SAP Certifications](https://learning.sap.com/certifications) · [Practical exam FAQ](https://learning.sap.com/helpcenter/certification-support/certification-practical-exam)
@@ -129,6 +131,7 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý m�
 **Spolu 537 položiek v 17 dvojstranových prehľadoch (34 strany).** Dostupnosť transakcií a aplikácií závisí od nasadenia (ECC / S/4HANA), verzie a oprávnení. Pri SAP TM sú Fiori App ID a klasické dopravné transakcie výslovne odlíšené.
 
 <details>
+
 <summary>📚 Oficiálne zdroje SAP a rozsah ťahákov</summary>
 
 ### PP (32 položiek)

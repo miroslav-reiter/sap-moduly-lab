@@ -25,6 +25,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Service notification / Servisné hlásenie
 - **D.** Payroll result / Výsledok miezd
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Freight unit / Prepravná jednotka
+
+Freight units represent demand to be planned. / Prepravné jednotky reprezentujú dopyt určený na plánovanie.
+
+</details>
+
 ## 2. Jedna odpoveď / Single answer
 
 **SK:** Plánovač spojí dve kompatibilné prepravné jednotky do jedného vozidla. Ktorý objekt predstavuje plánovanú realizáciu?
@@ -35,6 +47,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Material BOM / Kusovník materiálu
 - **C.** Freight order / Prepravný príkaz
 - **D.** Inventory document / Inventúrny doklad
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Freight order / Prepravný príkaz
+
+The freight order describes transportation execution and assigned demand. / Prepravný príkaz opisuje realizáciu prepravy a priradené požiadavky.
+
+</details>
 
 ## 3. Jedna odpoveď / Single answer
 
@@ -47,6 +71,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Service notification / Servisné hlásenie
 - **D.** Freight agreement with relevant rates / Prepravná zmluva s príslušnými sadzbami
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Freight agreement with relevant rates / Prepravná zmluva s príslušnými sadzbami
+
+Freight agreements support applicable transport pricing. / Prepravné zmluvy podporujú stanovenie prepravných cien.
+
+</details>
+
 ## 4. Dve odpovede / Two answers
 
 **SK:** Ktoré dve obmedzenia sú relevantné pri rozhodovaní, či sa zásielky zmestia do vozidla?
@@ -57,6 +93,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Weight capacity / Nosnosť
 - **C.** Employee payroll period / Mzdové obdobie zamestnanca
 - **D.** Font size of customer name / Veľkosť písma mena zákazníka
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, B**
+
+- **A.** Volume capacity / Objemová kapacita
+- **B.** Weight capacity / Nosnosť
+
+Weight and volume capacities constrain feasible loading. / Hmotnostná a objemová kapacita obmedzujú realizovateľnú nakládku.
+
+</details>
 
 ## 5. Jedna odpoveď / Single answer
 
@@ -69,6 +118,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Supplier tax number only / Iba daňové číslo dodávateľa
 - **D.** Warehouse paint colour / Farbu náteru skladu
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Time windows and travel time / Časové okná a jazdné časy
+
+Scheduling must consider travel and pickup/delivery time constraints. / Plánovanie musí zohľadňovať jazdné časy a časové obmedzenia vyzdvihnutia a doručenia.
+
+</details>
+
 ## 6. Jedna odpoveď / Single answer
 
 **SK:** Dopravca odmietne ponúknutý prepravný príkaz. Čo má plánovač vykonať?
@@ -79,6 +140,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Record false carrier acceptance / Zaznamenať nepravdivé prijatie dopravcom
 - **C.** Review tender response and select another eligible carrier / Skontrolovať odpoveď a vybrať iného vhodného dopravcu
 - **D.** Delete all freight units / Zmazať všetky prepravné jednotky
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Review tender response and select another eligible carrier / Skontrolovať odpoveď a vybrať iného vhodného dopravcu
+
+Tendering records acceptance or rejection and supports carrier selection. / Dopytovanie eviduje prijatie alebo odmietnutie a podporuje výber dopravcu.
+
+</details>
 
 ## 7. Jedna odpoveď / Single answer
 
@@ -91,6 +164,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Only material description / Iba opis materiálu
 - **D.** Actual event and revised expected arrival / Skutočná udalosť a aktualizovaný očakávaný príchod
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Actual event and revised expected arrival / Skutočná udalosť a aktualizovaný očakávaný príchod
+
+Actual events and updated estimates enable exception management. / Skutočné udalosti a aktualizované odhady umožňujú riadenie výnimiek.
+
+</details>
+
 ## 8. Dve odpovede / Two answers
 
 **SK:** Ktoré dva kmeňové údaje podporujú definovanie prepravnej siete?
@@ -101,6 +186,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** General ledger chart entries only / Iba položky účtovej osnovy
 - **C.** Locations / Lokality
 - **D.** Payroll wage types / Mzdové druhy
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, C**
+
+- **A.** Transportation lanes / Prepravné trasy
+- **C.** Locations / Lokality
+
+Locations and lanes describe network nodes and connections. / Lokality a prepravné trasy opisujú uzly a spojenia siete.
+
+</details>
 
 ## 9. Jedna odpoveď / Single answer
 
@@ -113,6 +211,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Payroll clearing / Zúčtovanie miezd
 - **D.** Inventory recount / Opakované prepočítanie zásob
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Charge calculation and settlement / Výpočet poplatkov a vyúčtovanie
+
+Charge calculation and settlement support the financial completion of freight services. / Výpočet poplatkov a vyúčtovanie podporujú finančné dokončenie prepravných služieb.
+
+</details>
+
 ## 10. Jedna odpoveď / Single answer
 
 **SK:** Výdajová dodávka sa nakladá na skladovej rampe. Ktorá integrácia je najviac relevantná?
@@ -123,6 +233,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Human resources payroll only / Iba mzdy HR
 - **C.** Warehouse execution and transportation execution / Skladová a prepravná realizácia
 - **D.** Equipment depreciation only / Iba odpisovanie zariadenia
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Warehouse execution and transportation execution / Skladová a prepravná realizácia
+
+Warehouse and transport operations must coordinate loading and departure. / Skladové a prepravné operácie musia koordinovať nakládku a odchod.
+
+</details>
 
 ## 11. Jedna odpoveď / Single answer
 
@@ -135,6 +257,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Always accept the route / Vždy akceptovať trasu
 - **D.** Master data and relevant constraints / Kmeňové údaje a relevantné obmedzenia
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Master data and relevant constraints / Kmeňové údaje a relevantné obmedzenia
+
+Planning depends on valid network data and realistic constraints. / Plánovanie závisí od platných sieťových údajov a reálnych obmedzení.
+
+</details>
+
 ## 12. Jedna odpoveď / Single answer
 
 **SK:** Účastník pozná zásielky ECC LE-TRA. Ako sa má pripraviť na moderné SAP TM?
@@ -145,6 +279,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Use only WM transfer orders / Použiť iba skladové príkazy WM
 - **C.** Assume LE-TRA and TM documents are identical / Predpokladať identické doklady LE-TRA a TM
 - **D.** Replace all TM processes with inventory counting / Nahradiť všetky procesy TM inventúrou
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Learn freight units, freight orders, planning and settlement; verify edition / Naučiť sa prepravné jednotky, príkazy, plánovanie a vyúčtovanie; overiť edíciu
+
+Modern TM differs from classic shipment processing; verify the target solution. / Moderné TM sa líši od klasického spracovania zásielok; overte cieľové riešenie.
+
+</details>
 
 ## Oficiálne zdroje / Official sources
 

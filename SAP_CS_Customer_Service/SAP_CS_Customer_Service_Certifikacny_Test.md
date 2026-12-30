@@ -25,6 +25,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Service notification / Servisné hlásenie
 - **D.** Purchase order / Nákupná objednávka
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Service notification / Servisné hlásenie
+
+A notification records the incident and reference object before work planning. / Hlásenie eviduje poruchu a referenčný objekt pred plánovaním práce.
+
+</details>
+
 ## 2. Jedna odpoveď / Single answer
 
 **SK:** Technik má navštíviť zákazníka a vykonať dve opravy. Ktorý objekt plánuje prácu?
@@ -35,6 +47,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Supplier invoice / Dodávateľská faktúra
 - **C.** Sales price list / Cenník
 - **D.** Service order / Servisná zákazka
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Service order / Servisná zákazka
+
+An order plans operations, resources and costs. / Zákazka plánuje operácie, zdroje a náklady.
+
+</details>
 
 ## 3. Dve odpovede / Two answers
 
@@ -47,6 +71,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Bank key / Bankový kód
 - **D.** Equipment number / Číslo zariadenia
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, D**
+
+- **A.** Serial number / Sériové číslo
+- **D.** Equipment number / Číslo zariadenia
+
+Equipment and serial identity distinguish individual assets. / Zariadenie a sériové číslo rozlišujú jednotlivé stroje.
+
+</details>
+
 ## 4. Jedna odpoveď / Single answer
 
 **SK:** Zákazník požaduje záručnú opravu. Čo treba overiť pred prisľúbením bezplatnej opravy?
@@ -57,6 +94,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Warranty validity and conditions / Platnosť a podmienky záruky
 - **C.** Warehouse bin capacity / Kapacitu skladovej pozície
 - **D.** Only product colour / Iba farbu výrobku
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Warranty validity and conditions / Platnosť a podmienky záruky
+
+Warranty evaluation depends on the applicable terms and equipment history. / Posúdenie záruky závisí od platných podmienok a histórie zariadenia.
+
+</details>
 
 ## 5. Jedna odpoveď / Single answer
 
@@ -69,6 +118,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Order confirmation / Potvrdenie zákazky
 - **D.** Purchase requisition / Požiadavka na nákup
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Order confirmation / Potvrdenie zákazky
+
+Confirmation records performed work and actual effort. / Potvrdenie eviduje vykonanú prácu a skutočný čas.
+
+</details>
+
 ## 6. Jedna odpoveď / Single answer
 
 **SK:** Technik použil náhradný diel zo skladu firmy. Ktorý krok má zachytiť spotrebu?
@@ -79,6 +140,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Create a bank statement / Vytvoriť bankový výpis
 - **C.** New customer master / Nový kmeňový záznam zákazníka
 - **D.** Goods issue against the order / Výdaj materiálu na zákazku
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Goods issue against the order / Výdaj materiálu na zákazku
+
+Consumption is assigned to the order through the relevant goods issue. / Spotreba sa priradí k zákazke výdajom materiálu.
+
+</details>
 
 ## 7. Jedna odpoveď / Single answer
 
@@ -91,6 +164,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Purchase info record / Nákupný informačný záznam
 - **D.** Inventory count document / Inventúrny doklad
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Service contract / Servisná zmluva
+
+A contract records agreed service scope and terms. / Zmluva eviduje dohodnutý rozsah a podmienky servisu.
+
+</details>
+
 ## 8. Dve odpovede / Two answers
 
 **SK:** Ktoré dve oblasti sú úzko integrované s klasickým CS?
@@ -101,6 +186,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Plant Maintenance / Údržba zariadení
 - **C.** Sales and Distribution / Predaj a distribúcia
 - **D.** Payroll only / Iba mzdy
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, C**
+
+- **B.** Plant Maintenance / Údržba zariadení
+- **C.** Sales and Distribution / Predaj a distribúcia
+
+Classic CS combines asset-related service processing with commercial customer processes. / Klasické CS spája servis zariadení s obchodnými procesmi zákazníkov.
+
+</details>
 
 ## 9. Jedna odpoveď / Single answer
 
@@ -113,6 +211,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** No; verify execution and confirmation / Nie; overiť realizáciu a potvrdenie
 - **D.** Yes if the supplier exists / Áno, ak existuje dodávateľ
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** No; verify execution and confirmation / Nie; overiť realizáciu a potvrdenie
+
+Document status alone does not establish physical completion. / Samotný stav dokladu nepotvrdzuje fyzické dokončenie.
+
+</details>
+
 ## 10. Jedna odpoveď / Single answer
 
 **SK:** Zákazník žiada cenový odhad pred schválením plateného servisu. Ktorý krok slúži na tento účel?
@@ -123,6 +233,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Goods receipt / Príjem tovaru
 - **C.** Carrier tender / Dopyt dopravcovi
 - **D.** Service quotation / Servisná ponuka
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Service quotation / Servisná ponuka
+
+A quotation communicates proposed scope and price before authorization. / Ponuka oznamuje navrhovaný rozsah a cenu pred schválením.
+
+</details>
 
 ## 11. Jedna odpoveď / Single answer
 
@@ -135,6 +257,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Unused storage bins / Nepoužité skladové pozície
 - **D.** Unrelated payroll results / Nesúvisiace výsledky miezd
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Agreed price terms and billable work / Dohodnuté cenové podmienky a fakturovateľná práca
+
+Billing depends on commercial terms and relevant billable items. / Fakturácia závisí od obchodných podmienok a relevantných položiek.
+
+</details>
+
 ## 12. Jedna odpoveď / Single answer
 
 **SK:** Tréningové prostredie klasického CS sa presúva do S/4HANA. Ktorý prípravný krok je správny?
@@ -145,6 +279,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Check edition, supported scope and S/4HANA Service alternatives / Overiť edíciu, podporovaný rozsah a alternatívy S/4HANA Service
 - **C.** Assume identical transactions in every cloud edition / Predpokladať identické transakcie v každej cloudovej edícii
 - **D.** Replace all service orders with purchase orders / Nahradiť servisné zákazky nákupnými objednávkami
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Check edition, supported scope and S/4HANA Service alternatives / Overiť edíciu, podporovaný rozsah a alternatívy S/4HANA Service
+
+Classic CS and S/4HANA Service differ, so validate the target release. / Klasické CS a S/4HANA Service sa odlišujú, preto treba overiť cieľovú verziu.
+
+</details>
 
 ## Oficiálne zdroje / Official sources
 

@@ -25,6 +25,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Payroll area / Mzdová oblasť
 - **D.** Company currency / Mena spoločnosti
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Warehouse number / Číslo skladu
+
+Warehouse number identifies the managed warehouse organization. / Číslo skladu identifikuje organizáciu riadeného skladu.
+
+</details>
+
 ## 2. Jedna odpoveď / Single answer
 
 **SK:** Materiál je uložený v regáli A-03-02. Ktorý objekt reprezentuje túto presnú pozíciu?
@@ -35,6 +47,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Storage bin / Skladová pozícia
 - **C.** Plant only / Iba závod
 - **D.** Purchase organization / Nákupná organizácia
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Storage bin / Skladová pozícia
+
+A storage bin is the precise physical location. / Skladová pozícia je presné fyzické umiestnenie.
+
+</details>
 
 ## 3. Jedna odpoveď / Single answer
 
@@ -47,6 +71,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Transfer order / Príkaz na presun
 - **D.** Freight agreement / Prepravná zmluva
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Transfer order / Príkaz na presun
+
+A transfer order instructs the physical movement between storage bins or warehouse areas. / Príkaz na presun riadi fyzický pohyb medzi skladovými pozíciami alebo oblasťami.
+
+</details>
+
 ## 4. Jedna odpoveď / Single answer
 
 **SK:** Zásoba bola prijatá v MM-IM, zaskladnenie však treba naplánovať. Ktorý klasický objekt môže reprezentovať otvorenú požiadavku?
@@ -57,6 +93,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Asset master / Kmeňový záznam majetku
 - **C.** Payroll result / Výsledok miezd
 - **D.** Transfer requirement / Požiadavka na presun
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Transfer requirement / Požiadavka na presun
+
+A configured transfer requirement represents the need for a subsequent warehouse movement. / Nastavená požiadavka na presun reprezentuje potrebu následného skladového pohybu.
+
+</details>
 
 ## 5. Jedna odpoveď / Single answer
 
@@ -69,6 +117,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Guaranteed settlement of all freight costs / Zaručené vyúčtovanie všetkých prepravných nákladov
 - **D.** Creation of a supplier contract / Vytvorenie zmluvy dodávateľa
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Execution of the instructed warehouse movement / Realizáciu nariadeného skladového pohybu
+
+Confirmation documents the execution of the specific warehouse movement. / Potvrdenie eviduje vykonanie konkrétneho skladového pohybu.
+
+</details>
+
 ## 6. Jedna odpoveď / Single answer
 
 **SK:** Pozícia obsahuje rovnaký materiál v dvoch dávkach s odlišnými vlastnosťami zásob. Ktorý objekt podporuje ich oddelenie?
@@ -79,6 +139,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Quant / Kvant zásoby
 - **C.** Sales office / Predajná kancelária
 - **D.** Service order / Servisná zákazka
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Quant / Kvant zásoby
+
+Quants represent stock with common characteristics within a storage bin. / Kvant reprezentuje zásobu so spoločnými vlastnosťami na skladovej pozícii.
+
+</details>
 
 ## 7. Dve odpovede / Two answers
 
@@ -91,6 +163,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Purchasing contract / Nákupná zmluva
 - **D.** Storage bin / Skladová pozícia
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, D**
+
+- **B.** Storage type / Typ skladu
+- **D.** Storage bin / Skladová pozícia
+
+Storage types and bins structure the physical warehouse. / Typy skladu a pozície členia fyzický sklad.
+
+</details>
+
 ## 8. Jedna odpoveď / Single answer
 
 **SK:** Pri vychystávaní treba vybrať materiál z viacerých pozícií. Čo špecifikuje zdrojové pozície a množstvá?
@@ -101,6 +186,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Employee time record / Časový záznam zamestnanca
 - **C.** Supplier invoice header / Hlavička dodávateľskej faktúry
 - **D.** Transfer order items / Položky príkazu na presun
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Transfer order items / Položky príkazu na presun
+
+Transfer order items contain relevant bin movements and quantities. / Položky príkazu na presun obsahujú príslušné pohyby medzi pozíciami a množstvá.
+
+</details>
 
 ## 9. Jedna odpoveď / Single answer
 
@@ -113,6 +210,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Payroll calculation / Výpočet miezd
 - **D.** Annual tax rate only / Iba ročnú daňovú sadzbu
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Open warehouse documents and interim stock / Otvorené skladové doklady a zásobu v medzisklade
+
+MM-IM posting and physical warehouse completion can occur at different steps. / Účtovanie MM-IM a fyzické dokončenie skladu môžu nastať v odlišných krokoch.
+
+</details>
+
 ## 10. Jedna odpoveď / Single answer
 
 **SK:** Pracovník zistí zásobu na inej pozícii, než uvádza systém. Ktorý postup je správny?
@@ -123,6 +232,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Investigate open movements and record the approved stock correction / Preskúmať otvorené pohyby a evidovať schválenú opravu zásoby
 - **C.** Delete warehouse number / Zmazať číslo skladu
 - **D.** Ignore all discrepancies / Ignorovať všetky rozdiely
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Investigate open movements and record the approved stock correction / Preskúmať otvorené pohyby a evidovať schválenú opravu zásoby
+
+Controlled correction reflects physical reality and retains traceability. / Riadená oprava odráža fyzický stav a zachová dohľadateľnosť.
+
+</details>
 
 ## 11. Jedna odpoveď / Single answer
 
@@ -135,6 +256,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Bin-level stock and warehouse movements / Zásobu na úrovni pozícií a skladové pohyby
 - **D.** Replacement of sales pricing / Nahradenie predajných cien
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Bin-level stock and warehouse movements / Zásobu na úrovni pozícií a skladové pohyby
+
+WM extends inventory visibility into physical storage bins and execution. / WM rozširuje viditeľnosť zásob na fyzické pozície a realizáciu.
+
+</details>
+
 ## 12. Jedna odpoveď / Single answer
 
 **SK:** Klasický sklad potrebuje modernú migráciu. Ktoré tvrdenie je presné?
@@ -145,6 +278,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Assume all ECC WM features are available in every edition / Predpokladať všetky funkcie ECC WM v každej edícii
 - **C.** Use modern EWM warehouse tasks interchangeably with classic transfer orders / Zamieňať úlohy EWM s klasickými príkazmi na presun
 - **D.** Evaluate Stock Room Management and EWM according to scope and release / Posúdiť Stock Room Management a EWM podľa rozsahu a verzie
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Evaluate Stock Room Management and EWM according to scope and release / Posúdiť Stock Room Management a EWM podľa rozsahu a verzie
+
+Stock Room Management addresses simpler installed-base scenarios; EWM is a distinct solution. / Stock Room Management pokrýva jednoduchšie scenáre existujúcich zákazníkov; EWM je samostatné riešenie.
+
+</details>
 
 ## Oficiálne zdroje / Official sources
 

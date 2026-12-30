@@ -25,6 +25,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** 201 / 201
 - **D.** 261 / 261
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** 101 / 101
+
+101 is the standard goods receipt for a purchase order in the usual scenario. / 101 je štandardný príjem voči nákupnej objednávke v bežnom scenári.
+
+</details>
+
 ## 2. Jedna odpoveď / Single answer
 
 **SK:** Nákladové stredisko spotrebuje desať skrutiek. Ktorý bežný druh pohybu je vhodný?
@@ -35,6 +47,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** 501 / 501
 - **C.** 201 / 201
 - **D.** 311 / 311
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** 201 / 201
+
+201 is the standard goods issue to a cost centre. / 201 je štandardný výdaj na nákladové stredisko.
+
+</details>
 
 ## 3. Jedna odpoveď / Single answer
 
@@ -47,6 +71,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** 311 / 311
 - **D.** 261 / 261
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** 261 / 261
+
+261 is the standard goods issue for an order. / 261 je štandardný výdaj materiálu na zákazku.
+
+</details>
+
 ## 4. Jedna odpoveď / Single answer
 
 **SK:** Zásoba sa presunie medzi dvoma skladovými miestami v jednom závode v jednom kroku. Ktorý bežný druh pohybu sa uplatní?
@@ -57,6 +93,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** 101 / 101
 - **C.** 261 / 261
 - **D.** 201 / 201
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** 311 / 311
+
+311 is a standard one-step storage-location transfer posting. / 311 je štandardný jednokrokový presun medzi skladovými miestami.
+
+</details>
 
 ## 5. Jedna odpoveď / Single answer
 
@@ -69,6 +117,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Edit the original database quantity directly / Priamo editovať pôvodné množstvo v databáze
 - **D.** Delete the material master / Zmazať kmeňový záznam materiálu
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Cancel or reverse the referenced material document with the appropriate movement / Stornovať referenčný materiálový doklad príslušným pohybom
+
+A reversal records a corrective document instead of hiding the original posting. / Storno eviduje opravný doklad namiesto skrytia pôvodného účtovania.
+
+</details>
+
 ## 6. Jedna odpoveď / Single answer
 
 **SK:** Zásoba prijatá na kontrolu kvality nie je voľne použiteľná. Ktorý stav je relevantný?
@@ -79,6 +139,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Freight unit / Prepravná jednotka
 - **C.** Quality inspection stock / Zásoba v kontrole kvality
 - **D.** Unrestricted-use stock / Voľne použiteľná zásoba
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Quality inspection stock / Zásoba v kontrole kvality
+
+Quality inspection stock is distinct from unrestricted-use stock. / Zásoba v kontrole kvality sa odlišuje od voľne použiteľnej zásoby.
+
+</details>
 
 ## 7. Jedna odpoveď / Single answer
 
@@ -91,6 +163,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Overwrite the material description / Prepísať opis materiálu
 - **D.** Record count, investigate and post approved difference / Zaznamenať počet, preveriť a zaúčtovať schválený rozdiel
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- **D.** Record count, investigate and post approved difference / Zaznamenať počet, preveriť a zaúčtovať schválený rozdiel
+
+A controlled inventory process records the count and justified adjustment. / Riadená inventúra eviduje počet a zdôvodnenú opravu.
+
+</details>
+
 ## 8. Dve odpovede / Two answers
 
 **SK:** Ktoré dve dimenzie bežne určujú umiestnenie zásoby v MM-IM?
@@ -101,6 +185,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Plant / Závod
 - **C.** Sales office only / Iba predajná kancelária
 - **D.** Payroll area / Mzdová oblasť
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, B**
+
+- **A.** Storage location / Skladové miesto
+- **B.** Plant / Závod
+
+A storage location belongs to a plant and identifies inventory at that level. / Skladové miesto patrí k závodu a identifikuje zásobu na tejto úrovni.
+
+</details>
 
 ## 9. Jedna odpoveď / Single answer
 
@@ -113,6 +210,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** Purchasing group only / Iba nákupná skupina
 - **D.** Company code currency / Mena účtovného okruhu
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- **B.** Batch management / Riadenie šarží
+
+Batch management tracks distinguishable lots of material. / Riadenie šarží eviduje rozlíšiteľné dávky materiálu.
+
+</details>
+
 ## 10. Jedna odpoveď / Single answer
 
 **SK:** Používateľ žiada auditnú stopu pohybu materiálu. Ktorý doklad ho zaznamená?
@@ -123,6 +232,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Business partner role / Rola obchodného partnera
 - **C.** Material document / Materiálový doklad
 - **D.** Purchase info record / Nákupný informačný záznam
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- **C.** Material document / Materiálový doklad
+
+A material document records inventory movement details. / Materiálový doklad zaznamenáva údaje o pohybe zásoby.
+
+</details>
 
 ## 11. Dve odpovede / Two answers
 
@@ -135,6 +256,19 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **C.** It is not by itself a posted goods issue / Sama osebe nie je zaúčtovaným výdajom
 - **D.** It always transfers ownership immediately / Vždy ihneď prevádza vlastníctvo
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, C**
+
+- **B.** It represents a planned material requirement / Predstavuje plánovanú potrebu materiálu
+- **C.** It is not by itself a posted goods issue / Sama osebe nie je zaúčtovaným výdajom
+
+Reservations support planned withdrawals; execution is a separate posting. / Rezervácie podporujú plánované výdaje; realizácia je samostatné účtovanie.
+
+</details>
+
 ## 12. Jedna odpoveď / Single answer
 
 **SK:** Množstvový pohyb mení hodnotu zásoby. Aká ďalšia integrácia môže nastať?
@@ -145,6 +279,18 @@ Dvanásť otázok. Pri každej vyberte uvedený počet odpovedí; 1 bod za presn
 - **B.** Unconditional service notification / Bezpodmienečné servisné hlásenie
 - **C.** Creation of a freight contract / Vytvorenie prepravnej zmluvy
 - **D.** Mandatory payroll run / Povinný výpočet miezd
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- **A.** Accounting document creation according to valuation and movement / Vytvorenie účtovného dokladu podľa ocenenia a pohybu
+
+Value-relevant movements can create accounting entries depending on configuration. / Hodnotovo relevantné pohyby môžu vytvoriť účtovné zápisy podľa nastavenia.
+
+</details>
 
 ## Oficiálne zdroje / Official sources
 

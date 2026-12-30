@@ -23,6 +23,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Work center / pracovisko
 - D. Sales office / obchodná kancelária
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- B. Company code / účtovný okruh
+
+**Vysvetlenie / Explanation:** A company code is the unit for independent financial accounting. / Účtovný okruh je jednotka samostatného finančného účtovníctva.
+
+</details>
+
 ### 2. A customer invoice for 1,000 EUR is posted without tax for this exercise. What is the basic posting? / V cvičení sa účtuje odberateľská faktúra na 1 000 EUR bez dane. Aké je základné účtovanie?
 
 **Vyberte 1 / Select 1**
@@ -31,6 +43,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Debit revenue, credit receivables / MD výnosy, D pohľadávky
 - C. Debit cash, credit revenue / MD hotovosť, D výnosy
 - D. No posting / bez účtovania
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- A. Debit receivables, credit revenue / MD pohľadávky, D výnosy
+
+**Vysvetlenie / Explanation:** The invoice increases receivables and recognizes revenue. / Faktúra zvyšuje pohľadávku a vykazuje výnos.
+
+</details>
 
 ### 3. Which TWO activities help a controlled payment run? / Ktoré DVE činnosti pomáhajú riadenému platobnému behu?
 
@@ -41,6 +65,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Pay every item regardless of due date / zaplatiť každú položku bez ohľadu na splatnosť
 - D. Validate payment methods and bank details / overiť platobné metódy a bankové údaje
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, D**
+
+- B. Review the payment proposal / skontrolovať návrh platieb
+- D. Validate payment methods and bank details / overiť platobné metódy a bankové údaje
+
+**Vysvetlenie / Explanation:** Reviewing proposals and payment data prevents incorrect disbursements. / Kontrola návrhu a platobných údajov bráni nesprávnym úhradám.
+
+</details>
+
 ### 4. A supplier invoice meets the reporting criteria but is unpaid at month end. Which module area manages outstanding supplier items? / Dodávateľská faktúra je k uzávierke neuhradená. Ktorá oblasť spravuje otvorené záväzky?
 
 **Vyberte 1 / Select 1**
@@ -49,6 +86,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Quality inspection / kontrola kvality
 - C. Accounts payable / účtovníctvo záväzkov
 - D. Warehouse task / skladová úloha
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- C. Accounts payable / účtovníctvo záväzkov
+
+**Vysvetlenie / Explanation:** Accounts payable manages supplier liabilities and open items. / Účtovníctvo záväzkov spravuje dodávateľské záväzky a otvorené položky.
+
+</details>
 
 ### 5. A customer payment of 500 EUR exactly matches an open receivable. What should the clearing process accomplish? / Platba zákazníka 500 EUR presne zodpovedá otvorenej pohľadávke. Čo má dosiahnuť vyrovnanie?
 
@@ -59,6 +108,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Increase open balance / zvýšiť otvorený zostatok
 - D. Match the payment and invoice as cleared / priradiť platbu a faktúru ako vyrovnané
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- D. Match the payment and invoice as cleared / priradiť platbu a faktúru ako vyrovnané
+
+**Vysvetlenie / Explanation:** Clearing links offsetting open items while preserving records. / Vyrovnanie priradí opačné otvorené položky a zachová záznamy.
+
+</details>
+
 ### 6. A user posts an accounting document with the wrong expense account. What is the controlled response? / Používateľ zaúčtuje doklad na nesprávny nákladový účet. Ako postupovať?
 
 **Vyberte 1 / Select 1**
@@ -67,6 +128,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Reverse and repost or use an authorized correction process / stornovať a znovu zaúčtovať alebo použiť schválený opravný postup
 - C. Erase history / vymazať históriu
 - D. Leave the error hidden / nechať chybu skrytú
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B**
+
+- B. Reverse and repost or use an authorized correction process / stornovať a znovu zaúčtovať alebo použiť schválený opravný postup
+
+**Vysvetlenie / Explanation:** Authorized correction preserves the audit trail. / Schválený opravný postup zachová auditnú stopu.
+
+</details>
 
 ### 7. Which TWO properties help identify and classify FI documents? / Ktoré DVE vlastnosti pomáhajú identifikovať a klasifikovať FI doklady?
 
@@ -77,6 +150,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Document number and fiscal-year context / číslo dokladu a kontext účtovného roka
 - D. User desktop wallpaper / pozadie pracovnej plochy
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, C**
+
+- A. Document type / druh dokladu
+- C. Document number and fiscal-year context / číslo dokladu a kontext účtovného roka
+
+**Vysvetlenie / Explanation:** Document type classifies the posting; number context identifies it within the accounting structure. / Druh dokladu klasifikuje účtovanie, kontext čísla ho identifikuje v účtovnej štruktúre.
+
+</details>
+
 ### 8. An acquired machine costs 12,000 EUR and its straight-line depreciation is calculated over 4 full years with zero residual value for this example. What is annual depreciation? / Stroj za 12 000 EUR sa v príklade rovnomerne odpisuje 4 celé roky bez zostatkovej hodnoty. Aký je ročný odpis?
 
 **Vyberte 1 / Select 1**
@@ -85,6 +171,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. 48,000 EUR / 48 000 EUR
 - C. 4,000 EUR / 4 000 EUR
 - D. 0 EUR
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A**
+
+- A. 3,000 EUR / 3 000 EUR
+
+**Vysvetlenie / Explanation:** 12,000 divided by four equals 3,000; real configuration may use additional rules. / 12 000 delené štyrmi je 3 000; reálna konfigurácia môže mať ďalšie pravidlá.
+
+</details>
 
 ### 9. Which TWO purposes are served by a posting-period control? / Ktoré DVA účely plní kontrola účtovného obdobia?
 
@@ -95,6 +193,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Replace user authorization / nahradiť oprávnenia
 - D. Support a controlled closing procedure / podporiť riadenú uzávierku
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: B, D**
+
+- B. Restrict postings to open periods / obmedziť účtovanie na otvorené obdobia
+- D. Support a controlled closing procedure / podporiť riadenú uzávierku
+
+**Vysvetlenie / Explanation:** Period controls help prevent unintended postings into closed periods. / Kontrola období pomáha zabrániť neželanému účtovaniu do uzatvorených období.
+
+</details>
+
 ### 10. A controller needs the same journal data from financial and management accounting in S/4HANA. Which concept supports this? / Kontrolór potrebuje spoločné údaje finančného a manažérskeho účtovníctva v S/4HANA. Ktorý koncept to podporuje?
 
 **Vyberte 1 / Select 1**
@@ -103,6 +214,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Warehouse transfer order / skladový prevodný príkaz
 - C. Universal Journal / univerzálny denník
 - D. Time statement / časový výkaz
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: C**
+
+- C. Universal Journal / univerzálny denník
+
+**Vysvetlenie / Explanation:** The Universal Journal integrates financial and management accounting line-item information in SAP S/4HANA. / Univerzálny denník integruje položkové údaje finančného a manažérskeho účtovníctva v SAP S/4HANA.
+
+</details>
 
 ### 11. A bank statement includes an incoming payment not yet matched to a customer item. What should the accountant do? / Bankový výpis obsahuje príjem nespárovaný s položkou odberateľa. Čo má účtovník urobiť?
 
@@ -113,6 +236,18 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - C. Delete statement / vymazať výpis
 - D. Investigate references and apply approved matching rules / preveriť referencie a použiť schválené pravidlá párovania
 
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: D**
+
+- D. Investigate references and apply approved matching rules / preveriť referencie a použiť schválené pravidlá párovania
+
+**Vysvetlenie / Explanation:** Matching and reconciliation help ensure statement entries correspond to valid accounting items. / Párovanie a odsúhlasenie overujú súlad výpisu s platnými účtovnými položkami.
+
+</details>
+
 ### 12. Which TWO checks are good closing controls? / Ktoré DVE kontroly sú vhodné pri uzávierke?
 
 **Vyberte 2 / Select 2**
@@ -121,6 +256,19 @@ Otázky sú pôvodné vzdelávacie scenáre pripravené podľa verejných vzdel�
 - B. Change user display language / zmeniť jazyk zobrazenia
 - C. Review open items and relevant valuation adjustments / preveriť otvorené položky a relevantné oceňovacie úpravy
 - D. Disable document logging / vypnúť evidenciu dokladov
+
+<details>
+
+<summary>✅ Zobraziť správnu odpoveď / Show answer</summary>
+
+**Správna odpoveď / Correct answer: A, C**
+
+- A. Reconcile subledger and general ledger totals / odsúhlasiť saldokonto a hlavnú knihu
+- C. Review open items and relevant valuation adjustments / preveriť otvorené položky a relevantné oceňovacie úpravy
+
+**Vysvetlenie / Explanation:** Reconciliations and valuation checks help improve completeness and accuracy of period-end balances. / Odsúhlasenie a oceňovacie kontroly zlepšujú úplnosť a presnosť zostatkov ku koncu obdobia.
+
+</details>
 
 ## Oficiálne verejné zdroje / Official public sources
 
