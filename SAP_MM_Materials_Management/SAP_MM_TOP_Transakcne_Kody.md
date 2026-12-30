@@ -1,8 +1,8 @@
-# SAP MM (Materials Management) - TOP T-Code: MM03, MM19, MMD3 a MMBE 📦
+# SAP MM (Materials Management) - TOP T-Code: MM03, MM19, MMD3, MMBE, ME53N, ME23N a MB51 📦
 
 **Autor:** Miroslav Reiter | IT Academy
 
-**Transakcie:** `MM03` - Display Current, `MM19` - Display at Key Date, `MMD3` - Display MRP Profile, `MMBE` - Stock Overview.
+**Transakcie:** `MM03` - Display Current, `MM19` - Display at Key Date, `MMD3` - Display MRP Profile, `MMBE` - Stock Overview, `ME53N` - Display Purchase Requisition, `ME23N` - Display Purchase Order, `MB51` - Material Document List.
 
 [Naspäť na SAP Moduly Lab](../README.md) | [SAP MM - certifikačný test](SAP_MM_Materials_Management_Certifikacny_Test.md)
 
@@ -14,6 +14,9 @@
 | `MM19` | Display at Key Date | Kmeňové údaje materiálu s prihliadnutím na plánované zmeny k zvolenému dátumu |
 | `MMD3` | Display MRP Profile | Definíciu existujúceho profilu plánovania materiálových potrieb |
 | `MMBE` | Stock Overview | Aktuálne evidované zásoby konkrétneho materiálu podľa organizačných úrovní a typov zásob |
+| `ME53N` | Display Purchase Requisition | Interná nákupná požiadavka |
+| `ME23N` | Display Purchase Order | Nákupná objednávka |
+| `MB51` | Material Document List | Zaúčtované materiálové pohyby podľa kritérií |
 
 ## Na čo slúži MM03?
 
@@ -496,3 +499,199 @@ Pri posudzovaní výsledku vždy čítajte organizačnú úroveň, typ zásoby a
 7. [SAP Help - Batch Handling](https://help.sap.com/docs/SAP_ERP/072e1e902dfa4546970c7966a47c42da/3506b853ff98b44ce10000000a174cb4.html)
 8. [SAP Learning - Using Classic Stock Lists and Document Lists](https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/using-classic-stock-lists-and-document-lists)
 9. [SAP Help - Reporting in Inventory Management](https://help.sap.com/docs/SAP_ERP/486a00b003484f8e982245cb8d61a3bd/5863bd534f22b44ce10000000a174cb4.html)
+
+## ME53N - Display Purchase Requisition (zobrazenie nákupnej požiadavky) 📝
+
+Nákupná požiadavka (Purchase Requisition, PR) je interná požiadavka na obstaranie materiálu alebo služby. Môže vzniknúť ručne alebo z plánovania MRP; sama osebe ešte nie je záväznou objednávkou odoslanou dodávateľovi. ME53N slúži na prehliadanie jej údajov.
+
+![ME53N - menu Purchase Requisition](images/purchasing/01_me53n_menu.png)
+
+**Cesta:** Logistics > Materials Management > Purchasing > Purchase Requisition > ME53N - Display.
+
+| Položka | Účel |
+|---|---|
+| ME51N - Create | Založenie novej požiadavky. |
+| ME52N - Change | Zmena existujúcej požiadavky. |
+| ME53N - Display | Zobrazenie existujúcej požiadavky. |
+| MEMASSRQ - Mass Maintenance | Hromadná údržba nákupných požiadaviek. |
+| Release | Schvaľovanie alebo uvoľnenie podľa platného procesu. |
+| List Displays | Prehľady a zoznamy. |
+| Follow-On Functions | Nadväzujúce funkcie, napríklad spracovanie požiadavky. |
+
+![ME53N - Display Purchase Req. - prázdna obrazovka](images/purchasing/02_me53n_display.png)
+
+### Záhlavie a položky PR
+
+Obrazovka **Display Purchase Req.** pozostáva z hlavičky, prehľadu položiek a detailu položky. Na zábere je **Texts** otvorené a **Header note** označené. Textové pole je prázdne, rozbaľovací režim **Continuous-tex...** predstavuje formát zobrazovaného textu. Stĺpec **Any te...** je vizuálne skrátený; bez nápovedy neurčujeme jeho plný názov. V spodnej časti je **Item Detail** zbalený.
+
+| Viditeľný stĺpec | Význam |
+|---|---|
+| Stat... | Stav položky alebo indikátor hlásenia; presný plný názov prípadne overte tooltipom. |
+| Item | Číslo položky požiadavky. |
+| A | Account Assignment Category, kategória účtovného priradenia. |
+| I | Item Category, typ položky (napr. materiál alebo služba podľa konfigurácie). |
+| Material | Interné číslo materiálu. |
+| Short Text | Stručný opis požadovaného materiálu alebo služby. |
+| Quantity / Un | Požadované množstvo a merná jednotka. |
+| C | Skrátená hlavička; môže označovať kategóriu dátumu dodania. V konkrétnom klientovi overte nápovedou, nespoliehajte sa len na písmeno. |
+| Deliv.Date | Požadovaný dátum dodania. |
+| Matl Group | Skupina materiálu alebo služby. |
+| Plant / Stor. Loc. | Závod a skladové miesto. |
+| PGr | Purchasing Group, nákupná skupina. |
+| Requisnr. | Requisitioner, zadávateľ požiadavky. |
+| TrackingNo | Identifikátor na interné sledovanie požiadavky. |
+| Des.Vendor | Desired Vendor, požadovaný dodávateľ. |
+| Fix. Vend. | Fixed Vendor, pevne určený dodávateľ. |
+
+**Horná lišta:** Menu, Back, Exit, Cancel a System slúžia na navigáciu; **Document Overview On** otvára prehľad dokladov, **Create** prechádza k založeniu, **Display/Change** prepína režim, **Other Purchase Requisition** umožňuje vybrať iný konkrétny doklad, **Help** otvára nápovedu, **Personal Setting** používateľské nastavenia. **Default Values** nastavuje navrhované hodnoty pri relevantnom spracovaní. Ikony bez textových popisov identifikujte tooltipom, najmä pred použitím funkcií, ktoré môžu upravovať dokument.
+
+Pre čisto zobrazovacie cvičenie zvoľte **Other Purchase Requisition**, vyberte existujúcu autorizovanú požiadavku a rozbaľte Item Detail. Porovnajte požadované množstvo, termín, závod a zdroj obstarania. Dodaná snímka nemá načítaný doklad, preto neobsahuje číslo, množstvo ani dodávateľa.
+
+## ME23N - Display Purchase Order (zobrazenie nákupnej objednávky) 🛒
+
+Nákupná objednávka (Purchase Order, PO) je doklad obstarania pre dodávateľa s konkrétnymi podmienkami, položkami, množstvami a termínmi. Môže vzniknúť s odkazom na PR, zmluvu či iný zdroj alebo bez predchádzajúceho dokladu podľa schváleného procesu. ME23N zobrazuje existujúcu objednávku; nejde o vytvorenie ani odoslanie objednávky.
+
+![ME23N - menu Purchase Order](images/purchasing/03_me23n_menu.png)
+
+**Cesta:** Logistics > Materials Management > Purchasing > Purchase Order > ME23N - Display.
+
+| Prvok | Význam |
+|---|---|
+| Create | Priečinok funkcií vytvorenia PO; štandardná transakcia ME21N. |
+| ME22N - Change | Zmena PO. |
+| ME23N - Display | Zobrazenie PO. |
+| ME24 - Maintain Supplement | Údržba doplňujúcich údajov nákupnej objednávky. |
+| MEMASSPO - Mass Maintenance | Hromadná údržba PO. |
+| Release | Schvaľovanie/uvolnenie objednávky. |
+| List Displays / Reporting | Prehľady a reporty. |
+| Inbound Delivery | Príjmové dodávky. |
+| Follow-On Functions / Messages | Nadväzujúce funkcie a výstupné správy. |
+
+![ME23N - Display Purchase Order, otvorená Communication](images/purchasing/04_me23n_communication.png)
+
+### Hlavička objednávky a komunikácia
+
+Na snímke je karta **Communication** otvorená, doklad nie je načítaný. Pole **Vendor** identifikuje dodávateľa a **Doc. date** dokladový dátum; oba sú prázdne.
+
+| Anglická karta | Čo sa v nej zvyčajne kontroluje |
+|---|---|
+| Delivery/Invoice | Dodacie a fakturačné podmienky hlavičky. |
+| Conditions | Cenové podmienky. |
+| Texts | Texty objednávky. |
+| Address | Adresné údaje relevantné pre hlavičku dokladu. |
+| Communication | Komunikačné údaje a referencie. |
+| Partners | Partnerské funkcie. |
+| Additional Data | Doplňujúce údaje. |
+| Org. Data | Nákupná organizácia, skupina, účtovný okruh podľa dokladu. |
+| Status | Stav spracovania. |
+| Payment Processing | Údaje súvisiace so spracovaním platby podľa konfigurácie. |
+
+| Pole otvorenej karty Communication | Význam |
+|---|---|
+| Salesperson | Kontaktná osoba predaja dodávateľa. |
+| Telephone | Telefónne číslo kontaktu. |
+| Dial | Pokus o vytočenie cez podporovanú integráciu klienta; v cvičení ho nepoužívame. |
+| Language | Jazyk komunikácie. |
+| Your Reference | Referencia obchodného partnera. |
+| Our Reference | Vlastná referencia. |
+
+### Prehľad položiek PO
+
+| Viditeľný stĺpec | Význam |
+|---|---|
+| Sta... / Itm | Stav a číslo položky. |
+| A / I | Kategória účtovného priradenia / typ položky. |
+| Material / Short Text | Identifikátor materiálu a stručný opis. |
+| PO Quantity / OUn | Objednané množstvo a objednávková jednotka. |
+| C / Deliv. Date | Skrátená kategória (overte tooltip), dátum dodania. |
+| Net Price / Curren... | Čistá cena a mena. |
+| Per / OPU | Cenové množstvo a objednávková cenová jednotka. Cena sa interpretuje spolu s jednotkou a hodnotou Per, nie automaticky ako cena jedného kusa. |
+| Matl Group / Plnt | Skupina materiálu / závod. |
+| Stor. Location / Batc... | Skladové miesto / šarža, ak je relevantná. |
+
+Na hornej lište **Other Purchase Order** vyberá existujúci doklad, **Document Overview On** zobrazí prehľad, **Print Preview** náhľad tlačového výstupu, **Messages** výstupné správy, **Help** nápovedu, **Personal Setting** používateľské nastavenia. **Create** a **Display/Change** môžu prejsť do iného režimu, preto ich pri zobrazení nepoužívajte. Dolná časť **Item Detail** rozbaľuje detail označenej položky, **Addl Planning** je na snímke neaktívne.
+
+Prakticky porovnajte PR a nadväzujúcu PO v schválenom výukovom systéme. Overte dodávateľa, objednané množstvo, termín, cenu a jednotku. Záznam o príjme tovaru a faktúre overte v relevantných detailoch dokladu, ak existujú. Dodané snímky však nepreukazujú žiadnu konkrétnu objednávku, cenu ani dodávateľa.
+
+## MB51 - Material Document List (zoznam materiálových dokladov) 📋
+
+MB51 poskytuje prehľad zaúčtovaných pohybov materiálu podľa kritérií. Na rozdiel od MMBE, ktoré zobrazuje stav zásob, MB51 pomáha vysvetliť, akými dokladmi sa zásoby menili.
+
+![MB51 - menu Material Documents](images/purchasing/05_mb51_menu.png)
+
+**Cesta:** Logistics > Materials Management > Inventory Management > Environment > List Displays > MB51 - Material Documents.
+
+| Viditeľná transakcia | Význam |
+|---|---|
+| MB51 - Material Documents | Zoznam materiálových dokladov. |
+| MR51 - Accounting Document for Material | Súvisiace účtovné doklady materiálu. |
+| MBAL - Archived Material Documents | Archivované materiálové doklady. |
+| MBSM - Cancelled Material Documents | Stornované materiálové doklady. |
+| MBGR - Reason for Movement | Prehľad podľa dôvodu pohybu. |
+
+![MB51 - Material Document List, výberová obrazovka](images/purchasing/06_mb51_initial.png)
+
+### Item Data
+
+| Pole | Význam |
+|---|---|
+| Material | Číslo materiálu; využite vstupnú nápovedu alebo špecifikujte interval. |
+| Plant / Storage Location | Závod a skladové miesto. |
+| Batch | Šarža. |
+| Vendor / Customer | Identifikátor dodávateľa / odberateľa v kontexte pohybu. |
+| Movement Type | Druh pohybu materiálu, ktorý určuje charakter zaúčtovania. |
+| Special Stock | Indikátor špeciálnej zásoby. |
+
+### Header Data, Display Options a Data Source
+
+| Pole | Význam |
+|---|---|
+| Posting Date | Účtovný dátum pohybu, nie nutne dátum fyzického príjmu či zadania dokladu. |
+| User Name | Používateľ, ktorý pohyb zaúčtoval; v ukážke je prázdny. |
+| Trans./Event Type | Typ transakcie alebo udalosti materiálového dokladu. |
+| Reference | Referenčné číslo alebo externá referencia z hlavičky, ak existujú. |
+| Layout | Varianta rozloženia zoznamu; nemá význam pohybu. |
+| Database | Vyhľadanie v databáze; na snímke zaškrtnuté. |
+| Short Documents | Zobrazenie skrátených záznamov dostupných pre archivované materiálové doklady, ak sú udržiavané. |
+| Reread Short Docs In Archive | Opätovné čítanie archivovaných dokladov podľa dostupnosti archívu. |
+| Archive Infostruct. | Informačná štruktúra archívu používaná pri relevantnom vyhľadávaní. |
+
+Polia s **to** umožňujú interval; žltá šípka otvorí Multiple Selection. Horná lišta obsahuje obvyklé navigačné funkcie, **Save as Variant...**, **Get Variant...**, **Execute** a **Program Documentation** (nápoveda k reportu). Na snímke nie je vyplnený žiadny doklad ani filter, preto nemáme výsledné pohyby.
+
+**Praktický postup:** v autorizovanom výukovom systéme vyberte existujúci materiál, závod a úzky interval Posting Date. Spustite Execute a čítajte typ pohybu, množstvo s mernou jednotkou a dokladové číslo. Príklady bežných štandardných pohybov podľa SAP dokumentácie sú 101 (príjem tovaru s odkazom na objednávku) a 102 (storno príslušného príjmu); ide o všeobecnú ilustráciu, nie o hodnoty z dodaného zobrazenia. Pri analytike nezapočítajte storná ako ďalšie nezávislé príjmy.
+
+### Cvičenia k nákupným a materiálovým dokladom 🧩
+
+1. Ktorá transakcia zobrazuje internú požiadavku a ktorá objednávku?
+2. Ktoré tri hlavné oblasti rozhrania PR alebo PO kontrolujete?
+3. Prečo pri Net Price kontrolujete aj Currency, Per a objednávkovú cenovú jednotku?
+4. Ak chcete zistiť, prečo sa zmenila skladová zásoba, kedy použijete MB51 namiesto MMBE?
+5. Ako sa líši Posting Date a Doc. date?
+6. Dokazujú prázdne snímky, že konkrétna objednávka alebo pohyb existuje?
+
+<details>
+
+<summary>✅ Zobraziť správne odpovede / Show answers</summary>
+
+1. ME53N zobrazuje PR; ME23N zobrazuje PO.
+2. Hlavičku, prehľad položiek a detail vybratej položky.
+3. Cena sa môže vzťahovať na viac jednotiek, inú cenovú jednotku a konkrétnu menu, preto bez kontextu nie je jednotková cena jednoznačná.
+4. MMBE ukazuje stav; MB51 prehľad zaúčtovaných materiálových pohybov, teda doklady, ktorými sa stav mohol meniť.
+5. Posting Date určuje účtovný dátum pohybu; Doc. date je dátum dokladu. Môžu sa líšiť.
+6. Nie. Treba načítať existujúci doklad alebo vyhodnotiť report v schválenom systéme.
+
+</details>
+
+### Oficiálne zdroje SAP k ME53N, ME23N a MB51
+
+1. [Creating, Changing, and Displaying a Purchase Requisition (ME51N, ME52N, ME53N)](https://help.sap.com/docs/SAP_ERP_SPV/967e1c2a6a8c4183b7e07d28e7574445/c680b65334e6b54ce10000000a174cb4.html)
+2. [SAP Learning - Creating a Purchase Requisition with Source Determination](https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/creating-a-purchase-requisition-with-source-determination)
+3. [General Display Functions in Purchasing (MM-PUR)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/8a57feade137489098f59374c06f1e0e/a806b753128eb44ce10000000a174cb4.html)
+4. [Purchasing Applications in Single-Screen Transactions](https://help.sap.com/docs/SAP_ERP_SPV/967e1c2a6a8c4183b7e07d28e7574445/787db65334e6b54ce10000000a174cb4.html)
+5. [SAP Learning - Using Advanced Transaction for Purchase Order Creation](https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/using-advanced-transaction-for-purchase-order-creation)
+6. [SAP Learning - Posting a Goods Receipt with Reference](https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/posting-a-goods-receipt-with-reference)
+7. [Reporting in Inventory Management (MB51)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/5863bd534f22b44ce10000000a174cb4.html)
+8. [Display Function for Archived Material Documents (MM-IM)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af9ef57f504840d2b81be8667206d485/3981c1536ca9b54ce10000000a174cb4.html)
+9. [Material Document - posting date and movement type](https://help.sap.com/docs/SAP_SUS_SDI/b15a1be1941c44d4be60ba206536283d/4330561ee32b46e8b2f45a0acd6d4570.html)
+
+**Súvisiaci modul:** [SAP PP - TOP T-Code CS03, CA03, MD04, MD13 a CO03](../SAP_PP_Production_Planning/SAP_PP_TOP_Transakcne_Kody.md) vysvetľuje nadväzujúce výrobné a plánovacie transakcie.

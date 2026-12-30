@@ -106,7 +106,9 @@ Overenie odkazov na certifikácie a vzdelávacie cesty: 30.12.2026. Aktuálne k�
 
 ## 📘 Podrobné návody k SAP transakciám
 
-- [SAP MM - TOP T-Code MM03, MM19, MMD3 a MMBE](SAP_MM_Materials_Management/SAP_MM_TOP_Transakcne_Kody.md) - vyhľadávanie materiálu, zobrazenie k dátumu, MRP profily a prehľad zásob, 21 dodaných záberov a praktické cvičenia s riešeniami.
+- [SAP MM - TOP T-Code MM03, MM19, MMD3, MMBE, ME53N, ME23N a MB51](SAP_MM_Materials_Management/SAP_MM_TOP_Transakcne_Kody.md) - kmeňové údaje, zásoby a nákupné doklady, 27 dodaných záberov a praktické cvičenia s riešeniami.
+- [SAP PM - TOP T-Code IL03, IE03, IW23, IW33 a IP03](SAP_PM_Plant_Maintenance/SAP_PM_TOP_Transakcne_Kody.md) - technické objekty, hlásenia, zákazky a plány údržby, 13 dodaných záberov a praktické cvičenia s riešeniami.
+- [SAP PP - TOP T-Code CS03, CA03, MD04, MD13 a CO03](SAP_PP_Production_Planning/SAP_PP_TOP_Transakcne_Kody.md) - kusovníky, výrobné postupy, plánovanie a výrobné zákazky, 10 dodaných záberov a praktické cvičenia s riešeniami.
 
 ## 🧾 Ťaháky transakcií SAP (EN / SK)
 
