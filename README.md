@@ -631,9 +631,9 @@ Klasické transakcie SAP GUI a moderné aplikácie SAP Fiori nenahrádzajú jedn
 
 Samostatný [SAP Lab](https://github.com/miroslav-reiter/sap-lab) sa venuje inštalácii SAP NetWeaver AS ABAP Developer Edition (MiniSAP). Ide o vývojové laboratórium, nie o plnohodnotné ERP prostredie s výrobnými modulmi.
 
-## ⌨️ Najdôležitejšie klávesové skratky SAP GUI (ECC)
+## ⌨️ Najdôležitejšie klávesové skratky SAP GUI
 
-Tieto skratky sú určené pre klasické **SAP GUI for Windows**, ktoré sa používa aj pri práci so SAP ECC. Funkcia niektorých klávesov závisí od aktívnej obrazovky, transakcie, rozloženia klávesnice a nastavenia GUI. Nejde o univerzálne skratky webových aplikácií SAP Fiori.
+Tieto skratky sú určené pre **SAP GUI for Windows** pri práci so SAP ECC aj SAP S/4HANA, pokiaľ je klasické rozhranie dostupné. Funkcia niektorých klávesov závisí od aktívnej obrazovky, transakcie, rozloženia klávesnice a nastavenia GUI. Nejde o univerzálne skratky webových aplikácií SAP Fiori.
 
 | Klávesová skratka | Funkcia | Praktické použitie |
 |---|---|---|
