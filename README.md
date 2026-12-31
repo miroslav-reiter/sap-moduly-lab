@@ -21,7 +21,7 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 
 [Online kurzy SAP na VITA.sk](https://www.vita.sk/online-kurzy-sap/)
 
-## 🗂️ Moduly SAP
+## 🗂️ Prehľad SAP modulov a kľúčových SAP transakcií
 
 | N | Modul | Oblasť | Kľúčové SAP transakcie | Materiály |
 |---:|---|---|---|---|
