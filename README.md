@@ -49,6 +49,9 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 
 Samostatné pracovné zošity nadväzujú na hlavné materiály. Obsahujú postupy, testovacie dáta, očakávané výstupy a rozbaľovacie kontrolné riešenia. K dispozícii je **273 praktických cvičení v 17 pracovných zošitoch** (21 cvičení SAP PP a 252 nových cvičení v ostatných oblastiach).
 
+<details>
+<summary>🧩 Zobraziť 17 pracovných zošitov (273 cvičení)</summary>
+
 | N | Modul | Praktické cvičenia | Počet |
 |---:|---|---|---:|
 | 1 | SAP BW (Business Warehouse) | [Cvičenia](SAP_BW_Business_Warehouse/SAP_BW_Business_Warehouse_Cvicenia.md) | 15 |
@@ -69,6 +72,8 @@ Samostatné pracovné zošity nadväzujú na hlavné materiály. Obsahujú postu
 | 16 | SAP TM (Transportation Management) | [Cvičenia](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Cvicenia.md) | 15 |
 | 17 | SAP WM (Warehouse Management) | [Cvičenia](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Cvicenia.md) | 15 |
 
+</details>
+
 Cvičenia používajú modelové testovacie údaje. Zobrazovacie kroky sú určené pre autorizované výukové prostredie; zmeny vykonávajte iba v schválenom neprodukčnom klientovi. Všetky výpočtové úlohy majú offline alternatívu. Dostupnosť transakcií a Fiori aplikácií závisí od nasadenia, verzie a oprávnení.
 
 ## 📝 Certifikačná príprava SAP (EN / SK) / Certification practice
@@ -81,6 +86,9 @@ Otázky sú pôvodné vzdelávacie scenáre podľa verejných vzdelávacích té
 
 - [Oficiálny katalóg SAP Certifications](https://learning.sap.com/certifications) · [Practical exam FAQ](https://learning.sap.com/helpcenter/certification-support/certification-practical-exam)
 - [ERPGreat](https://www.erpgreat.com/) - doplnkový nezávislý historický a vzdelávací kontext, nie oficiálny zdroj certifikácie ani pôvod otázok.
+
+<details>
+<summary>📝 Zobraziť 17 certifikačných prípravných testov (214 otázok)</summary>
 
 | N | Modul | Počet | Cvičný test / Practice test | Riešenia / Answer key | Overený oficiálny rozsah SAP |
 |---:|---|---:|---|---|---|
@@ -102,6 +110,8 @@ Otázky sú pôvodné vzdelávacie scenáre podľa verejných vzdelávacích té
 | 16 | SAP TM | 12 | [Test EN/SK](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Certifikacny_Test.md) | [Riešenia EN/SK](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Certifikacny_Test_Riesenia.md) | [C_S4TM - Transportation Management](https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana) |
 | 17 | SAP WM | 12 | [Test EN/SK](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Certifikacny_Test.md) | [Riešenia EN/SK](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Certifikacny_Test_Riesenia.md) | [C_S4EWM - príbuzná moderná EWM, nie klasické LE-WM](https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana) |
 
+</details>
+
 Overenie odkazov na certifikácie a vzdelávacie cesty: 30.12.2026. Aktuálne kódy a formát skúšky si overte pred registráciou. Pri CS, HCM, MM-IM, Basis a WM ide o príbuznú, nie samostatnú totožnú certifikáciu; pri PS a QM uvádzame vzdelávaciu cestu, pretože aktuálnu samostatnú vstupnú skúšku sme nepotvrdili.
 
 ## 📘 Podrobné návody k SAP transakciám
@@ -113,6 +123,9 @@ Overenie odkazov na certifikácie a vzdelávacie cesty: 30.12.2026. Aktuálne k�
 ## 🧾 Ťaháky transakcií SAP (EN / SK)
 
 Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý má dve strany a obsahuje kód transakcie alebo označené ID aplikácie, anglický názov a slovenský význam. Dvojstranové PDF je vhodné na tlač a dva samostatné PNG obrázky na zobrazenie alebo prezentovanie. Ide o výber kľúčových transakcií, nie štatistické poradie používania.
+
+<details>
+<summary>🧾 Zobraziť 17 dvojstranových ťahákov SAP (537 položiek)</summary>
 
 | Modul | Počet položiek | PDF | Obrázky PNG |
 |---|---:|---|---|
@@ -133,6 +146,8 @@ Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý m�
 | SAP System | 31 | [PDF (2 strany)](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody.pdf) | [PNG 1](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody.png) · [PNG 2](SAP_System_Basis_Administration/SAP_System_Basis_Administration_Transakcne_Kody_Strana_2.png) |
 | SAP TM | 28 | [PDF (2 strany)](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody.png) · [PNG 2](SAP_TM_Transportation_Management/SAP_TM_Transportation_Management_Transakcne_Kody_Strana_2.png) |
 | SAP WM | 32 | [PDF (2 strany)](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody.pdf) | [PNG 1](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody.png) · [PNG 2](SAP_WM_Warehouse_Management/SAP_WM_Warehouse_Management_Transakcne_Kody_Strana_2.png) |
+
+</details>
 
 **Spolu 537 položiek v 17 dvojstranových prehľadoch (34 strany).** Dostupnosť transakcií a aplikácií závisí od nasadenia (ECC / S/4HANA), verzie a oprávnení. Pri SAP TM sú Fiori App ID a klasické dopravné transakcie výslovne odlíšené.
 
@@ -550,6 +565,41 @@ flowchart TB
 Diagram ukazuje typické väzby, nie povinné poradie všetkých činností. Predaj môže vyvolať výrobný alebo nákupný dopyt. MM-IM eviduje zásoby a pohyby; WM a EWM predstavujú rozdielne možnosti skladového riadenia podľa nasadenia (nie dva povinné po sebe idúce kroky). TM podporuje plánovanie a realizáciu dopravy. CS prepája servis zákazníka s technickou realizáciou, PM rieši údržbu majetku a PS projekty.
 
 FI a CO využívajú finančné údaje a náklady z podnikových procesov. HCM a Payroll podporujú personálnu administratívu a mzdy. BW poskytuje analytiku aj z ďalších oblastí; prenos HR dát vyžaduje primerané oprávnenia a účel spracovania. SAP System/Basis tvorí technické zázemie, nie ďalší procesný krok. Presné prepojenia, účtovné zápisy a dostupnosť funkcií závisia od konkrétnej konfigurácie, produktu a verzie systému.
+
+
+### 🏭 Základné prepojenie piatich logistických modulov
+
+Jednoduchý príklad výrobného podniku: materiál sa nakúpi, uskladní, použije vo výrobe, skontroluje a výrobné zariadenia sa udržiavajú.
+
+```mermaid
+flowchart LR
+    MM["📦 SAP MM<br/>Materials Management<br/>Materiálové hospodárstvo"]
+    WM["🏬 SAP WM<br/>Warehouse Management<br/>Skladové hospodárstvo"]
+    PP["🏭 SAP PP<br/>Production Planning<br/>Plánovanie výroby"]
+    QM["✅ SAP QM<br/>Quality Management<br/>Riadenie kvality"]
+    PM["🔧 SAP PM<br/>Plant Maintenance<br/>Údržba zariadení"]
+
+    PP -->|Požiadavky na materiál| MM
+    MM -->|Príjem materiálu| WM
+    WM -->|Materiál pre výrobu| PP
+    PP -->|Kontrola výrobkov| QM
+    QM -->|Uvoľnenie zásoby| WM
+    PM -->|Dostupnosť zariadení| PP
+    PM -->|Náhradné diely| MM
+
+    classDef materials fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:2px;
+    classDef warehouse fill:#f1e8ff,stroke:#805ad5,color:#172033,stroke-width:2px;
+    classDef production fill:#fff3dc,stroke:#b7791f,color:#172033,stroke-width:2px;
+    classDef quality fill:#e4f6ed,stroke:#087844,color:#172033,stroke-width:2px;
+    classDef maintenance fill:#ffebe9,stroke:#cf222e,color:#172033,stroke-width:2px;
+    class MM materials;
+    class WM warehouse;
+    class PP production;
+    class QM quality;
+    class PM maintenance;
+```
+
+Šípky znázorňujú typické procesné väzby. Napríklad SAP PP určí potrebu materiálu, SAP MM zabezpečí jeho nákup, SAP WM riadi skladové pohyby, SAP QM kontroluje kvalitu a SAP PM zabezpečuje údržbu zariadení potrebných na výrobu.
 
 
 ## 🚀 Rýchly štart
