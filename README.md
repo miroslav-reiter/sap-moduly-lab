@@ -641,6 +641,15 @@ Príkazy nie sú klávesové skratky. Napíšte ich do príkazového poľa a pot
 
 ### Oficiálne Portály a Možnosti Praktického Prístupu
 
+#### ⭐ Dva základné oficiálne portály SAP pre praktické cvičenia
+
+| Portál | Na čo slúži |
+|---|---|
+| ☁️ [SAP S/4HANA Cloud Public Edition - skúšobná verzia (SK)](https://www.sap.com/sk/products/erp/s4hana/trial.html) | Spustenie bezplatnej 30-dňovej skúšobnej verzie cloudového ERP priamo v prehliadači, s pripravenými ukážkovými dátami a vybranými scenármi (napr. nákup, výroba, predaj a financie). |
+| 💻 [SAP Developer Trials and Downloads](https://www.sap.com/products/try-sap/trials-downloads.html) | Oficiálny katalóg skúšobných verzií a softvéru na stiahnutie. Nájdete tu napríklad položku **SAP GUI Family** (SAP GUI for Windows a SAP GUI for Java), SAP BTP, SAP HANA a vývojové nástroje. Dostupnosť konkrétnej aplikácie, edície a verzie závisí od aktuálnej ponuky a licencie. |
+
+**🔑 Účet SAP:** Pred začatím registrácie skúšobnej verzie alebo sťahovania softvéru s požadovaným prihlásením si vytvorte vlastný SAP účet (SAP Universal ID) alebo sa prihláste existujúcim účtom. Niektoré licencované balíky môžu navyše vyžadovať oprávnenia S-user. Nainštalovaný SAP GUI je klient, nie samotný ERP systém; na prihlásenie je potrebný dostupný SAP server a pridelené oprávnenia.
+
 SAP ERP, SAP S/4HANA, SAP BTP a SAP HANA Cloud sú rôzne produkty a prostredia. Na výučbu podnikových modulov potrebujete prístup k vhodnej funkčnej a nakonfigurovanej inštancii ERP; samotná databáza, vývojové prostredie ani inštalácia klienta nenahrádzajú celý ERP systém.
 
 | Oficiálna služba | Čo získate | Podmienky a hranice |
