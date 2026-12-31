@@ -21,6 +21,20 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 
 [Online kurzy SAP na VITA.sk](https://www.vita.sk/online-kurzy-sap/)
 
+## 🕰️ Rýchly prehľad kľúčových systémov a databáz SAP
+
+| N | Systém alebo produkt | Typ | Charakteristika | Oficiálna dokumentácia |
+|---:|---|---|---|---|
+| 1 | SAP R/2 | Historický ERP | Integrované podnikové aplikácie pre centrálne počítače (mainframe). | [História SAP](https://www.sap.com/about/company/history/1981-1990.html) |
+| 2 | SAP R/3 | Historický ERP | Od roku 1992 klient-server architektúra s prezentačnou, aplikačnou a databázovou vrstvou. | [História SAP ERP](https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana/getting-an-overview-of-sap-s-4hana) |
+| 3 | SAP ECC (ERP Central Component) | ERP | Jadro SAP ERP 6.0 s klasickými modulmi a transakciami v SAP GUI. | [SAP ERP](https://help.sap.com/docs/SAP_ERP) |
+| 4 | SAP HANA (SAP HANA Platform) | Databáza | In-memory databáza pre transakcie a analytiku, prevádzkovaná napríklad na vlastnej serverovej infraštruktúre (on-premise). | [SAP HANA Platform](https://help.sap.com/docs/r/product/SAP_HANA_PLATFORM) |
+| 5 | SAP S/4HANA | ERP | Novšia generácia ERP od roku 2015, postavená na databáze SAP HANA. | [SAP S/4HANA](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE) |
+| 6 | SAP S/4HANA Cloud | Cloudové ERP | Public Edition alebo Private Edition; podnikové procesy v cloudovom prostredí s rozdielnym rozsahom konfigurácie. | [Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD) / [Private Edition](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE) |
+| 7 | SAP HANA Cloud | Cloudová databáza | Spravovaná databázová služba SAP BTP pre SQL, dátové modely a analytické aplikácie. | [SAP HANA Cloud](https://help.sap.com/docs/hana-cloud/sap-hana-cloud-getting-started-guide/sap-hana-cloud-components) |
+
+**Kľúčový rozdiel:** SAP R/2, R/3, ECC a S/4HANA sú generácie podnikových ERP systémov. SAP HANA a SAP HANA Cloud sú databázové produkty, nie samostatné ERP s modulmi PP, MM, PM a podobne. SAP GUI je klientské rozhranie na prístup k vhodnému aplikačnému serveru.
+
 ## 🗂️ Prehľad SAP modulov a kľúčových SAP transakcií
 
 | N | Modul | Oblasť | Kľúčové SAP transakcie | Materiály |
