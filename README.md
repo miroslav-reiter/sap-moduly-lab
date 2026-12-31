@@ -7,14 +7,15 @@ Praktické vzdelávacie laboratórium pre podnikové moduly **SAP ERP (SAP ECC) 
 SAP SE je spoločnosť vyvíjajúca podnikové informačné systémy. SAP ERP (Enterprise Resource Planning) je integrovaná softvérová platforma, pomocou ktorej firmy koordinujú svoje procesy a pracujú s navzájom prepojenými dátami. SAP nie je jeden samostatný program, ale ekosystém produktov, technológií a funkčných oblastí.
 
 1. 🏭 Výrobné podniky plánujú výrobné zákazky, kapacity, materiál a realizáciu výroby (PP).
-2. 📦 Nákup a logistika sledujú materiálové zásoby, dodávateľov a obstarávanie (MM).
-3. 🛒 Predaj spracúva objednávky zákazníkov a dodávky (SD).
-4. 💰 Účtovníctvo a controlling sledujú účtovné doklady, náklady a hospodársky výsledok (FI, CO).
-5. 💻 Vývojári rozširujú riešenia pomocou ABAP a moderných vývojových nástrojov.
-6. 👥 HCM/HR a Payroll podporujú personálnu administratívu a mzdy.
-7. 🏬 WM a MM-IM riadia skladové operácie a evidenciu zásob; PM spravuje údržbu a PS podnikové projekty.
-8. 📈 SAP BW podporuje dátové sklady a analytiku; SAP Basis zabezpečuje technickú správu systému.
-9. 🛠️ CS a S/4HANA Service podporujú servis zákazníkov, EWM rozšírené skladové procesy a TM dopravu.
+2. ✅ SAP QM podporuje plánovanie kontrol kvality, hodnotenie výsledkov a rozhodovanie o použití materiálov a výrobkov.
+3. 📦 Nákup a logistika sledujú materiálové zásoby, dodávateľov a obstarávanie (MM).
+4. 🛒 Predaj spracúva objednávky zákazníkov a dodávky (SD).
+5. 💰 Účtovníctvo a controlling sledujú účtovné doklady, náklady a hospodársky výsledok (FI, CO).
+6. 💻 Vývojári rozširujú riešenia pomocou ABAP a moderných vývojových nástrojov.
+7. 👥 HCM/HR a Payroll podporujú personálnu administratívu a mzdy.
+8. 🏬 WM a MM-IM riadia skladové operácie a evidenciu zásob; PM spravuje údržbu a PS podnikové projekty.
+9. 📈 SAP BW podporuje dátové sklady a analytiku; SAP Basis zabezpečuje technickú správu systému.
+10. 🛠️ CS a S/4HANA Service podporujú servis zákazníkov, EWM rozšírené skladové procesy a TM dopravu.
 
 SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP S/4HANA je novšia generácia ERP postavená na databáze SAP HANA. SAP GUI je klientské rozhranie a SAP Fiori je moderný používateľský zážitok založený na aplikáciách a rolách. Samotné nainštalovanie SAP GUI alebo ABAP Development Tools nezabezpečí prístup k ERP serveru.
 
