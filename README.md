@@ -573,32 +573,34 @@ Jednoduchý príklad výrobného podniku: od nákupu materiálu cez skladovanie,
 
 ```mermaid
 flowchart LR
-    MM["📦 SAP MM<br/>Materials Management<br/>Materiálové hospodárstvo"]
-    WM["🏬 SAP WM<br/>Warehouse Management<br/>Skladové hospodárstvo"]
-    PP["🏭 SAP PP<br/>Production Planning<br/>Plánovanie výroby"]
-    QM["✅ SAP QM<br/>Quality Management<br/>Riadenie kvality"]
-    PM["🔧 SAP PM<br/>Plant Maintenance<br/>Údržba zariadení"]
-    SD["🛒 SAP SD<br/>Sales and Distribution<br/>Predaj a distribúcia"]
-    FI["💰 SAP FI<br/>Financial Accounting<br/>Finančné účtovníctvo"]
-    CO["📊 SAP CO<br/>Controlling<br/>Riadenie nákladov"]
+    MM["📦 SAP MM<br/>Materiály"]
+    PP["🏭 SAP PP<br/>Výroba"]
+    SD["🛒 SAP SD<br/>Predaj"]
+    WM["🏬 SAP WM<br/>Sklad"]
+    PM["🔧 SAP PM<br/>Údržba"]
+    QM["✅ SAP QM<br/>Kvalita"]
 
-    MM -->|Príjem materiálu| WM
-    WM -->|Materiál pre výrobu| PP
-    MM -->|Náhradné diely| PM
-    PM -->|Dostupnosť zariadení| PP
-    PP -->|Kontrola výrobkov| QM
-    QM -->|Uvoľnené výrobky| SD
-    MM -->|Nákupné doklady| FI
-    SD -->|Fakturácia| FI
-    PP -->|Výrobné náklady| CO
-    FI -->|Účtovné údaje| CO
+    subgraph FIN["Financie"]
+        direction TB
+        FI["💰 SAP FI<br/>Účtovníctvo"]
+        CO["📊 SAP CO<br/>Controlling"]
+        FI --- CO
+    end
 
-    classDef materials fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:3px;
+    MM --> PP --> SD
+    MM --- WM
+    PP --- PM
+    PP --- QM
+    SD --> FIN
+    MM -.-> FIN
+    PP -.-> FIN
+
+    classDef materials fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:3px,font-weight:bold;
     classDef warehouse fill:#f1e8ff,stroke:#805ad5,color:#172033,stroke-width:2px;
-    classDef production fill:#fff3dc,stroke:#b7791f,color:#172033,stroke-width:2px;
+    classDef production fill:#fff3dc,stroke:#b7791f,color:#172033,stroke-width:2px,font-weight:bold;
     classDef quality fill:#e4f6ed,stroke:#087844,color:#172033,stroke-width:2px;
     classDef maintenance fill:#ffebe9,stroke:#cf222e,color:#172033,stroke-width:2px;
-    classDef sales fill:#ffe4f2,stroke:#bf3989,color:#172033,stroke-width:2px;
+    classDef sales fill:#ffe4f2,stroke:#bf3989,color:#172033,stroke-width:2px,font-weight:bold;
     classDef finance fill:#dcf4f4,stroke:#087f8c,color:#172033,stroke-width:2px;
     classDef controlling fill:#e8eafc,stroke:#4a56b8,color:#172033,stroke-width:2px;
     class MM materials;
