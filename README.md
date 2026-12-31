@@ -567,7 +567,7 @@ Diagram ukazuje typické väzby, nie povinné poradie všetkých činností. Pre
 FI a CO využívajú finančné údaje a náklady z podnikových procesov. HCM a Payroll podporujú personálnu administratívu a mzdy. BW poskytuje analytiku aj z ďalších oblastí; prenos HR dát vyžaduje primerané oprávnenia a účel spracovania. SAP System/Basis tvorí technické zázemie, nie ďalší procesný krok. Presné prepojenia, účtovné zápisy a dostupnosť funkcií závisia od konkrétnej konfigurácie, produktu a verzie systému.
 
 
-### 🏭 Základné prepojenie ôsmich modulov SAP
+### 🏭 Základné prepojenie modulov SAP
 
 Jednoduchý príklad výrobného podniku: od nákupu materiálu cez skladovanie, výrobu a kontrolu kvality až po predaj, účtovníctvo a controlling.
 
