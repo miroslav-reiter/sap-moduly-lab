@@ -2,7 +2,7 @@
 
 Praktické vzdelávacie laboratórium pre podnikové moduly **SAP ERP (SAP ECC) a SAP S/4HANA**. Obsahuje vysvetlenia podnikových procesov, prehľady kmeňových dát, transakcií a SAP Fiori aplikácií, úlohy konzultantov a modelové cvičenia s kontrolou výsledkov.
 
-## 🧭 Čo je SAP a na čo sa používa
+## 🧭 Čo je SAP a na čo sa používa?
 
 SAP SE je spoločnosť vyvíjajúca podnikové informačné systémy. SAP ERP (Enterprise Resource Planning) je integrovaná softvérová platforma, pomocou ktorej firmy koordinujú svoje procesy a pracujú s navzájom prepojenými dátami. SAP nie je jeden samostatný program, ale ekosystém produktov, technológií a funkčných oblastí.
 
@@ -46,7 +46,7 @@ SAP ECC (ERP Central Component) označuje jadro staršej generácie SAP ERP. SAP
 > SAP Payroll a MM-IM sú špecializované oblasti HCM a MM; SAP System/Basis je technická administrácia, SAP BW samostatný analytický produkt. Kódy označujú typické transakcie alebo výslovne uvedené aplikácie SAP Fiori, nie štatistické poradie používania. EWM a TM majú vlastné nástroje; SAP TM Fiori ID nie sú klasické kódy ECC. Klasické CS a moderné SAP S/4HANA Service nie sú totožné. Dostupnosť závisí od verzie, lokalizácie, nasadenia a oprávnení.
 
 
-## 🧩 Praktické cvičenia pre jednotlivé moduly
+## 🧩 Praktické cvičenia pre jednotlivé SAP moduly
 
 Samostatné pracovné zošity nadväzujú na hlavné materiály. Obsahujú postupy, testovacie dáta, očakávané výstupy a rozbaľovacie kontrolné riešenia. K dispozícii je **273 praktických cvičení v 17 pracovných zošitoch** (21 cvičení SAP PP a 252 nových cvičení v ostatných oblastiach).
 
