@@ -816,5 +816,3 @@ Zdroj oboch neupravených obrázkov: [SAP Developers - SAP HANA Database Explore
 12. [SAP HANA 2.0 Administration](https://www.sap-press.com/sap-hana-20-administration_5287/) - Mark Mergaerts, Bert Vanstechelman, 2022. Správa databázy SAP HANA 2.0, monitoring, dostupnosť a prevádzka.
 
 Odkazy vedú na stránky vydavateľstva SAP PRESS; ide o platené odborné knihy.
-
-SAP a SAP S/4HANA sú označenia spoločnosti SAP SE. Materiály sú nezávislé výukové podklady, nie oficiálna dokumentácia alebo certifikačný materiál spoločnosti SAP.
