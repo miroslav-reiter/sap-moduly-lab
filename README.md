@@ -7,7 +7,7 @@ Praktické vzdelávacie laboratórium pre podnikové moduly **SAP ERP (SAP ECC) 
 SAP SE je spoločnosť vyvíjajúca podnikové informačné systémy. SAP ERP (Enterprise Resource Planning) je integrovaná softvérová platforma, pomocou ktorej firmy koordinujú svoje procesy a pracujú s navzájom prepojenými dátami. SAP nie je jeden samostatný program, ale ekosystém produktov, technológií a funkčných oblastí.
 
 1. 🏭 Výrobné podniky plánujú výrobné zákazky, kapacity, materiál a realizáciu výroby (PP).
-2. ✅ SAP QM podporuje plánovanie kontrol kvality, hodnotenie výsledkov a rozhodovanie o použití materiálov a výrobkov.
+2. ✅ Kontrola kvality materiálov a výrobkov (SAP QM).
 3. 📦 Nákup a logistika sledujú materiálové zásoby, dodávateľov a obstarávanie (MM).
 4. 🛒 Predaj spracúva objednávky zákazníkov a dodávky (SD).
 5. 💰 Účtovníctvo a controlling sledujú účtovné doklady, náklady a hospodársky výsledok (FI, CO).
