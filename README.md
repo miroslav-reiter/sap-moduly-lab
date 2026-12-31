@@ -121,7 +121,7 @@ Overenie odkazov na certifikácie a vzdelávacie cesty: 30.12.2026. Aktuálne k�
 - [SAP PM - TOP T-Code IL03, IE03, IW23, IW33 a IP03](SAP_PM_Plant_Maintenance/SAP_PM_TOP_Transakcne_Kody.md) - technické objekty, hlásenia, zákazky a plány údržby, 13 dodaných záberov a praktické cvičenia s riešeniami.
 - [SAP PP - TOP T-Code CS03, CA03, MD04, MD13 a CO03](SAP_PP_Production_Planning/SAP_PP_TOP_Transakcne_Kody.md) - kusovníky, výrobné postupy, plánovanie a výrobné zákazky, 10 dodaných záberov a praktické cvičenia s riešeniami.
 
-## 🧾 Ťaháky transakcií SAP (EN / SK)
+## 🧾 Ťaháky SAP transakcií (T-Codes)
 
 Stiahnite si farebné dvojjazyčné prehľady k jednotlivým modulom. Každý má dve strany a obsahuje kód transakcie alebo označené ID aplikácie, anglický názov a slovenský význam. Dvojstranové PDF je vhodné na tlač a dva samostatné PNG obrázky na zobrazenie alebo prezentovanie. Ide o výber kľúčových transakcií, nie štatistické poradie používania.
 
