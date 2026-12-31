@@ -567,9 +567,9 @@ Diagram ukazuje typické väzby, nie povinné poradie všetkých činností. Pre
 FI a CO využívajú finančné údaje a náklady z podnikových procesov. HCM a Payroll podporujú personálnu administratívu a mzdy. BW poskytuje analytiku aj z ďalších oblastí; prenos HR dát vyžaduje primerané oprávnenia a účel spracovania. SAP System/Basis tvorí technické zázemie, nie ďalší procesný krok. Presné prepojenia, účtovné zápisy a dostupnosť funkcií závisia od konkrétnej konfigurácie, produktu a verzie systému.
 
 
-### 🏭 Základné prepojenie piatich logistických modulov
+### 🏭 Základné prepojenie ôsmich modulov SAP
 
-Jednoduchý príklad výrobného podniku: materiál sa nakúpi, uskladní, použije vo výrobe, skontroluje a výrobné zariadenia sa udržiavajú.
+Jednoduchý príklad výrobného podniku: od nákupu materiálu cez skladovanie, výrobu a kontrolu kvality až po predaj, účtovníctvo a controlling.
 
 ```mermaid
 flowchart LR
@@ -578,29 +578,42 @@ flowchart LR
     PP["🏭 SAP PP<br/>Production Planning<br/>Plánovanie výroby"]
     QM["✅ SAP QM<br/>Quality Management<br/>Riadenie kvality"]
     PM["🔧 SAP PM<br/>Plant Maintenance<br/>Údržba zariadení"]
+    SD["🛒 SAP SD<br/>Sales and Distribution<br/>Predaj a distribúcia"]
+    FI["💰 SAP FI<br/>Financial Accounting<br/>Finančné účtovníctvo"]
+    CO["📊 SAP CO<br/>Controlling<br/>Riadenie nákladov"]
 
-    PP -->|Požiadavky na materiál| MM
     MM -->|Príjem materiálu| WM
     WM -->|Materiál pre výrobu| PP
-    PP -->|Kontrola výrobkov| QM
-    QM -->|Uvoľnenie zásoby| WM
+    MM -->|Náhradné diely| PM
     PM -->|Dostupnosť zariadení| PP
-    PM -->|Náhradné diely| MM
+    PP -->|Kontrola výrobkov| QM
+    QM -->|Uvoľnené výrobky| SD
+    MM -->|Nákupné doklady| FI
+    SD -->|Fakturácia| FI
+    PP -->|Výrobné náklady| CO
+    FI -->|Účtovné údaje| CO
 
-    classDef materials fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:2px;
+    classDef materials fill:#e7f2ff,stroke:#0969da,color:#172033,stroke-width:3px;
     classDef warehouse fill:#f1e8ff,stroke:#805ad5,color:#172033,stroke-width:2px;
     classDef production fill:#fff3dc,stroke:#b7791f,color:#172033,stroke-width:2px;
     classDef quality fill:#e4f6ed,stroke:#087844,color:#172033,stroke-width:2px;
     classDef maintenance fill:#ffebe9,stroke:#cf222e,color:#172033,stroke-width:2px;
+    classDef sales fill:#ffe4f2,stroke:#bf3989,color:#172033,stroke-width:2px;
+    classDef finance fill:#dcf4f4,stroke:#087f8c,color:#172033,stroke-width:2px;
+    classDef controlling fill:#e8eafc,stroke:#4a56b8,color:#172033,stroke-width:2px;
     class MM materials;
     class WM warehouse;
     class PP production;
     class QM quality;
     class PM maintenance;
+    class SD sales;
+    class FI finance;
+    class CO controlling;
 ```
 
-Šípky znázorňujú typické procesné väzby. Napríklad SAP PP určí potrebu materiálu, SAP MM zabezpečí jeho nákup, SAP WM riadi skladové pohyby, SAP QM kontroluje kvalitu a SAP PM zabezpečuje údržbu zariadení potrebných na výrobu.
+SAP MM zabezpečuje materiálový vstup, SAP WM skladové pohyby, SAP PP výrobu, SAP PM dostupnosť zariadení a SAP QM kvalitu. SAP SD zabezpečuje predaj a distribúciu, SAP FI finančné účtovanie a SAP CO sledovanie nákladov a hospodárskej výkonnosti.
 
+Diagram je zámerne zjednodušený a začína materiálovým hospodárstvom. V praxi môže dopyt z predaja (SD) alebo plánovanie výroby (PP) vyvolať nákupnú požiadavku v MM; finančné a nákladové údaje vznikajú priebežne vo viacerých moduloch podľa konfigurácie.
 
 ## 🚀 Rýchly štart
 
